@@ -98,8 +98,6 @@ adservice.google.com
 adsfilebssdlbig.ali.kugou.com
 adsfs.oppomobile.com
 adshare.toutiao.com
-adsmind.apdcdn.tc.qq.com
-adsmind.tc.qq.com
 adsmogo.com
 adsmogo.org
 adstrategy.biz.weibo.com
@@ -225,7 +223,6 @@ g.dtv.cn.miaozhan.com
 g.dtv.cn.miaozhen.com
 g2q3e.cn
 gateway-papa.cloud.weizhi.com
-gdt.qq.com
 gdtimg.com
 gj.applog.uc.cn
 google-analytics.com
@@ -345,7 +342,6 @@ paopaod.qiyipic.com
 paradisestatic.vivo.com.cn
 pc.suishenyun.net
 pdds.ucweb.com
-pgdt.gtimg.cn
 pgdt.ugdtimg.com
 pglstatp-toutiao.com
 plbslog.umeng.com
