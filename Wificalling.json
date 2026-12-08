@@ -10,6 +10,8 @@
     "DOMAIN,wallet.apple.com",
     "DOMAIN,apple-finance.apple.com",
     "DOMAIN,gs-loc.apple.com",
+    "DOMAIN,buy.itunes.apple.com",
+    "DOMAIN,smp-device-content.apple.com",
     "DOMAIN-SUFFIX,3gppnetwork.org",
     "DOMAIN,epdg.epc.mnc280.mcc310.pub.3gppnetwork.org",
     "DOMAIN,ss.epdg.epc.mnc280.mcc310.pub.3gppnetwork.org",
