@@ -13,8 +13,8 @@ payload:
   - DOMAIN,apple-finance.apple.com
   - DOMAIN,gs-loc.apple.com
   - DOMAIN,buy.itunes.apple.com
+  - DOMAIN,smp-device-content.apple.com
   # Appstore内容下载，建议直连，不影响账户鉴权
-  # - DOMAIN,smp-device-content.apple.com
   # - DOMAIN,mzstorekit.itunes.apple.com
   # - DOMAIN,amp-api.apps.apple.com
   # - DOMAIN,init.itunes.apple.com
