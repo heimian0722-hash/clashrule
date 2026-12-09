@@ -26,6 +26,8 @@
         "sf-api-token-service.itunes.apple.com",
         "amp-api.apps.apple.com",
         "amp-api-updates.apps.apple.com",
+        "play.itunes.apple.com",
+        "se-edge.itunes.apple.com",
         "epdg.epc.mnc280.mcc310.pub.3gppnetwork.org",
         "ss.epdg.epc.mnc280.mcc310.pub.3gppnetwork.org",
         "epdg.epc.mnc410.mcc310.pub.3gppnetwork.org",
