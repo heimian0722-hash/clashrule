@@ -14,23 +14,18 @@ payload:
   - DOMAIN,wallet.apple.com
   - DOMAIN,apple-finance.apple.com
   - DOMAIN,gs-loc.apple.com
-  - DOMAIN,smp-device-content.apple.com
-  - DOMAIN,buy.itunes.apple.com
-  - DOMAIN-SUFFIX,buy.itunes.apple.com
-  - DOMAIN-SUFFIX,buy.itunes-apple.com.akadns.net
-  - DOMAIN,speedysub.itunes.apple.com
-  - DOMAIN,init.itunes.apple.com
-  - DOMAIN,bag.itunes.apple.com
-  - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
-  - DOMAIN-SUFFIX,itunes-apple.com.akadns.net
-  - DOMAIN-SUFFIX,apple-dns.net
-  - DOMAIN-SUFFIX,smp-device.apple.com
-  - DOMAIN,amp-api-payments.apps.apple.com
   - DOMAIN,gspe1-ssl.ls.apple.com
   - DOMAIN,configuration.ls.apple.com
+  - DOMAIN,smp-device-content.apple.com
+  - DOMAIN-SUFFIX,smp-device.apple.com
+  - DOMAIN,buy.itunes.apple.com
+  - DOMAIN-SUFFIX,buy.itunes.apple.com
   - DOMAIN,speedysub.itunes.apple.com
-  - DOMAIN,setup.icloud.com
-  - DOMAIN,xp.g.aaplimg.com
+  - DOMAIN,amp-api-payments.apps.apple.com
+  - DOMAIN,init.itunes.apple.com
+  - DOMAIN,bag.itunes.apple.com
+  - DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+  - DOMAIN-SUFFIX,apple-dns.net
   # App Store 静态资源与高并发下载 (走 DIRECT 直连)
   # - DOMAIN,iosapps.itunes.apple.com
   # - DOMAIN-SUFFIX,mzstatic.com
@@ -68,7 +63,7 @@ payload:
   - IP-CIDR,107.122.31.0/24,no-resolve
 
   # ==========================================
-  # 3. T-Mobile / Tello / Ultra Mobile / Google Fi 专项
+  # 3. T-Mobile / Tello / Ultra / Mint / Google Fi / US Mobile 专项
   # ==========================================
   - DOMAIN,epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
   - DOMAIN,ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
@@ -86,25 +81,22 @@ payload:
   - DOMAIN-SUFFIX,keepcalling.net
   - DOMAIN-SUFFIX,ultramobile.com
   - DOMAIN-SUFFIX,ultra.me
-  - DOMAIN-SUFFIX,fi.google.com
-  - DOMAIN,fiphone.googleapis.com
-  - DOMAIN-SUFFIX,visible.com
-  - DOMAIN-SUFFIX,usmobile.com
   - DOMAIN-SUFFIX,mintmobile.com
   - DOMAIN-SUFFIX,mintmobile.io
-  - DOMAIN-SUFFIX,truphone.com
-  - DOMAIN-SUFFIX,1global.com
-  - DOMAIN-SUFFIX,oasissmartsim.com
+  - DOMAIN-SUFFIX,fi.google.com
+  - DOMAIN,fiphone.googleapis.com
+  - DOMAIN-SUFFIX,usmobile.com
   - IP-CIDR,206.29.177.0/24,no-resolve
 
   # ==========================================
-  # 4. Verizon & 1pMobile 体系
+  # 4. Verizon / Visible & 1pMobile 体系
   # ==========================================
   - DOMAIN,epdg.epc.mnc480.mcc311.pub.3gppnetwork.org
   - DOMAIN-SUFFIX,vzwwo.com
   - DOMAIN-SUFFIX,verizon.com
   - DOMAIN-SUFFIX,verizonwireless.com
   - DOMAIN-SUFFIX,vzw.com
+  - DOMAIN-SUFFIX,visible.com
   - DOMAIN-SUFFIX,1pmobile.com
   - DOMAIN-SUFFIX,1psim.com
   - DOMAIN-SUFFIX,1psim.co.uk
@@ -117,6 +109,9 @@ payload:
   - DOMAIN-SUFFIX,gi-de.com
   - DOMAIN-SUFFIX,thalesgroup.com
   - DOMAIN-SUFFIX,prod.onsite.me
+  - DOMAIN-SUFFIX,truphone.com
+  - DOMAIN-SUFFIX,1global.com
+  - DOMAIN-SUFFIX,oasissmartsim.com
 
   # ==========================================
   # 6. VoIP 美区虚拟通讯工具 (Google Voice 精细化全链路 + WebRTC 媒体)
