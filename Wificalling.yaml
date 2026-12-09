@@ -7,21 +7,26 @@ payload:
   - DOMAIN,ess.apple.com
   - DOMAIN,gsa.apple.com
   - DOMAIN,xp.apple.com
+  - DOMAIN,xp.g.aaplimg.com
   - DOMAIN,idmsa.apple.com
   - DOMAIN,appleid.apple.com
+  - DOMAIN,setup.icloud.com
   - DOMAIN,wallet.apple.com
   - DOMAIN,apple-finance.apple.com
   - DOMAIN,gs-loc.apple.com
   - DOMAIN,smp-device-content.apple.com
   - DOMAIN,buy.itunes.apple.com
   - DOMAIN-SUFFIX,buy.itunes.apple.com
+  - DOMAIN-SUFFIX,buy.itunes-apple.com.akadns.net
+  - DOMAIN,speedysub.itunes.apple.com
   - DOMAIN,init.itunes.apple.com
   - DOMAIN,bag.itunes.apple.com
+  - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
   # App Store 静态资源与高并发下载 (走 DIRECT 直连)
-  #  - DOMAIN,iosapps.itunes.apple.com
-  #  - DOMAIN-SUFFIX,mzstatic.com
-  #  - DOMAIN,amp-api.apps.apple.com
-  #  - DOMAIN,mzstorekit.itunes.apple.com
+  # - DOMAIN,iosapps.itunes.apple.com
+  # - DOMAIN-SUFFIX,mzstatic.com
+  # - DOMAIN,amp-api.apps.apple.com
+  # - DOMAIN,mzstorekit.itunes.apple.com
 
   # ==========================================
   # 2. AT&T / Red Pocket App 专项强化 (含激活、网关、配置与App组件)
@@ -95,7 +100,7 @@ payload:
   - DOMAIN-SUFFIX,thalesgroup.com
   - DOMAIN-SUFFIX,prod.onsite.me
 
-# ==========================================
+  # ==========================================
   # 6. VoIP 美区虚拟通讯工具 (Google Voice 精细化全链路 + WebRTC 媒体)
   # ==========================================
   - DOMAIN-SUFFIX,voice.google.com
