@@ -39,3 +39,33 @@ payload:
   - DOMAIN-SUFFIX,xquic.com
   - DOMAIN-SUFFIX,chinapostcar.com
   - DOMAIN-SUFFIX,pushplus.plus
+  # ==========================================
+  # 补充：微信防封跳转、国内高频短链与通知推送 (直连)
+  # ==========================================
+  - DOMAIN-SUFFIX,url.cn
+  - DOMAIN-SUFFIX,sourl.cn
+  - DOMAIN-SUFFIX,suo.im
+  - DOMAIN-SUFFIX,mrw.so
+  - DOMAIN-SUFFIX,m6z.cn
+  - DOMAIN-SUFFIX,u6v.cn
+  - DOMAIN-SUFFIX,cli.im
+  - DOMAIN-SUFFIX,clewm.net
+  - DOMAIN-SUFFIX,ttwl.vip
+  - DOMAIN-SUFFIX,tiantianwailian.com
+  - DOMAIN-SUFFIX,xiaguo.co
+  - DOMAIN-SUFFIX,moredo.cn
+  - DOMAIN-SUFFIX,moreurl.cn
+  - DOMAIN-SUFFIX,wxurl.cn
+  - DOMAIN-SUFFIX,tb.cn
+  - DOMAIN-SUFFIX,3.cn
+  - DOMAIN-SUFFIX,xhslink.com
+  - DOMAIN-SUFFIX,b23.tv
+  - DOMAIN-SUFFIX,dpurl.cn
+  - DOMAIN-SUFFIX,fcbox.com
+  - DOMAIN-SUFFIX,11183.com.cn
+  - DOMAIN-SUFFIX,ftqq.com
+  - DOMAIN-SUFFIX,zjiecode.com
+  - DOMAIN-SUFFIX,iyuu.cn
+  - DOMAIN-SUFFIX,chinaums.com
+  - DOMAIN-SUFFIX,yeepay.com
+  - DOMAIN-SUFFIX,allinpay.com
