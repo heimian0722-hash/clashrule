@@ -21,7 +21,6 @@
         "entitlements.itunes.apple.com",
         "amp-api-payments.apps.apple.com",
         "init.itunes.apple.com",
-        "fpinit.itunes.apple.com",
         "bag.itunes.apple.com",
         "bag-cdn.itunes-apple.com.akadns.net",
         "epdg.epc.mnc280.mcc310.pub.3gppnetwork.org",
@@ -136,7 +135,8 @@
         "-smp-device.apple.com",
         "-wpc-device.apple.com",
         "bag.itunes.apple.com.",
-        "xp.apple.com."
+        "xp.apple.com.",
+        "fpinit"
       ],
       "ip_cidr": [
         "107.122.31.0/24",
