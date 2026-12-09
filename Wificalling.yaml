@@ -13,24 +13,27 @@ payload:
   - DOMAIN,setup.icloud.com
   - DOMAIN,wallet.apple.com
   - DOMAIN,apple-finance.apple.com
-  - DOMAIN,gs-loc.apple.com
-  - DOMAIN,gspe1-ssl.ls.apple.com
-  - DOMAIN,configuration.ls.apple.com
+  - DOMAIN-SUFFIX,ls.apple.com
+  - DOMAIN-SUFFIX,albert.apple.com
+  - DOMAIN-SUFFIX,identity.apple.com
+  - DOMAIN-SUFFIX,captive.apple.com
+  - DOMAIN-SUFFIX,testflight.apple.com
+  - DOMAIN-SUFFIX,support.apple.com
+  - DOMAIN-SUFFIX,getsupport.apple.com
+  - DOMAIN-SUFFIX,iforgot.apple.com
   - DOMAIN,smp-device-content.apple.com
   - DOMAIN-SUFFIX,smp-device.apple.com
   - DOMAIN,buy.itunes.apple.com
   - DOMAIN-SUFFIX,buy.itunes.apple.com
+  - DOMAIN-SUFFIX,buy.itunes-apple.com.akadns.net
   - DOMAIN,speedysub.itunes.apple.com
+  - DOMAIN,entitlements.itunes.apple.com
   - DOMAIN,amp-api-payments.apps.apple.com
   - DOMAIN,init.itunes.apple.com
+  - DOMAIN,fpinit.itunes.apple.com
   - DOMAIN,bag.itunes.apple.com
-  - DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+  - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
   - DOMAIN-SUFFIX,apple-dns.net
-  # App Store 静态资源与高并发下载 (走 DIRECT 直连)
-  # - DOMAIN,iosapps.itunes.apple.com
-  # - DOMAIN-SUFFIX,mzstatic.com
-  # - DOMAIN,amp-api.apps.apple.com
-  # - DOMAIN,mzstorekit.itunes.apple.com
 
   # ==========================================
   # 2. AT&T / Red Pocket App 专项强化 (含激活、网关、配置与App组件)
@@ -114,14 +117,16 @@ payload:
   - DOMAIN-SUFFIX,oasissmartsim.com
 
   # ==========================================
-  # 6. VoIP 美区虚拟通讯工具 (Google Voice 精细化全链路 + WebRTC 媒体)
+  # 6. VoIP 美区虚拟通讯与 2FA 补充 (Google Voice 精细化全链路 + WebRTC)
   # ==========================================
   - DOMAIN-SUFFIX,voice.google.com
   - DOMAIN-SUFFIX,telephony.goog
   - DOMAIN,voice.clients6.google.com
+  - DOMAIN,voice-pa.clients6.google.com
   - DOMAIN,hangouts.clients6.google.com
   - DOMAIN,chat-pa.clients6.google.com
   - DOMAIN,people-pa.clients6.google.com
+  - DOMAIN,peoplestack-pa.clients6.google.com
   - DOMAIN,turn.google.com
   - DOMAIN,relay.l.google.com
   - DOMAIN,stun.l.google.com
@@ -136,6 +141,9 @@ payload:
   - DOMAIN-SUFFIX,fastpeoplesearch.com
   - DOMAIN-SUFFIX,whitepages.com
   - DOMAIN-SUFFIX,listyourself.net
+  - DOMAIN-SUFFIX,infobip.com
+  - DOMAIN-SUFFIX,nexmo.com
+  - DOMAIN-SUFFIX,vonage.com
   - IP-CIDR,74.125.39.0/24,no-resolve
   - IP-CIDR,74.125.250.0/24,no-resolve
   - IP-CIDR,142.250.82.0/24,no-resolve
