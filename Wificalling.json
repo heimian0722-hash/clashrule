@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "rules": [
     {
       "domain": [
@@ -15,14 +15,17 @@
         "wallet.apple.com",
         "apple-finance.apple.com",
         "smp-device-content.apple.com",
-        "idv.cdn-apple.com",
-        "buy.itunes.apple.com",
         "speedysub.itunes.apple.com",
         "entitlements.itunes.apple.com",
         "amp-api-payments.apps.apple.com",
         "init.itunes.apple.com",
         "bag.itunes.apple.com",
         "bag-cdn.itunes-apple.com.akadns.net",
+        "auth.itunes.apple.com",
+        "gsas.apple.com",
+        "sf-api-token-service.itunes.apple.com",
+        "amp-api.apps.apple.com",
+        "amp-api-updates.apps.apple.com",
         "epdg.epc.mnc280.mcc310.pub.3gppnetwork.org",
         "ss.epdg.epc.mnc280.mcc310.pub.3gppnetwork.org",
         "epdg.epc.mnc410.mcc310.pub.3gppnetwork.org",
@@ -65,9 +68,11 @@
         "support.apple.com",
         "getsupport.apple.com",
         "iforgot.apple.com",
+        "smp-device.apple.com",
         "buy.itunes.apple.com",
         "buy.itunes-apple.com.akadns.net",
         "apple-dns.net",
+        "passkit.apple.com",
         "3gppnetwork.org",
         "att.com",
         "att.net",
@@ -131,12 +136,10 @@
         "scamalytics.com"
       ],
       "domain_keyword": [
-        "-buy.itunes.apple.com",
-        "-smp-device.apple.com",
-        "-wpc-device.apple.com",
-        "bag.itunes.apple.com.",
         "xp.apple.com.",
-        "fpinit"
+        "-buy.itunes.apple.com",
+        "fpinit",
+        "bag.itunes.apple.com."
       ],
       "ip_cidr": [
         "107.122.31.0/24",
