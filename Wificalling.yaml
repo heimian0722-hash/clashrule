@@ -22,6 +22,15 @@ payload:
   - DOMAIN,init.itunes.apple.com
   - DOMAIN,bag.itunes.apple.com
   - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
+  - DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+  - DOMAIN-SUFFIX,apple-dns.net
+  - DOMAIN-SUFFIX,smp-device.apple.com
+  - DOMAIN,amp-api-payments.apps.apple.com
+  - DOMAIN,gspe1-ssl.ls.apple.com
+  - DOMAIN,configuration.ls.apple.com
+  - DOMAIN,speedysub.itunes.apple.com
+  - DOMAIN,setup.icloud.com
+  - DOMAIN,xp.g.aaplimg.com
   # App Store 静态资源与高并发下载 (走 DIRECT 直连)
   # - DOMAIN,iosapps.itunes.apple.com
   # - DOMAIN-SUFFIX,mzstatic.com
@@ -77,6 +86,15 @@ payload:
   - DOMAIN-SUFFIX,keepcalling.net
   - DOMAIN-SUFFIX,ultramobile.com
   - DOMAIN-SUFFIX,ultra.me
+  - DOMAIN-SUFFIX,fi.google.com
+  - DOMAIN,fiphone.googleapis.com
+  - DOMAIN-SUFFIX,visible.com
+  - DOMAIN-SUFFIX,usmobile.com
+  - DOMAIN-SUFFIX,mintmobile.com
+  - DOMAIN-SUFFIX,mintmobile.io
+  - DOMAIN-SUFFIX,truphone.com
+  - DOMAIN-SUFFIX,1global.com
+  - DOMAIN-SUFFIX,oasissmartsim.com
   - IP-CIDR,206.29.177.0/24,no-resolve
 
   # ==========================================
