@@ -15,6 +15,7 @@
         "wallet.apple.com",
         "apple-finance.apple.com",
         "smp-device-content.apple.com",
+        "idv.cdn-apple.com",
         "buy.itunes.apple.com",
         "speedysub.itunes.apple.com",
         "entitlements.itunes.apple.com",
@@ -65,7 +66,6 @@
         "support.apple.com",
         "getsupport.apple.com",
         "iforgot.apple.com",
-        "smp-device.apple.com",
         "buy.itunes.apple.com",
         "buy.itunes-apple.com.akadns.net",
         "apple-dns.net",
@@ -133,6 +133,8 @@
       ],
       "domain_keyword": [
         "-buy.itunes.apple.com",
+        "-smp-device.apple.com",
+        "-wpc-device.apple.com",
         "bag.itunes.apple.com.",
         "xp.apple.com."
       ],
