@@ -131,6 +131,11 @@
         "pixelscan.net",
         "scamalytics.com"
       ],
+      "domain_keyword": [
+        "-buy.itunes.apple.com",
+        "bag.itunes.apple.com.",
+        "xp.apple.com."
+      ],
       "ip_cidr": [
         "107.122.31.0/24",
         "206.29.177.0/24",
