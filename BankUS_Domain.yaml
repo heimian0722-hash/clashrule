@@ -255,6 +255,8 @@ payload:
 - DOMAIN-SUFFIX,one.app
 - DOMAIN-SUFFIX,onefinance.com
 - DOMAIN-SUFFIX,gosavo.com
+- DOMAIN-SUFFIX,affirm.com
+- DOMAIN-SUFFIX,klarna.com
 
   # ==========================================
   # 6. 美股主流券商与交易分析
