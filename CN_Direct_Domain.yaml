@@ -1,6 +1,7 @@
 # 直连库，遇到就补，个人使用
 payload:
-  # --- 个人高频/特定站点 ---
+  - DOMAIN-SUFFIX,hbbz.top
+  - DOMAIN-SUFFIX,cc.cd
   - DOMAIN-SUFFIX,api.wcc.best
   - DOMAIN-SUFFIX,wsysaas.com
   - DOMAIN-SUFFIX,shtcloud.com
