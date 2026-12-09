@@ -8,6 +8,7 @@ payload:
   - DOMAIN,gsa.apple.com
   - DOMAIN,xp.apple.com
   - DOMAIN,xp.g.aaplimg.com
+  - DOMAIN-KEYWORD,xp.apple.com.
   - DOMAIN,idmsa.apple.com
   - DOMAIN,appleid.apple.com
   - DOMAIN,setup.icloud.com
@@ -25,6 +26,7 @@ payload:
   - DOMAIN-SUFFIX,smp-device.apple.com
   - DOMAIN,buy.itunes.apple.com
   - DOMAIN-SUFFIX,buy.itunes.apple.com
+  - DOMAIN-KEYWORD,-buy.itunes.apple.com
   - DOMAIN-SUFFIX,buy.itunes-apple.com.akadns.net
   - DOMAIN,speedysub.itunes.apple.com
   - DOMAIN,entitlements.itunes.apple.com
@@ -33,6 +35,7 @@ payload:
   - DOMAIN,fpinit.itunes.apple.com
   - DOMAIN,bag.itunes.apple.com
   - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
+  - DOMAIN-KEYWORD,bag.itunes.apple.com.
   - DOMAIN-SUFFIX,apple-dns.net
 
   # ==========================================
