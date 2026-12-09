@@ -37,6 +37,12 @@ payload:
   - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
   - DOMAIN-KEYWORD,bag.itunes.apple.com.
   - DOMAIN-SUFFIX,apple-dns.net
+  - DOMAIN,auth.itunes.apple.com                  # 刚才漏去 DIRECT：Apple ID 登录与核心令牌验证
+  - DOMAIN,gsas.apple.com                         # 刚才漏去 DIRECT：账号安全认证与双因素验证
+  - DOMAIN,sf-api-token-service.itunes.apple.com  # 刚才一半直连一半代理：商店 API 令牌服务（防 IP 跳变）
+  - DOMAIN,amp-api.apps.apple.com                 # 刚才漏去 DIRECT：美区 App Store 账号与内购接口
+  - DOMAIN,amp-api-updates.apps.apple.com         # 刚才漏去 DIRECT：美区应用内购/更新状态查询
+  - DOMAIN-SUFFIX,passkit.apple.com               # Apple Wallet 卡片与通行证核心接口
 
   # ==========================================
   # 2. AT&T / Red Pocket App 专项强化 (含激活、网关、配置与App组件)
