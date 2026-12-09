@@ -1,6 +1,6 @@
 payload:
   # ==========================================
-  # 1. Apple 美区设备画像、账号鉴权与 Apple Pay / App Store
+  # 1. Apple 美区设备画像、账号鉴权与 Apple Pay / App Store (走美区代理)
   # ==========================================
   - DOMAIN,vowifi.apple.com
   - DOMAIN,entitlement.apple.com
@@ -12,14 +12,17 @@ payload:
   - DOMAIN,wallet.apple.com
   - DOMAIN,apple-finance.apple.com
   - DOMAIN,gs-loc.apple.com
-  - DOMAIN,buy.itunes.apple.com
   - DOMAIN,smp-device-content.apple.com
-  # Appstore内容下载，建议直连，不影响账户鉴权
-  # - DOMAIN,mzstorekit.itunes.apple.com
-  # - DOMAIN,amp-api.apps.apple.com
-  # - DOMAIN,init.itunes.apple.com
-  # - DOMAIN,bag.itunes.apple.com
-  
+  - DOMAIN,buy.itunes.apple.com
+  - DOMAIN-SUFFIX,buy.itunes.apple.com
+  - DOMAIN,init.itunes.apple.com
+  - DOMAIN,bag.itunes.apple.com
+  # App Store 静态资源与高并发下载 (走 DIRECT 直连)
+  #  - DOMAIN,iosapps.itunes.apple.com
+  #  - DOMAIN-SUFFIX,mzstatic.com
+  #  - DOMAIN,amp-api.apps.apple.com
+  #  - DOMAIN,mzstorekit.itunes.apple.com
+
   # ==========================================
   # 2. AT&T / Red Pocket App 专项强化 (含激活、网关、配置与App组件)
   # ==========================================
