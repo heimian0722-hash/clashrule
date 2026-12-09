@@ -32,7 +32,7 @@ payload:
   - DOMAIN,entitlements.itunes.apple.com
   - DOMAIN,amp-api-payments.apps.apple.com
   - DOMAIN,init.itunes.apple.com
-  - DOMAIN,fpinit.itunes.apple.com
+  - DOMAIN-KEYWORD,fpinit
   - DOMAIN,bag.itunes.apple.com
   - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
   - DOMAIN-KEYWORD,bag.itunes.apple.com.
