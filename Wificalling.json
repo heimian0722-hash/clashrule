@@ -5,7 +5,7 @@
       "domain": [
         "vowifi.apple.com",
         "entitlement.apple.com",
-        "ess.apple.com",
+        "gs-loc.apple.com",
         "wallet.apple.com",
         "apple-finance.apple.com",
         "smp-device-content.apple.com",
@@ -56,6 +56,7 @@
       ],
       "domain_suffix": [
         "ls.apple.com",
+        "ess.apple.com",
         "albert.apple.com",
         "passkit.apple.com",
         "smp-device.apple.com",
