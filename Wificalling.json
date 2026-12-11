@@ -144,6 +144,7 @@
     {
       "domain_keyword": [
         "fpinit",
+        "-buy.itunes-apple.com",
         "-buy.itunes.apple.com"
       ]
     },
