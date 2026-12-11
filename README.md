@@ -1,4 +1,4 @@
-**Clash防DNS泄漏 DNS配置、分流规则 全平台IOS\MAC\Android\Windows\Linux\Openwrt 机场推荐 静态住宅**
+<img width="685" height="277" alt="image" src="https://github.com/user-attachments/assets/ceb6881b-2c6b-4381-adc2-0c994939ed3a" />**Clash防DNS泄漏 DNS配置、分流规则 全平台IOS\MAC\Android\Windows\Linux\Openwrt 机场推荐 静态住宅**
 
 **1、clash-防DNS泄漏.yaml**
 ----clash多端共用配置文件模板（理论上适用于所有mihomo(clash.meta) 开发的软件 ）
@@ -152,18 +152,19 @@ windows nekoray、v2rayN
 
 以下我openclash设置（旁路由，性能上强，不会dns泄露）
 <img width="796" height="568" alt="image" src="https://github.com/user-attachments/assets/22d00e8d-eb58-4c1f-b174-c4d327278582" />
-<img width="1088" height="840" alt="捕获" src="https://github.com/user-attachments/assets/fe657b09-a9ac-4f87-94dc-8e39a00a7ba7" />
-<img width="956" height="719" alt="image" src="https://github.com/user-attachments/assets/c67a6bfb-dd7f-45dd-87c4-538201328d0f" />
-<img width="750" height="257" alt="image" src="https://github.com/user-attachments/assets/f7220e03-2ced-4c1d-9590-f17c19e03cdc" />
-<img width="992" height="238" alt="image" src="https://github.com/user-attachments/assets/33b139c2-8dab-42b5-8243-24058e58ca5d" />
-<img width="1472" height="712" alt="image" src="https://github.com/user-attachments/assets/842af5fb-5341-44b5-9e95-fe57c582ddd4" />
-<img width="1414" height="873" alt="image" src="https://github.com/user-attachments/assets/3303a45d-26b2-49e2-8abd-217b0581c7c1" />
+<img width="1407" height="723" alt="image" src="https://github.com/user-attachments/assets/34347c3e-89a8-463a-b3d7-c7e685ecbbd8" />
+<img width="1291" height="873" alt="image" src="https://github.com/user-attachments/assets/3111bdf4-28f0-47a8-bbd0-c0937d8c7d8b" />
+<img width="1405" height="337" alt="image" src="https://github.com/user-attachments/assets/86c5665b-1732-4862-8adc-3b54b49d6ee6" />
+<img width="1383" height="159" alt="image" src="https://github.com/user-attachments/assets/007f5349-f4eb-47f8-bed3-041e23ee9f91" />
+<img width="1371" height="254" alt="image" src="https://github.com/user-attachments/assets/dede6e91-81ef-4a4b-a57a-55ef3bd3b009" />
+<img width="1406" height="246" alt="image" src="https://github.com/user-attachments/assets/39764a5e-9e0c-46d1-9a5f-aa5e3b21cd4c" />
+<img width="1517" height="898" alt="image" src="https://github.com/user-attachments/assets/a2832404-7c14-47c2-a3fc-1276f7d67b2f" />
+<img width="1413" height="515" alt="image" src="https://github.com/user-attachments/assets/cd6482dc-d02e-43a9-8b77-59e9d893bc5a" />
+<img width="1417" height="301" alt="image" src="https://github.com/user-attachments/assets/06c4d57a-67ff-4588-8c45-8503c124743b" />
+<img width="743" height="911" alt="image" src="https://github.com/user-attachments/assets/6c29f1ac-6f8e-49ee-bc1e-ee56b0fcdf37" />
 
 
-
-**GEO数据库、大陆白名单 全部开启订阅，不贴图了别漏了设置**
-
-**github地址修改，设置代理cdn服务器，缺点：更新慢，缓存24小时左右；如果需要快速更新规则集、且已有科学网络环境就禁用**
+**github地址修改，设置代理cdn服务器，cnd加速更新比较慢，缓存24小时左右；如果需要快速更新规则集、且已有科学网络环境就禁用**
 
 <img width="935" height="805" alt="image" src="https://github.com/user-attachments/assets/b7bc6534-a9f7-4ca1-bc79-45da5ab6ddff" />
 
@@ -213,7 +214,10 @@ windows nekoray、v2rayN
 
 '+.edgekey.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
 
-<img width="989" height="764" alt="image" src="https://github.com/user-attachments/assets/cdfbe9ba-d080-47f1-b97a-015c093098a4" />
+<img width="739" height="748" alt="image" src="https://github.com/user-attachments/assets/f2bb33cb-42f7-4a44-9f22-1c7d21ecdee2" />
+<img width="702" height="726" alt="image" src="https://github.com/user-attachments/assets/30106480-5c89-4346-a67b-b75d3d1782b8" />
+<img width="685" height="277" alt="image" src="https://github.com/user-attachments/assets/c47d73ca-22c0-49cb-9c61-bafdaaa4a8f4" />
+
 
 **三个DNS服务器组全部取消，不贴图了别漏了设置，用上游主路由分配的默认dns**
 
