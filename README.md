@@ -169,6 +169,23 @@ windows nekoray、v2rayN
 <img width="954" height="906" alt="image" src="https://github.com/user-attachments/assets/06f33e73-5acf-4bd4-83f3-d05763a61335" />
 
 **Nameserver-Policy域名清单**
+'iosapps.itunes.apple.com': [https://dns.alidns.com/dns-query, https://doh.pub/dns-query]
+
+'osxapps.itunes.apple.com': [https://dns.alidns.com/dns-query, https://doh.pub/dns-query]
+
+'swcdn.apple.com': [https://dns.alidns.com/dns-query, https://doh.pub/dns-query]
+
+'+.aaplimg.com': [https://dns.alidns.com/dns-query, https://doh.pub/dns-query]
+
+'+.cdn-apple.com': [https://dns.alidns.com/dns-query, https://doh.pub/dns-query]
+
+'+.mzstatic.com': [https://dns.alidns.com/dns-query, https://doh.pub/dns-query]
+
+'+.icloud-content.com': [https://dns.alidns.com/dns-query, https://doh.pub/dns-query]
+
+"geosite:steam@cn": [https://dns.alidns.com/dns-query, https://doh.pub/dns-query]
+
+"geosite:microsoft@cn": [https://dns.alidns.com/dns-query, https://doh.pub/dns-query]
 
 "geosite:geolocation-!cn": [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
 
@@ -203,14 +220,6 @@ windows nekoray、v2rayN
 '+.albert.apple.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
 
 '+.idemia.io': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-
-'+.akamaihd.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-
-'+.akamaized.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-
-'+.edgesuite.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-
-'+.edgekey.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
 
 <img width="739" height="748" alt="image" src="https://github.com/user-attachments/assets/f2bb33cb-42f7-4a44-9f22-1c7d21ecdee2" />
 <img width="702" height="726" alt="image" src="https://github.com/user-attachments/assets/30106480-5c89-4346-a67b-b75d3d1782b8" />
