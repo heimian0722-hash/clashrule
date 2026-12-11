@@ -149,6 +149,9 @@ payload:
 - DOMAIN-SUFFIX,epayments-epaystatic-e.money-movement.com
 
   # 其他本土商业银行与投行
+- DOMAIN-SUFFIX,2o7.net
+- DOMAIN-SUFFIX,funcaptcha.com
+- DOMAIN-SUFFIX,perimeterx.com
 - DOMAIN-SUFFIX,goldmansachs.com
 - DOMAIN-SUFFIX,morganstanley.com
 - DOMAIN-SUFFIX,bnymellon.com
@@ -176,7 +179,6 @@ payload:
 - DOMAIN-SUFFIX,commercebank.com
 - DOMAIN-SUFFIX,oldnational.com
 - DOMAIN-SUFFIX,umb.com
-- DOMAIN-SUFFIX,people.com
 - DOMAIN-SUFFIX,synovus.com
 - DOMAIN-SUFFIX,cadencebank.com
 - DOMAIN-SUFFIX,bokf.com
