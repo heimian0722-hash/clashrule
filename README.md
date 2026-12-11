@@ -1,4 +1,4 @@
-<img width="685" height="277" alt="image" src="https://github.com/user-attachments/assets/ceb6881b-2c6b-4381-adc2-0c994939ed3a" />**Clash防DNS泄漏 DNS配置、分流规则 全平台IOS\MAC\Android\Windows\Linux\Openwrt 机场推荐 静态住宅**
+**Clash防DNS泄漏 DNS配置、分流规则 全平台IOS\MAC\Android\Windows\Linux\Openwrt 机场推荐 静态住宅**
 
 **1、clash-防DNS泄漏.yaml**
 ----clash多端共用配置文件模板（理论上适用于所有mihomo(clash.meta) 开发的软件 ）
