@@ -1,18 +1,24 @@
 payload:
   # ==========================================
-  # 1. 美区 Apple ID / iCloud 鉴权/Apple Pay
+  # 1. 美区 Apple ID / iCloud 鉴权 / Apple Pay 钱包绑卡 / Wi-Fi Calling
   # ==========================================
-  - DOMAIN,vowifi.apple.com
-  - DOMAIN,entitlement.apple.com
-  - DOMAIN,gs-loc.apple.com
+  - DOMAIN-SUFFIX,vowifi.apple.com
+  - DOMAIN-SUFFIX,entitlement.apple.com
   - DOMAIN-SUFFIX,ess.apple.com
-  - DOMAIN-SUFFIX,ls.apple.com
+  - DOMAIN,gs-loc.apple.com
+  - DOMAIN,gsp-ssl.ls.apple.com
+  - DOMAIN,gsp64-ssl.ls.apple.com
   - DOMAIN-SUFFIX,albert.apple.com
-  - DOMAIN,wallet.apple.com
-  - DOMAIN,apple-finance.apple.com
+  - DOMAIN-SUFFIX,appattest.apple.com
+  - DOMAIN-SUFFIX,devicecheck.apple.com
+  - DOMAIN-SUFFIX,wallet.apple.com
+  - DOMAIN-SUFFIX,apple-finance.apple.com
   - DOMAIN-SUFFIX,passkit.apple.com
-  - DOMAIN,smp-device-content.apple.com
+  - DOMAIN-SUFFIX,smp-device-content.apple.com
   - DOMAIN-SUFFIX,smp-device.apple.com
+  - DOMAIN-SUFFIX,applepay.apple.com
+  - DOMAIN-SUFFIX,apple-pay-gateway.apple.com
+  - DOMAIN-SUFFIX,apple-pay-gateway-cert.apple.com
   - DOMAIN,amp-api-payments.apps.apple.com
   - DOMAIN,gsa.apple.com
   - DOMAIN,gsas.apple.com
