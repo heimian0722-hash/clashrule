@@ -148,9 +148,10 @@ windows nekoray、v2rayN
 
 如果分配的端口号很高5位数，能找客服改到4位数以下，低位端口号试着看能不能直连，有时能通；
 
+-------------------------------------------------------------------------------------------
 
 
-以下我openclash设置（旁路由，性能上强，不会dns泄露）
+以下openclash设置（旁路由）
 <img width="796" height="568" alt="image" src="https://github.com/user-attachments/assets/22d00e8d-eb58-4c1f-b174-c4d327278582" />
 <img width="1407" height="723" alt="image" src="https://github.com/user-attachments/assets/34347c3e-89a8-463a-b3d7-c7e685ecbbd8" />
 <img width="1291" height="873" alt="image" src="https://github.com/user-attachments/assets/3111bdf4-28f0-47a8-bbd0-c0937d8c7d8b" />
@@ -167,7 +168,7 @@ windows nekoray、v2rayN
 
 <img width="954" height="906" alt="image" src="https://github.com/user-attachments/assets/06f33e73-5acf-4bd4-83f3-d05763a61335" />
 
-**Nameserver-Policy**
+**Nameserver-Policy域名清单**
 
 "geosite:geolocation-!cn": [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
 
