@@ -36,8 +36,6 @@ dns:
     - https://cloudflare-dns.com/dns-query
     - https://dns.google/dns-query
   nameserver-policy:
-    "geosite:cn":
-      - https://dns.alidns.com/dns-query
     "geosite:geolocation-!cn":
       - https://dns.google/dns-query
   fallback-filter:
@@ -113,14 +111,14 @@ proxy-providers-config:
 rules:
   - GEOSITE,private,DIRECT
   - GEOIP,private,DIRECT,no-resolve
-  - RULE-SET,reject,🛑 净化拦截
-  - RULE-SET,reject-cn,🛑 净化拦截
-  - GEOSITE,adobe,🟥 Adobe
   - DST-PORT,500,📞 Wi-Fi Calling
   - DST-PORT,4500,📞 Wi-Fi Calling
   - RULE-SET,wificalling,📞 Wi-Fi Calling
   - RULE-SET,bank-us,🇺🇸 BankUS
   - RULE-SET,shop-us,🇺🇸 BankUS
+  - RULE-SET,reject,🛑 净化拦截
+  - RULE-SET,reject-cn,🛑 净化拦截
+  - GEOSITE,adobe,🟥 Adobe
   - GEOSITE,apple,🍎 Apple
   - RULE-SET,ai-domain,🧠 AI
   - GEOSITE,category-ai-!cn,🧠 AI
