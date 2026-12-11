@@ -32,6 +32,7 @@ payload:
   - DOMAIN,entitlements.itunes.apple.com
   - DOMAIN-SUFFIX,buy.itunes.apple.com
   - DOMAIN-KEYWORD,-buy.itunes.apple.com
+  - DOMAIN-KEYWORD,-buy.itunes-apple.com
   - DOMAIN-SUFFIX,buy.itunes-apple.com.akadns.net
   - DOMAIN,init.itunes.apple.com
   - DOMAIN,bag.itunes.apple.com
