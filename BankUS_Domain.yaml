@@ -398,8 +398,8 @@ payload:
 - DOMAIN,ajax.googleapis.com
 - DOMAIN,www.googletagmanager.com
 - DOMAIN,androidcheck.googleapis.com
-- DOMAIN,appattest.apple.com
-- DOMAIN,devicecheck.apple.com
+- DOMAIN-SUFFIX,appattest.apple.com
+- DOMAIN-SUFFIX,devicecheck.apple.com
 
   # 反欺诈与设备指纹 (US Bank / Chase / Amex 核心风控依赖)
 - DOMAIN-SUFFIX,threatmetrix.com
