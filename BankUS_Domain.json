@@ -17,8 +17,6 @@
         "ajax.googleapis.com",
         "www.googletagmanager.com",
         "androidcheck.googleapis.com",
-        "appattest.apple.com",
-        "devicecheck.apple.com",
         "us.sentry.io",
         "sentry.io",
         "auth.sentry.io"
@@ -27,6 +25,8 @@
         "2o7.net",
         "funcaptcha.com",
         "perimeterx.com",
+        "appattest.apple.com",
+        "devicecheck.apple.com",
         "plaid.com",
         "plaid.io",
         "yodlee.com",
