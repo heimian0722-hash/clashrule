@@ -161,12 +161,9 @@ windows nekoray、v2rayN
 <img width="1517" height="898" alt="image" src="https://github.com/user-attachments/assets/a2832404-7c14-47c2-a3fc-1276f7d67b2f" />
 <img width="1413" height="515" alt="image" src="https://github.com/user-attachments/assets/cd6482dc-d02e-43a9-8b77-59e9d893bc5a" />
 <img width="1417" height="301" alt="image" src="https://github.com/user-attachments/assets/06c4d57a-67ff-4588-8c45-8503c124743b" />
-<img width="743" height="911" alt="image" src="https://github.com/user-attachments/assets/6c29f1ac-6f8e-49ee-bc1e-ee56b0fcdf37" />
-
 
 **github地址修改，设置代理cdn服务器，cnd加速更新比较慢，缓存24小时左右；如果需要快速更新规则集、且已有科学网络环境就禁用**
-
-<img width="935" height="805" alt="image" src="https://github.com/user-attachments/assets/b7bc6534-a9f7-4ca1-bc79-45da5ab6ddff" />
+<img width="743" height="911" alt="image" src="https://github.com/user-attachments/assets/6c29f1ac-6f8e-49ee-bc1e-ee56b0fcdf37" />
 
 <img width="954" height="906" alt="image" src="https://github.com/user-attachments/assets/06f33e73-5acf-4bd4-83f3-d05763a61335" />
 
