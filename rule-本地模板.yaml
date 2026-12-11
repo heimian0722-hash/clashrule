@@ -35,9 +35,6 @@ dns:
     - https://1.1.1.1/dns-query
     - https://cloudflare-dns.com/dns-query
     - https://dns.google/dns-query
-  nameserver-policy:
-    "geosite:geolocation-!cn":
-      - https://dns.google/dns-query
   fallback-filter:
     geoip: true
     geoip-code: CN
