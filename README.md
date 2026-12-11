@@ -158,30 +158,7 @@ windows nekoray、v2rayN
 <img width="796" height="568" alt="image" src="https://github.com/user-attachments/assets/22d00e8d-eb58-4c1f-b174-c4d327278582" />
 <img width="1472" height="712" alt="image" src="https://github.com/user-attachments/assets/842af5fb-5341-44b5-9e95-fe57c582ddd4" />
 <img width="1414" height="873" alt="image" src="https://github.com/user-attachments/assets/3303a45d-26b2-49e2-8abd-217b0581c7c1" />
-<img width="954" height="906" alt="image" src="https://github.com/user-attachments/assets/06f33e73-5acf-4bd4-83f3-d05763a61335" />
 
-**Nameserver-Policy**
-"geosite:geolocation-!cn": [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-"geosite:google": [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.3gppnetwork.org': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.att.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.att.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.attccc.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.t-mobile.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.t-mo.co': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.tmomail.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.vzwwo.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.redpocket.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.goredpocket.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.ess.apple.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.ls.apple.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'gs-loc.apple.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.albert.apple.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.idemia.io': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.akamaihd.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.akamaized.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.edgesuite.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
-'+.edgekey.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
 
 
 **GEO数据库、大陆白名单 全部开启订阅，不贴图了别漏了设置**
@@ -189,7 +166,53 @@ windows nekoray、v2rayN
 **github地址修改，设置代理cdn服务器，缺点：更新慢，缓存24小时左右；如果需要快速更新规则集、且已有科学网络环境就禁用**
 
 <img width="935" height="805" alt="image" src="https://github.com/user-attachments/assets/b7bc6534-a9f7-4ca1-bc79-45da5ab6ddff" />
-<img width="899" height="858" alt="捕获" src="https://github.com/user-attachments/assets/13c2a85d-2c06-4fc9-abc0-61ed747bb82c" />
+
+<img width="954" height="906" alt="image" src="https://github.com/user-attachments/assets/06f33e73-5acf-4bd4-83f3-d05763a61335" />
+
+**Nameserver-Policy**
+
+"geosite:geolocation-!cn": [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+"geosite:google": [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.3gppnetwork.org': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.att.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.att.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.attccc.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.t-mobile.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.t-mo.co': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.tmomail.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.vzwwo.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.redpocket.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.goredpocket.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.ess.apple.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.ls.apple.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'gs-loc.apple.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.albert.apple.com': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.idemia.io': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.akamaihd.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.akamaized.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.edgesuite.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
+'+.edgekey.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
+
 <img width="952" height="758" alt="image" src="https://github.com/user-attachments/assets/5dcb0c99-dd67-491d-a68c-58d415b6df22" />
 
 **三个DNS服务器组全部取消，不贴图了别漏了设置，用上游主路由分配的默认dns**
