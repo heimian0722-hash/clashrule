@@ -205,7 +205,7 @@ payload:
   # ==========================================
 - DOMAIN-SUFFIX,us.hsbc.com
 - DOMAIN-SUFFIX,hsbc.com.us
-- DOMAIN-SUFFIX,hsbc.com.uk
+- DOMAIN-SUFFIX,hsbc.co.uk
 - DOMAIN-SUFFIX,hsbcnet.com
 - DOMAIN-SUFFIX,vv1865.com
 - DOMAIN-SUFFIX,sofi.com
