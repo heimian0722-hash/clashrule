@@ -2,13 +2,17 @@
   "version": 1,
   "rules": [
     {
+      "network": "udp",
+      "port": [
+        500,
+        4500
+      ]
+    },
+    {
       "domain": [
-        "vowifi.apple.com",
-        "entitlement.apple.com",
         "gs-loc.apple.com",
-        "wallet.apple.com",
-        "apple-finance.apple.com",
-        "smp-device-content.apple.com",
+        "gsp-ssl.ls.apple.com",
+        "gsp64-ssl.ls.apple.com",
         "amp-api-payments.apps.apple.com",
         "gsa.apple.com",
         "gsas.apple.com",
@@ -53,13 +57,24 @@
         "stun2.l.google.com",
         "stun3.l.google.com",
         "stun4.l.google.com"
-      ],
+      ]
+    },
+    {
       "domain_suffix": [
-        "ls.apple.com",
+        "vowifi.apple.com",
+        "entitlement.apple.com",
         "ess.apple.com",
         "albert.apple.com",
+        "appattest.apple.com",
+        "devicecheck.apple.com",
+        "wallet.apple.com",
+        "apple-finance.apple.com",
         "passkit.apple.com",
+        "smp-device-content.apple.com",
         "smp-device.apple.com",
+        "applepay.apple.com",
+        "apple-pay-gateway.apple.com",
+        "apple-pay-gateway-cert.apple.com",
         "identity.apple.com",
         "buy.itunes.apple.com",
         "buy.itunes-apple.com.akadns.net",
@@ -124,11 +139,15 @@
         "browserleaks.com",
         "pixelscan.net",
         "scamalytics.com"
-      ],
-      "domain_regex": [
+      ]
+    },
+    {
+      "domain_keyword": [
         "fpinit",
-        "-buy\\.itunes\\.apple\\.com$"
-      ],
+        "-buy.itunes.apple.com"
+      ]
+    },
+    {
       "ip_cidr": [
         "107.122.31.0/24",
         "206.29.177.0/24",
