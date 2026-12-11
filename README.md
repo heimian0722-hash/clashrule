@@ -151,11 +151,11 @@ windows nekoray、v2rayN
 
 
 以下我openclash设置（旁路由，性能上强，不会dns泄露）
+<img width="796" height="568" alt="image" src="https://github.com/user-attachments/assets/22d00e8d-eb58-4c1f-b174-c4d327278582" />
 <img width="1088" height="840" alt="捕获" src="https://github.com/user-attachments/assets/fe657b09-a9ac-4f87-94dc-8e39a00a7ba7" />
 <img width="956" height="719" alt="image" src="https://github.com/user-attachments/assets/c67a6bfb-dd7f-45dd-87c4-538201328d0f" />
 <img width="750" height="257" alt="image" src="https://github.com/user-attachments/assets/f7220e03-2ced-4c1d-9590-f17c19e03cdc" />
 <img width="992" height="238" alt="image" src="https://github.com/user-attachments/assets/33b139c2-8dab-42b5-8243-24058e58ca5d" />
-<img width="796" height="568" alt="image" src="https://github.com/user-attachments/assets/22d00e8d-eb58-4c1f-b174-c4d327278582" />
 <img width="1472" height="712" alt="image" src="https://github.com/user-attachments/assets/842af5fb-5341-44b5-9e95-fe57c582ddd4" />
 <img width="1414" height="873" alt="image" src="https://github.com/user-attachments/assets/3303a45d-26b2-49e2-8abd-217b0581c7c1" />
 
@@ -213,7 +213,7 @@ windows nekoray、v2rayN
 
 '+.edgekey.net': [https://8.8.8.8/dns-query, https://1.1.1.1/dns-query]
 
-<img width="952" height="758" alt="image" src="https://github.com/user-attachments/assets/5dcb0c99-dd67-491d-a68c-58d415b6df22" />
+<img width="989" height="764" alt="image" src="https://github.com/user-attachments/assets/cdfbe9ba-d080-47f1-b97a-015c093098a4" />
 
 **三个DNS服务器组全部取消，不贴图了别漏了设置，用上游主路由分配的默认dns**
 
