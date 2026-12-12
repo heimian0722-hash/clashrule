@@ -1,5 +1,12 @@
 **翻墙软件 软路由 mihomo / singbox 防DNS泄漏、分流规则配置 全平台 机场推荐 静态住宅**
 
+目前看mihomo发展比较久更成熟，clash的规则通用性高，配置文件能手搓，语言规则简单明了；
+
+但singbox内核更全平台，就是软件知名度不高，生态也够用，但是手搓规则够累人，得靠ai/转换工具；
+
+本人正在过渡，从mihomo切到singbox全平台~
+
+
 **1、clash-防DNS泄漏.yaml**
 ----clash多端共用配置文件模板（理论上适用于所有mihomo(clash.meta) 开发的软件 ）
 
@@ -41,9 +48,9 @@
 ----**Stash软件收费**，ios美区5.99刀，mac端更贵188，但是确实功能强大
 ----iOS/MAC-stash自行复制代码，需要添加机场信息，改成yaml导入Stash，选用更新，启动
 
-**5、karing（支持IOS\MAC\Android\Windows\Linux）**
+**5、karing（singbox）（支持IOS\MAC\Android\Windows\Linux）**
 
-----**karing软件免费，首选**
+----**karing软件，免费首选，核心闭源**
 ----设置好DNS及分流即可达成效果，开发项目地址https://github.com/KaringX
 ----karing Android/ios/Windows测试通过没问题，但mac端存在dns泄露（可能我mac系统版本太老的问题，目前设备较老，就只能到13），mac/linux自行测试使用；
 
