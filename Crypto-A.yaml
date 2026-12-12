@@ -1,66 +1,117 @@
+# B 组：国际离岸与亚太合规交易所 (建议走台湾/新加坡节点)
+# 包含：Binance、OKX、Bybit、Bitget、Gate、MEXC、Backpack、dtcpay、nevrless 及主流离岸交易所
 payload:
-  # ==========================================
-  # 抓包新增：核心风控与身份验证
-  # ==========================================
-  # 核心合规/反欺诈 SDK（Ether.fi Cash 等出金与开卡关键）
-  - DOMAIN-SUFFIX,sardine.ai
-  # 嵌入式 MPC 钱包与登录授权
-  - DOMAIN-SUFFIX,privy.io
-  # 钱包交互网关与弹窗组件
-  - DOMAIN-SUFFIX,walletconnect.com
-  - DOMAIN-SUFFIX,walletconnect.org
-  - DOMAIN-SUFFIX,web3modal.com
-  - DOMAIN-SUFFIX,web3modal.org
+  # --- Binance (币安) ---
+  - DOMAIN-SUFFIX,binance.com
+  - DOMAIN-SUFFIX,binance.me
+  - DOMAIN-SUFFIX,binance.info
+  - DOMAIN-SUFFIX,binance.net
+  - DOMAIN-SUFFIX,binance.org
+  - DOMAIN-SUFFIX,binance.cloud
+  - DOMAIN-SUFFIX,binanceapi.com
+  - DOMAIN-SUFFIX,binancecnt.com
+  - DOMAIN-SUFFIX,binancefuture.com
+  - DOMAIN-SUFFIX,binancezh.com
+  - DOMAIN-SUFFIX,binancezh.pro
+  - DOMAIN-SUFFIX,bnbstatic.com
+  - DOMAIN-SUFFIX,bntrace.com
+  - DOMAIN-SUFFIX,binance.charity
+  - DOMAIN-SUFFIX,binance.co
+  - DOMAIN-SUFFIX,binancezh.be
+  - DOMAIN-SUFFIX,binancezh.biz
+  - DOMAIN-SUFFIX,binancezh.cc
+  - DOMAIN-SUFFIX,binancezh.co
+  - DOMAIN-SUFFIX,binancezh.info
+  - DOMAIN-SUFFIX,binancezh.ink
+  - DOMAIN-SUFFIX,binancezh.kim
+  - DOMAIN-SUFFIX,binancezh.link
+  - DOMAIN-SUFFIX,binancezh.live
+  - DOMAIN-SUFFIX,binancezh.mobi
+  - DOMAIN-SUFFIX,binancezh.net
+  - DOMAIN-SUFFIX,binancezh.sh
+  - DOMAIN-SUFFIX,binancezh.top
+  - DOMAIN-SUFFIX,bnappzh.co
+  - DOMAIN-SUFFIX,bnbzh.ac
 
-  # ==========================================
-  # 抓包新增：卡管与 Apple/Google Pay 令牌化
-  # ==========================================
-  # 虚拟卡查看与手机钱包绑卡底层
-  - DOMAIN-SUFFIX,meawallet.app
+  # --- OKX (欧易) ---
+  - DOMAIN-SUFFIX,okx.com
+  - DOMAIN-SUFFIX,my.okx.com
+  - DOMAIN-SUFFIX,okg.com
+  - DOMAIN-SUFFIX,okex.com
+  - DOMAIN-SUFFIX,oklink.com
+  - DOMAIN-SUFFIX,okx-dns.com
+  - DOMAIN-SUFFIX,okx-dns1.com
+  - DOMAIN-SUFFIX,okx-dns2.com
+  - DOMAIN-SUFFIX,okx.cn
+  - DOMAIN-SUFFIX,okex.me
+  - DOMAIN-SUFFIX,okex.pro
 
-  # ==========================================
-  # Plasma 生态 (含抓包支付后端)
-  # ==========================================
-  - DOMAIN-SUFFIX,plasma.to
-  - DOMAIN-SUFFIX,plasmascan.org
-  # Plasma One 核心支付接口与 WebSocket
-  - DOMAIN-SUFFIX,plasma-one.tech
+  # --- Bybit ---
+  - DOMAIN-SUFFIX,bybit.com
+  - DOMAIN-SUFFIX,bytick.com
+  - DOMAIN-SUFFIX,bybit.io
+  - DOMAIN-SUFFIX,bybit.biz
+  - DOMAIN-SUFFIX,bybit.cc
+  - DOMAIN-SUFFIX,bybit-asia.com
+  - DOMAIN-SUFFIX,bybitcn.com
+  - DOMAIN-SUFFIX,bybitglobal.com
+  - DOMAIN-SUFFIX,bybit-exchange.com
+  - DOMAIN-SUFFIX,bybitproxy.com
+  - DOMAIN-SUFFIX,bybit-tw.com
+  - DOMAIN-SUFFIX,bybitapp-tw.com
+  - DOMAIN-SUFFIX,bybit.nl
+  - DOMAIN-SUFFIX,bybit.hk
 
-  # ==========================================
-  # Ether.fi 生态 (LST 与 Cash 信用卡)
-  # ==========================================
-  - DOMAIN-SUFFIX,ether.fi
+  # --- Bitget ---
+  - DOMAIN-SUFFIX,bgstatic.com
+  - DOMAIN-SUFFIX,bgwallet.com
+  - DOMAIN-SUFFIX,bitget.com
+  - DOMAIN-SUFFIX,bitget.tv
+  - DOMAIN-SUFFIX,bitgetapi.com
+  - DOMAIN-SUFFIX,bitgetapp.com
+  - DOMAIN-SUFFIX,bitgetapps.com
+  - DOMAIN-SUFFIX,bitget-sg.com
+  - DOMAIN-SUFFIX,bitget.global
+  - DOMAIN-SUFFIX,kbitget.com
+  - DOMAIN-SUFFIX,krbitget.com
 
-  # ==========================================
-  # 稳定币支付卡与出金
-  # ==========================================
-  - DOMAIN-SUFFIX,kast.finance
-  - DOMAIN-SUFFIX,kastfinance.app
+  # --- Gate.io (芝麻开门) ---
+  - DOMAIN-SUFFIX,gate.io
+  - DOMAIN-SUFFIX,gateio.live
+  - DOMAIN-SUFFIX,gateio.pro
+  - DOMAIN-SUFFIX,gateio.services
+  - DOMAIN-SUFFIX,gate-tw.com
+  - DOMAIN-SUFFIX,gate.com
+  - DOMAIN-SUFFIX,gateweb.org
+  - DOMAIN-SUFFIX,gateimg.com
+  - DOMAIN-SUFFIX,gateshort.com
 
-  # ==========================================
-  # Coinbase 与 Base 原生生态
-  # ==========================================
-  - DOMAIN-SUFFIX,coinbase.com
-  - DOMAIN-SUFFIX,coinbasecloud.net
-  - DOMAIN-SUFFIX,coinbasecloud.dev
-  - DOMAIN-SUFFIX,coinbasewallet.com
-  - DOMAIN-SUFFIX,cb.id
-  - DOMAIN-SUFFIX,base.org
-  - DOMAIN-SUFFIX,basescan.org
+  # --- MEXC (抹茶) ---
+  - DOMAIN-SUFFIX,mexc.com
+  - DOMAIN-SUFFIX,mexc-taiwan.com
+  - DOMAIN-SUFFIX,mexc.land
+  - DOMAIN-SUFFIX,mexc.global
+  - DOMAIN-SUFFIX,mexcdm.com
+  - DOMAIN-SUFFIX,mexc-support.com
 
-  # ==========================================
-  # Kraken
-  # ==========================================
-  - DOMAIN-SUFFIX,kraken.com
-  - DOMAIN-SUFFIX,kraken-assets.com
-  - DOMAIN-SUFFIX,cryptowat.ch
+  # --- Backpack & Coral ---
+  - DOMAIN-SUFFIX,backpack.exchange
+  - DOMAIN-SUFFIX,backpack.app
+  - DOMAIN-SUFFIX,backpack.network
+  - DOMAIN-SUFFIX,coral.cc
 
-  # ==========================================
-  # 合规法币通道与稳定币基础设施
-  # ==========================================
-  - DOMAIN-SUFFIX,circle.com
-  - DOMAIN-SUFFIX,usdc.com
-  # ACH 绑卡与账户验证
-  - DOMAIN-SUFFIX,plaid.com
-  # 即时转账网关
-  - DOMAIN-SUFFIX,trustly.com
+  # --- dtcpay & nevrless ---
+  - DOMAIN-SUFFIX,dtcpay.com
+  - DOMAIN-SUFFIX,dtcpay.io
+  - DOMAIN-SUFFIX,nevrless.com
+  - DOMAIN-SUFFIX,nevrless.io
+
+  # --- 其他常用离岸与二线交易所 ---
+  - DOMAIN-SUFFIX,kucoin.com
+  - DOMAIN-SUFFIX,kucoin.net
+  - DOMAIN-SUFFIX,woo.org
+  - DOMAIN-SUFFIX,htx.com
+  - DOMAIN-SUFFIX,huobi.com
+  - DOMAIN-SUFFIX,phemex.com
+  - DOMAIN-SUFFIX,bitmex.com
+  - DOMAIN-SUFFIX,bitfinex.com
