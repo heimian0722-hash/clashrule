@@ -38,7 +38,7 @@
 
 **3、karing（singbox）**
 
-支持IOS\MAC\Android\Windows\Linux，免费首选，核心闭源
+免费，支持IOS\MAC\Android\Windows\Linux，核心闭源
 
 设置好DNS及分流即可达成效果，开发项目地址https://github.com/KaringX
 
@@ -64,7 +64,7 @@ lazy-0.conf配置文件，懒人配置，补充修改了自身需求部分，可
 
 **6、clash verge（mihomo）**
 
-软件免费，首选----全局扩展脚本防DNS泄露-xiaolin007.js
+免费，首选----全局扩展脚本防DNS泄露-xiaolin007.js
 
 ----Windows/MAC-clash verge 全局扩展脚本  .js脚本文件
 
