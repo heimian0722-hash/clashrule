@@ -7,7 +7,7 @@
 **2、本地-rule模板.yaml、meta-rule.ini**
 ----openclash，开源免费，软路由首选
 
-----本地-rule.yaml 不会受订阅转化服务器干扰节点参数，不怕订阅泄漏，直接下载，自己按要求添加机场订阅链接 和 机场名称，导入openclash，启用
+----本地-rule.yaml 不会受订阅转化服务器干扰节点参数，不怕订阅泄漏，直接下载，自己按要求添加机场订阅链接 和 机场名称，导入openclash（mihomo），启用
 
 ----meta-rule.ini openclash在线订阅转换模板，直接食用https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/meta-rule.ini
 
@@ -18,7 +18,7 @@
 
 
 
-**发现shellcrash singbox内核，在软路由里面目前最满意（2026.12.12）**
+**发现shellcrash（singbox），在软路由里面目前最满意（2026.12.12）**
 
 **优点:直连流量不过核心，不会卡死响应，整体文件小，占用资源、存储、内存低，支持xudp UoT；**
 
