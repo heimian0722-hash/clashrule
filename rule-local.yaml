@@ -13,6 +13,7 @@ mode: rule
 log-level: warning
 ipv6: false
 keep-alive-interval: 15
+unified-delay: true
 external-controller: 0.0.0.0:9090
 
 ntp:
@@ -25,23 +26,29 @@ dns:
   enable: true
   listen: 0.0.0.0:1053
   ipv6: false
+  respect-rules: true
   default-nameserver:
     - 223.5.5.5
     - 119.29.29.29
-    - 8.8.8.8
+  proxy-server-nameserver:
+    - https://223.5.5.5/dns-query
+    - https://223.6.6.6/dns-query
+  direct-nameserver:
+    - https://223.5.5.5/dns-query
+    - https://223.6.6.6/dns-query
   nameserver:
-    - https://dns.alidns.com/dns-query
-    - https://doh.pub/dns-query
-  fallback:
     - https://1.1.1.1/dns-query
-    - https://cloudflare-dns.com/dns-query
-    - https://dns.google/dns-query
-  fallback-filter:
-    geoip: true
-    geoip-code: CN
+    - https://8.8.8.8/dns-query
+  nameserver-policy:
+    "geosite:private,cn,apple@cn":
+      - https://223.5.5.5/dns-query
+      - https://223.6.6.6/dns-query
+    "geosite:geolocation-!cn":
+      - https://1.1.1.1/dns-query
+      - https://8.8.8.8/dns-query
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
-fake-ip-filter:
+  fake-ip-filter:
     - "+.lan"
     - "+.local"
     - "WORKGROUP"
@@ -72,6 +79,11 @@ fake-ip-filter:
     - "+.vzwwo.com"
     - "+.att.net"
     - "epdg.epc.att.net"
+    - "geosite:private"
+    - "geosite:apple@cn"
+    - "+.cdn-apple.com"
+    - "+.mzstatic.com"
+    - "+.aaplimg.com"
 
 proxies:    #添加静态节点信息,ip端口用户用户名密码等
   - name: "🇺🇸 美国家宽COX"
