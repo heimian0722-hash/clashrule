@@ -4,14 +4,12 @@
 
 但singbox内核更全平台，就是软件知名度不高，生态也够用，但是手搓规则够累人，得靠ai/转换工具，设备方便用；
 
-本人正在过渡，从mihomo切到singbox全平台~
+本人正在过渡，从mihomo切到singbox全平台~适合自己的最好，但是openclash绝对值得你学会，shellcrash绝对会给你惊喜
 
 
-**1、clash-防DNS泄漏.yaml**
-----clash多端共用配置文件模板（理论上适用于所有mihomo(clash.meta) 开发的软件 ）
+----------------------------------------------------------------------------------------------------------
 
-
-**2、本地-rule模板.yaml、meta-rule.ini**
+**1、本地-rule模板.yaml、meta-rule.ini**
 
 ----openclash（mihomo）代理软件，开源免费，软路由安装 小白入门首选，其他passwall homeproxy 都好反人类，那么复杂
 
@@ -36,28 +34,38 @@
 
 
 
-**3、全局扩展脚本防DNS泄露-xiaolin007.js**
-
-----**clash verge软件免费，首选**
-----Windows/MAC-clash verge 全局扩展脚本  .js脚本文件
-----优先用xiaolin007分地区版本，acrtion版本需要开启严格路由，xiaolin007版本可直接使用
-----代理-规则-全局扩展脚本，右键编辑，直接粘贴替换原来的，保存即可
-
-**4、Stash-防DNS泄露.ini**
-
-----**Stash软件收费**，ios美区5.99刀，mac端更贵188，但是确实功能强大
-----iOS/MAC-stash自行复制代码，需要添加机场信息，改成yaml导入Stash，选用更新，启动
-
-**5、karing（singbox）（支持IOS\MAC\Android\Windows\Linux）**
+**2、karing（singbox）（支持IOS\MAC\Android\Windows\Linux）**
 
 ----**karing软件，免费首选，核心闭源**
 ----设置好DNS及分流即可达成效果，开发项目地址https://github.com/KaringX
 ----karing Android/ios/Windows测试通过没问题，但mac端存在dns泄露（可能我mac系统版本太老的问题，目前设备较老，就只能到13），mac/linux自行测试使用；
 
 
-**6、lazy-0.conf**
+**3、lazy-0.conf**
 
 **shadowrocket 配置文件，懒人配置，补充修改了自身需求部分，可以模仿着改，自己放github自己用**
+
+
+
+**4、clash-防DNS泄漏.yaml**
+----clash多端共用配置文件模板（理论上适用于所有mihomo(clash.meta) 开发的软件 ）
+
+
+
+**5、全局扩展脚本防DNS泄露-xiaolin007.js**
+
+----**clash verge软件免费，首选**
+----Windows/MAC-clash verge 全局扩展脚本  .js脚本文件
+----优先用xiaolin007分地区版本，acrtion版本需要开启严格路由，xiaolin007版本可直接使用
+----代理-规则-全局扩展脚本，右键编辑，直接粘贴替换原来的，保存即可
+
+
+
+**6、Stash-防DNS泄露.ini**
+
+----**Stash软件收费**，ios美区5.99刀，mac端更贵188，但是确实功能强大
+----iOS/MAC-stash自行复制代码，需要添加机场信息，改成yaml导入Stash，选用更新，启动
+
 
 **机场推荐**
 
