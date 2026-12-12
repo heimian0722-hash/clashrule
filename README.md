@@ -238,7 +238,7 @@ windows nekoray、v2rayN
 <img width="922" height="204" alt="image" src="https://github.com/user-attachments/assets/b133036c-10da-4b77-99fe-d2c856221afe" />
 代理配置
 <img width="633" height="583" alt="image" src="https://github.com/user-attachments/assets/f3355f3b-19a3-4b49-86e4-a422f9a33e20" />
-<img width="1022" height="717" alt="image" src="https://github.com/user-attachments/assets/80234f29-2b0b-443b-8a13-f5bb3a2660d0" />
+<img width="1015" height="640" alt="image" src="https://github.com/user-attachments/assets/2b33e1ab-1a61-43c0-b992-364c8e0eb176" />
 <img width="1005" height="445" alt="image" src="https://github.com/user-attachments/assets/19d6b5d1-414b-4b9d-b265-d28fb1dfe424" />
 <img width="660" height="499" alt="image" src="https://github.com/user-attachments/assets/75ba8853-9fb1-488d-ac4f-4017259aeb47" />
 <img width="605" height="866" alt="image" src="https://github.com/user-attachments/assets/c85dad27-4b72-4e22-a5c1-e0cfd912c7ad" />
