@@ -92,11 +92,13 @@
 
 **静态住宅ip推荐**
 
+目前我在用家宽云，但也是备用，其他都是以前测试过的，纯属告知使用体验结果
+
 **1、家宽云**
 
 https://vpn.qianlink.link/?ref=NHTQBZJRZC
 
-月付或永不过期流量流量，专门节点拉wificalling，纯净度可过银行要求，没有保证100%通过所有
+月付或永不过期流量流量，专门节点拉wificalling，纯净度可过银行要求，没有保证100%通过所有，每日还能签到送积分可兑换永久流量
 
 <img width="887" height="773" alt="image" src="https://github.com/user-attachments/assets/ac600010-9a63-4c5e-ac27-6bd0f43793ff" />
 
@@ -107,7 +109,7 @@ https://vpn.qianlink.link/?ref=NHTQBZJRZC
 
 https://wcloud.me/register?aff=vBK2oVdw
 
-纯净度目前机场遇到的最高，但是只有月付，没有永久 5倍 月付19/100G（20G）
+纯净度目前机场遇到的最高，但是只有月付，没有永久 5倍 月付21/100G（20G）
 
 <img width="892" height="690" alt="image" src="https://github.com/user-attachments/assets/138a6528-f52e-4fc7-887d-f8d71ecf919f" />
 
