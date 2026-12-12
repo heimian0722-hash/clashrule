@@ -1,4 +1,4 @@
-**翻墙防DNS泄漏 mihomo singbox DNS配置、分流规则 全平台IOS\MAC\Android\Windows\Linux\Openwrt 机场推荐 静态住宅**
+**翻墙软件 软路由 mihomo / singbox 防DNS泄漏、分流规则配置 全平台 机场推荐 静态住宅**
 
 **1、clash-防DNS泄漏.yaml**
 ----clash多端共用配置文件模板（理论上适用于所有mihomo(clash.meta) 开发的软件 ）
