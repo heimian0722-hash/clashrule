@@ -1,10 +1,16 @@
 **翻墙软件配置 软路由 mihomo / singbox 防DNS泄漏、分流规则 全平台 机场推荐 静态住宅**
 
-目前看mihomo发展比较久更成熟，clash的规则通用性高，配置文件能手搓，语言规则简单明了，人方便用；
 
-但singbox内核更全平台，就是软件知名度不高，生态也够用，但是手搓规则够累人，得靠ai/转换工具，设备方便用；
+**目前看mihomo发展比较久更成熟，clash的规则通用性高，配置文件能手搓，语言规则简单明了，人方便用；**
 
-本人正在过渡，从mihomo切到singbox全平台~适合自己的最好，但是openclash绝对值得你学会，shellcrash可能会给你惊喜
+**但singbox内核更全平台，就是软件知名度不高，生态也够用，但是手搓规则够累人，得靠ai/转换工具，设备方便用；**
+
+**本人正在过渡，从mihomo切到singbox全平台~适合自己的最好，但是openclash绝对值得你学会，shellcrash可能会给你惊喜**
+
+
+域名分类规则集yaml，已全部改成classical格式，openclash 的yaml、shadowrocket小火箭配置conf 都可以引用；
+
+域名分流规则集json，作为给singbox用的文件，karing等可以在分流规则详情内再添加引用；
 
 
 ---------------------------------------------------------------------------------------------------------------------
@@ -18,9 +24,6 @@
 ----meta-rule.ini openclash在线订阅转换模板，模板链接https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/meta-rule.ini
 
 
-域名分类规则集yaml，已全部改成classical格式，openclash 的yaml、shadowrocket小火箭配置conf 都可以引用；
-
-域名分流规则集json，作为给singbox用的文件，karing等可以在分流规则详情内再添加引用；
 
 
 
