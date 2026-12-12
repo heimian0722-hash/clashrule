@@ -7,7 +7,7 @@
 **2、本地-rule模板.yaml、meta-rule.ini**
 ----openclash，开源免费，软路由首选
 
-----本地-rule.yaml 不会受订阅转化服务器干扰节点参数，不怕订阅泄漏，直接下载，自己按要求添加机场订阅链接 和 机场名称，导入openclash，启用 **目前在用**
+----本地-rule.yaml 不会受订阅转化服务器干扰节点参数，不怕订阅泄漏，直接下载，自己按要求添加机场订阅链接 和 机场名称，导入openclash，启用
 
 ----meta-rule.ini openclash在线订阅转换模板，直接食用https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/meta-rule.ini
 
@@ -15,6 +15,17 @@
 域名分类规则集yaml，已全部改成classical格式，openclash 的yaml、shadowrocket小火箭配置conf 都可以引用；
 
 域名分流规则集json，作为给singbox用的文件，karing等可以在分流规则详情内再添加引用；
+
+
+
+**发现shellcrash singbox内核，在软路由里面目前最满意（2026.12.12）**
+
+**优点:直连流量不过核心，不会卡死响应，整体文件小，占用资源、存储、内存低，支持xudp UoT；**
+
+**缺点：安装升级都是命令行，没有ui前端，只有面板可以选择分组节点，配置文件编写不是很直观，只能上传导入运行；**  直接让ai给你转换
+
+**与openclash可以同时安装，但是不能同时运行，端口占用冲突，安装了shellcrash后记得完全关闭openclash的开机自动启动**
+
 
 
 **3、全局扩展脚本防DNS泄露-xiaolin007.js**
