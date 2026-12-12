@@ -6,9 +6,9 @@
 
 **2、本地-rule模板.yaml、meta-rule.ini**
 
-----openclash 代理软件，开源免费，软路由安装 小白入门首选，其他passwall homeproxy 都好反人类，那么复杂
+----openclash（mihomo）代理软件，开源免费，软路由安装 小白入门首选，其他passwall homeproxy 都好反人类，那么复杂
 
-----本地-rule.yaml 不会受订阅转化服务器干扰节点参数，不怕订阅泄漏，直接下载，自己按要求添加机场订阅链接 和 机场名称，导入openclash（mihomo），启用
+----本地-rule.yaml 不会受订阅转化服务器干扰节点参数，不怕订阅泄漏，直接下载，自己按要求添加机场订阅链接 和 机场名称，导入openclash，启用
 
 ----meta-rule.ini openclash在线订阅转换模板，直接食用https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/meta-rule.ini
 
