@@ -11,8 +11,6 @@
 a.9game.cn
 a.applovin.com
 a.wkanx.com
-a3.bytecdn.cn
-a3.pstatp.com
 aaid.umeng.com
 abtest.alibaba.com
 ad.12306.cn
@@ -115,7 +113,6 @@ alog.umengcloud.com
 alogs.umeng.com
 alogs.umengcloud.com
 analytics.126.net
-analytics.meituan.net
 analytics.samsungknox.com
 ap.51y5.net
 api-access.pangolin-sdk-toutiao-b.com
@@ -139,7 +136,6 @@ aspect-upush.umeng.com
 at.umeng.com
 atm.youku.com
 au.umeng.com
-auth.api.gitv.tv
 av1.xdrig.com
 baiduads.com
 baidutv.baidu.com
@@ -198,7 +194,6 @@ domob.cn
 domob.com.cn
 domob.org
 doubleclick.net
-dreport.meituan.net
 drmcmm.baidu.com
 dsp.toutiao.com
 dsp.youdao.com
@@ -232,7 +227,6 @@ gorgon.youdao.com
 gridsum.com
 gridsumdissector.cn
 gridsumdissector.com
-gvod.aiseejapp.atianqi.com
 hailiangyun.cn
 hc-ad.sm.cn
 hc.baidu.com
@@ -257,17 +251,13 @@ img.gdt.qq.com
 img1.czb365.com
 insurance.lianwifi.com
 iphonesubmissions.apple.com
-is.snssdk.com
 iyes.youku.com
 js.union-wifi.com
 jzt.jd.com
-kepler.jd.com
-keplerapi.jd.com
 kgipadstat.kugou.com
 kgipadstatbak.kugou.com
 kgstaticdlbssdlbig.tx.kugou.com
 kuaishouad.com
-lkme.cc
 log-api.pangolin-sdk-toutiao-b.com
 log-api.pangolin-sdk-toutiao.com
 log-dmp.suishenyun.cn
@@ -286,7 +276,6 @@ m.atm.youku.com
 m.panda.voiceads.cn
 ma.baidu.com
 mars-xlog.jd.com
-me.api.moji.com
 medicine.lanjiyin.com.cn
 metok.sys.miui.com
 metrics.data.hicloud.com
@@ -298,7 +287,6 @@ metrics1.data.hicloud.com
 mi.gdt.qq.com
 miaozhen.com
 misc.in.duokanbox.com
-mishop.pandora.xiaomi.com
 mitv.tracking.miui.com
 mmad.qq.com
 mobads-logs.baidu.com
@@ -324,14 +312,9 @@ o2o.api.xiaomi.com
 oc.umeng.com
 omgmta.play.aiseet.atianqi.com
 onetrack.mi.com
-open.e.kuaishou.com
-open.kuaishou.com
 optimus-ads.amap.com
 optimus-ads.amap.com.w.alikunlun.com
 ossp.voicecloud.cn
-p3-pack.byteimg.com
-p3.pstatp.com
-p6-pack.byteimg.com
 pangle.io
 pangleglobal.com
 pangolin-sdk-toutiao-b.com
@@ -345,7 +328,6 @@ pdds.ucweb.com
 pgdt.ugdtimg.com
 pglstatp-toutiao.com
 plbslog.umeng.com
-policy.jd.com
 pos.baidu.com
 prod-a.applovin.com
 prod-ms.applovin.com
@@ -353,7 +335,6 @@ promotion-partner.kuaishou.com
 puds.ucweb.com
 px.ucweb.com
 r.browser.miui.com
-r1.ykimg.com
 rayjump.com
 report.gdt.qq.com
 rescn.u3.ucweb.com
@@ -361,10 +342,6 @@ rich.kuwo.cn
 rt-m.kugou.com
 rt.applovin.com
 rtmretry.kugou.com
-s1.pstatp.com
-s2.pstatp.com
-s3.pstatp.com
-s3a.pstatp.com
 samsungads.com
 saveu0-normal-lf.zijieapi.com
 saveu1-normal-lf.zijieapi.com
@@ -417,8 +394,6 @@ tk.baidu.com
 tmead.y.qq.com
 tmeadbak.y.qq.com
 tongji.meizu.com
-tosv.boe.byted.org
-tosv.byted.org
 track.baidu.com
 track.gdt.qq.com
 track.huichuan.sm.cn
@@ -431,8 +406,6 @@ trackercdnbj.kugou.com
 tracking.coloros.com
 tracking.miui.com
 tunion-api.m.taobao.com
-tv.aiseet.atianqi.com
-tv.weixin.pandora.xiaomi.com
 tvapi.kuyun.com
 u-aix-files.oss-cn-zhangjiakou.aliyuncs.com
 ubixioe.com
@@ -445,7 +418,6 @@ union.huawei.com
 union.oppomobile.com
 union.taobao.com
 union.vivo.com
-upgrade.mishop.pandora.xiaomi.com
 upgrade.xl9.xunlei.com
 urchin.lstat.youku.com
 utoken.umeng.com
@@ -470,13 +442,11 @@ vid.applovin.com
 vid.atm.youku.com
 vs10.bj2ct.u3.ucweb.com
 vtrack.vivo.com.cn
-vv.play.aiseet.atianqi.com
 walp.atm.youku.com
 wanfeng1.com
 wep016.top
 win-stock.com.cn
 win.gdt.qq.com
-wmlog.meituan.com
 wn.pos.baidu.com
 woodpecker.uc.cn
 www.qmlog.cn
