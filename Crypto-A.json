@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "sardine.ai",
+        "privy.io",
+        "walletconnect.com",
+        "walletconnect.org",
+        "web3modal.com",
+        "web3modal.org",
+        "meawallet.app",
+        "plasma.to",
+        "plasmascan.org",
+        "plasma-one.tech",
+        "ether.fi",
+        "kast.finance",
+        "kastfinance.app",
+        "coinbase.com",
+        "coinbasecloud.net",
+        "coinbasecloud.dev",
+        "coinbasewallet.com",
+        "cb.id",
+        "base.org",
+        "basescan.org",
+        "kraken.com",
+        "kraken-assets.com",
+        "cryptowat.ch",
+        "circle.com",
+        "usdc.com",
+        "plaid.com",
+        "trustly.com"
+      ]
+    }
+  ]
+}
