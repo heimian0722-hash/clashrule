@@ -221,8 +221,37 @@ windows nekoray、v2rayN
 
 ---------------------------------------------------------------------------------------------------------------------
 
+**以下是Nikki设置 旁路由**
 
-以下openclash设置（旁路由）
+配置文件与openclash同一个yaml
+
+<img width="1032" height="802" alt="image" src="https://github.com/user-attachments/assets/aabcb336-e6da-489c-9cd6-4a4ba7d1c6fa" />
+<img width="1003" height="579" alt="image" src="https://github.com/user-attachments/assets/614b42ec-4b90-41a4-9fc6-8b23c7c2d7bd" />
+<img width="1030" height="843" alt="image" src="https://github.com/user-attachments/assets/7d313aec-85c3-4f41-ba4d-c5b0eaabbbb3" />
+<img width="949" height="703" alt="image" src="https://github.com/user-attachments/assets/329897cb-8841-49cc-ad77-b6a1cc421b1e" />
+<img width="1012" height="684" alt="image" src="https://github.com/user-attachments/assets/23523109-c8d4-4643-b2d6-e12732e72a38" />
+<img width="999" height="613" alt="image" src="https://github.com/user-attachments/assets/b5aaaa17-6489-491a-b35c-072cc16cc008" />
+<img width="968" height="855" alt="image" src="https://github.com/user-attachments/assets/934303a6-0d38-444b-91ad-13c25ed6c75d" />
+<img width="987" height="849" alt="image" src="https://github.com/user-attachments/assets/62c61af5-ecec-44d9-86eb-56146afaeb30" />
+<img width="944" height="869" alt="image" src="https://github.com/user-attachments/assets/8b46ad2c-797c-42be-a650-0600cf2005a9" />
+<img width="945" height="583" alt="image" src="https://github.com/user-attachments/assets/5b123b5c-55a3-4bd4-9291-d68e0e2bfcd9" />
+<img width="922" height="204" alt="image" src="https://github.com/user-attachments/assets/b133036c-10da-4b77-99fe-d2c856221afe" />
+代理配置
+<img width="633" height="583" alt="image" src="https://github.com/user-attachments/assets/f3355f3b-19a3-4b49-86e4-a422f9a33e20" />
+<img width="1022" height="717" alt="image" src="https://github.com/user-attachments/assets/80234f29-2b0b-443b-8a13-f5bb3a2660d0" />
+<img width="1005" height="445" alt="image" src="https://github.com/user-attachments/assets/19d6b5d1-414b-4b9d-b265-d28fb1dfe424" />
+<img width="660" height="499" alt="image" src="https://github.com/user-attachments/assets/75ba8853-9fb1-488d-ac4f-4017259aeb47" />
+<img width="605" height="866" alt="image" src="https://github.com/user-attachments/assets/c85dad27-4b72-4e22-a5c1-e0cfd912c7ad" />
+
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+
+**以下openclash设置（旁路由）**
+
 <img width="796" height="568" alt="image" src="https://github.com/user-attachments/assets/22d00e8d-eb58-4c1f-b174-c4d327278582" />
 <img width="1407" height="723" alt="image" src="https://github.com/user-attachments/assets/34347c3e-89a8-463a-b3d7-c7e685ecbbd8" />
 <img width="1291" height="873" alt="image" src="https://github.com/user-attachments/assets/3111bdf4-28f0-47a8-bbd0-c0937d8c7d8b" />
@@ -305,3 +334,8 @@ windows nekoray、v2rayN
 <img width="629" height="777" alt="image" src="https://github.com/user-attachments/assets/fcd6c579-c95c-4bb8-b1b8-3375c8357e45" />
 
 就以上设置，再不懂很多讲解的
+
+
+
+
+
