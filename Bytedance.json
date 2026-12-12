@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "tiktok.com",
+        "tiktokv.com",
+        "tiktokcdn.com",
+        "tiktokcdn-us.com",
+        "tiktokcdn-eu.com",
+        "tik-tokapi.com",
+        "musical.ly",
+        "muscdn.com",
+        "ttoversea.net",
+        "ibytedtos.com",
+        "ibyteimg.com",
+        "byteoversea.com",
+        "byteoversea.net",
+        "capcut.com",
+        "capcut.net",
+        "capcut.io",
+        "capcutstatic.com",
+        "lvv-be.com",
+        "larksuite.com",
+        "larkoffice.com",
+        "larksuitecdn.com",
+        "larksuiteapi.com",
+        "byteplus.com",
+        "byteplusapi.com",
+        "byteplusefi.com",
+        "bplslb.com",
+        "isnssdk.com",
+        "sgsnssdk.com",
+        "i18n-pglstatp.com"
+      ]
+    }
+  ]
+}
