@@ -23,7 +23,7 @@
 
 ----meta-rule.ini openclash在线订阅自定义模板，转换机场订阅文件，让机场节点与分流规则重新生成配置文件，模板链接https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/meta-rule.ini
 
-
+---------------------------------------------------------------------------------------------------------------------
 
 
 **2、shellcrash（singbox），软路由里目前最满意（2026.12.12）**
