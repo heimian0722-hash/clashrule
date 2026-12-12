@@ -5,7 +5,8 @@
 
 
 **2、本地-rule模板.yaml、meta-rule.ini**
-----openclash，开源免费，软路由安装 小白首选
+
+----openclash 软件，开源免费，软路由安装 小白入门首选，其他passwall homeproxy 都好反人类，那么复杂还运行不了
 
 ----本地-rule.yaml 不会受订阅转化服务器干扰节点参数，不怕订阅泄漏，直接下载，自己按要求添加机场订阅链接 和 机场名称，导入openclash（mihomo），启用
 
