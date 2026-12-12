@@ -21,7 +21,7 @@
 
 ----本地-rule.yaml 不会受订阅转化服务器干扰节点参数，不怕订阅泄漏，直接下载，自己按要求添加机场订阅链接 和 机场名称，导入openclash，启用
 
-----meta-rule.ini openclash在线订阅转换模板，模板链接https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/meta-rule.ini
+----meta-rule.ini openclash在线订阅自定义模板，转化你原来的机场订阅文件，让机场节点与你的分流规则合在一起成新的配置文件，模板链接https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/meta-rule.ini
 
 
 
