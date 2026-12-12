@@ -12,6 +12,7 @@ allow-lan: true
 mode: rule
 log-level: warning
 ipv6: false
+keep-alive-interval: 15
 external-controller: 0.0.0.0:9090
 
 ntp:
