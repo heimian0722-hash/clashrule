@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "wise.com",
+        "wise.net",
+        "transferwise.com",
+        "ifastgb.com",
+        "ifastgb.co.uk",
+        "myfin.bg",
+        "myfin.com",
+        "n26.com",
+        "tech26.de",
+        "number26.de",
+        "yuh.com",
+        "swissquote.com",
+        "swissquote.ch",
+        "swissquote.lu",
+        "dukascopy.com",
+        "dukascopy.bank",
+        "dukascopy.ch",
+        "postfinance.ch"
+      ]
+    }
+  ]
+}
