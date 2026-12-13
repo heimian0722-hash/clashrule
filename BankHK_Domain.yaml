@@ -109,3 +109,5 @@ payload:
   - DOMAIN-SUFFIX,lexisnexis.com
   - DOMAIN-SUFFIX,jumio.com
   - DOMAIN-SUFFIX,onfido.com
+  - DOMAIN-SUFFIX,ap18.zimperium.com
+  - DOMAIN-SUFFIX,ap18-cdn.zimperium.com
