@@ -133,7 +133,6 @@ rules:
   - GEOIP,telegram,📨 Telegram,no-resolve
   - GEOSITE,netflix,🎥 Netflix
   - GEOSITE,tiktok,🎵 TikTok
-  - RULE-SET,tiktok-ext,🎵 TikTok
   - GEOSITE,notion,📦 Notion
   - GEOSITE,github,🧑‍💻 GitHub
   - GEOSITE,bing,🖥️ Bing
@@ -443,13 +442,6 @@ rule-providers:
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Telegram.yaml"
     path: ./rules/tg.yaml
-    interval: 86400
-  tiktok-ext:
-    <<: *github_header
-    type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Bytedance.yaml"
-    path: ./rules/tiktok_ext.yaml
     interval: 86400
   cn-direct-domain:
     <<: *github_header
