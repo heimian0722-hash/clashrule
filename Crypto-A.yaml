@@ -13,11 +13,8 @@ payload:
   - DOMAIN-SUFFIX,basescan.org
 
   # ==========================================
-  # 2. Kraken & Gemini 交易所
+  # 2. Gemini 交易所
   # ==========================================
-  - DOMAIN-SUFFIX,kraken.com
-  - DOMAIN-SUFFIX,kraken.io
-  - DOMAIN-SUFFIX,kraken-assets.com
   - DOMAIN-SUFFIX,cryptowat.ch
   - DOMAIN-SUFFIX,gemini.com
 
