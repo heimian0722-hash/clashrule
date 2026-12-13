@@ -112,15 +112,15 @@ rules:
   - RULE-SET,wificalling,📞 Wi-Fi Calling
   - RULE-SET,bank-us,🇺🇸 BankUS
   - RULE-SET,shop-us,🇺🇸 BankUS
+  - RULE-SET,ai-domain,🧠 AI
+  - GEOSITE,category-ai-!cn,🧠 AI
   - RULE-SET,reject,🛑 净化拦截
   - RULE-SET,reject-cn,🛑 净化拦截
   - GEOSITE,adobe,🟥 Adobe
-  - GEOSITE,apple,🍎 Apple
-  - RULE-SET,ai-domain,🧠 AI
-  - GEOSITE,category-ai-!cn,🧠 AI
   - GEOSITE,youtube,🎬 YouTube
   - GEOSITE,google,🔎 Google
   - GEOIP,google,🔎 Google,no-resolve
+  - GEOSITE,apple,🍎 Apple
   - RULE-SET,bank-hk,🇭🇰 BankHK
   - RULE-SET,bank-eu,🇪🇺 BankEU
   - RULE-SET,crypto-a,💰 币圈A
@@ -151,6 +151,7 @@ rules:
   - RULE-SET,cncidr,DIRECT,no-resolve
   - MATCH,🐟 漏网之鱼
 
+
 proxy-groups:
   - name: 🚀 手动选择
     type: select
@@ -176,7 +177,7 @@ proxy-groups:
 
   - name: ♻️ 自动选择
     type: url-test
-    url: http://www.gstatic.com/generate_204
+    url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 100
     <<: *use-all
@@ -184,7 +185,7 @@ proxy-groups:
   - name: 📡 倍率节省
     type: url-test
     filter: "0.1|0.01|0.001|0.05"
-    url: http://www.gstatic.com/generate_204
+    url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 100
     <<: *use-all
@@ -316,7 +317,7 @@ proxy-groups:
 
   - name: 🇭🇰 HK
     type: url-test
-    url: http://www.gstatic.com/generate_204
+    url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 100
     filter: "(?i)(🇭🇰|香港|\\bHK\\b|hongkong)"
@@ -324,7 +325,7 @@ proxy-groups:
 
   - name: 🇸🇬 SG
     type: url-test
-    url: http://www.gstatic.com/generate_204
+    url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 100
     filter: "(?i)(🇸🇬|新加坡|\\bSG\\b|singapore)"
@@ -332,7 +333,7 @@ proxy-groups:
 
   - name: 🇹🇼 TW
     type: url-test
-    url: http://www.gstatic.com/generate_204
+    url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 100
     filter: "(?i)(🇹🇼|台湾|\\bTW\\b|taiwan|taipei|hinet)"
@@ -340,7 +341,7 @@ proxy-groups:
 
   - name: 🇯🇵 JP
     type: url-test
-    url: http://www.gstatic.com/generate_204
+    url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 100
     filter: "(?i)(🇯🇵|日本|\\bJP\\b|tokyo|osaka)"
@@ -369,7 +370,7 @@ rule-providers:
   reject-cn:
     <<: *github_header
     type: http
-    behavior: classical
+    behavior: domain
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Reject_Domain.yaml"
     path: ./rules/reject_cn.yaml
     interval: 86400
