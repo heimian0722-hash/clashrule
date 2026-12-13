@@ -6,8 +6,8 @@ payload:
   - DOMAIN-SUFFIX,entitlement.apple.com
   - DOMAIN-SUFFIX,ess.apple.com
   - DOMAIN,gs-loc.apple.com
-  - DOMAIN,gsp-ssl.ls.apple.com
-  - DOMAIN,gsp64-ssl.ls.apple.com
+  - DOMAIN-SUFFIX,ls.apple.com
+  - DOMAIN-SUFFIX,ls-apple.com.akadns.net
   - DOMAIN-SUFFIX,albert.apple.com
   - DOMAIN-SUFFIX,appattest.apple.com
   - DOMAIN-SUFFIX,devicecheck.apple.com
@@ -43,6 +43,7 @@ payload:
   - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
   - DOMAIN,speedysub.itunes.apple.com
   - DOMAIN,mask-api.icloud.com
+  - DOMAIN,mask.icloud.com
 
   # ==========================================
   # 2. AT&T / Red Pocket App 专项强化 (含激活、网关、配置与App组件)

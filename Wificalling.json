@@ -11,8 +11,6 @@
     {
       "domain": [
         "gs-loc.apple.com",
-        "gsp-ssl.ls.apple.com",
-        "gsp64-ssl.ls.apple.com",
         "amp-api-payments.apps.apple.com",
         "gsa.apple.com",
         "gsas.apple.com",
@@ -27,6 +25,7 @@
         "bag-cdn.itunes-apple.com.akadns.net",
         "speedysub.itunes.apple.com",
         "mask-api.icloud.com",
+        "mask.icloud.com",
         "epdg.epc.mnc280.mcc310.pub.3gppnetwork.org",
         "ss.epdg.epc.mnc280.mcc310.pub.3gppnetwork.org",
         "epdg.epc.mnc410.mcc310.pub.3gppnetwork.org",
@@ -66,6 +65,8 @@
         "vowifi.apple.com",
         "entitlement.apple.com",
         "ess.apple.com",
+        "ls.apple.com",
+        "ls-apple.com.akadns.net",
         "albert.apple.com",
         "appattest.apple.com",
         "devicecheck.apple.com",

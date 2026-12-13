@@ -31,6 +31,7 @@ payload:
 - DOMAIN-SUFFIX,arcot.com
 - DOMAIN-SUFFIX,cybersource.com
 - DOMAIN-SUFFIX,ethoca.com
+- DOMAIN-SUFFIX,cardlytics.com
 
   # ==========================================
   # 2. 电子钱包与支付生态 (PayPal / Cash App / Venmo)
