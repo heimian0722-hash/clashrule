@@ -1,6 +1,6 @@
 payload:
   # ==========================================
-  # 1. 核心金融基础设施 (中间件/清算/跨境支付)
+  # 1. 核心金融基础设施 (中间件/清算/跨境支付/卡组织)
   # ==========================================
 - DOMAIN-SUFFIX,plaid.com
 - DOMAIN-SUFFIX,plaid.io
@@ -17,11 +17,16 @@ payload:
 - DOMAIN-SUFFIX,zelle.com
 - DOMAIN-SUFFIX,zellepay.com
 - DOMAIN-SUFFIX,stripe.com
+- DOMAIN-SUFFIX,stripe.network
+- DOMAIN-SUFFIX,stripecdn.com
 - DOMAIN-SUFFIX,remitly.com
 - DOMAIN-SUFFIX,pandaremit.com
 - DOMAIN-SUFFIX,lemfi.com
 - DOMAIN-SUFFIX,lemonade.finance
 - DOMAIN-SUFFIX,lemonadefi.com
+- DOMAIN-SUFFIX,visa.com
+- DOMAIN-SUFFIX,mastercard.com
+- DOMAIN-SUFFIX,mastercard.us
 - DOMAIN-SUFFIX,cardinalcommerce.com
 - DOMAIN-SUFFIX,arcot.com
 - DOMAIN-SUFFIX,cybersource.com
@@ -113,7 +118,6 @@ payload:
 - DOMAIN-SUFFIX,chasecdn.com
 - DOMAIN-SUFFIX,chaseip.com
 - DOMAIN-SUFFIX,jpmchase.net
-- DOMAIN-SUFFIX,chaseonline.chase.com
 
   # Bank of America (美国银行)
 - DOMAIN-SUFFIX,bankofamerica.com
@@ -153,6 +157,7 @@ payload:
 - DOMAIN-SUFFIX,funcaptcha.com
 - DOMAIN-SUFFIX,perimeterx.com
 - DOMAIN-SUFFIX,goldmansachs.com
+- DOMAIN-SUFFIX,marcus.com
 - DOMAIN-SUFFIX,morganstanley.com
 - DOMAIN-SUFFIX,bnymellon.com
 - DOMAIN-SUFFIX,statestreet.com
@@ -174,7 +179,7 @@ payload:
 - DOMAIN-SUFFIX,hokahola.com
 - DOMAIN-SUFFIX,websterbank.com
 - DOMAIN-SUFFIX,frostbank.com
-- DOMAIN-SUFFIX,ibercabank.com
+- DOMAIN-SUFFIX,iberiabank.com
 - DOMAIN-SUFFIX,firsthorizon.com
 - DOMAIN-SUFFIX,commercebank.com
 - DOMAIN-SUFFIX,oldnational.com
@@ -182,6 +187,9 @@ payload:
 - DOMAIN-SUFFIX,synovus.com
 - DOMAIN-SUFFIX,cadencebank.com
 - DOMAIN-SUFFIX,bokf.com
+- DOMAIN-SUFFIX,comenity.net
+- DOMAIN-SUFFIX,comenity.com
+- DOMAIN-SUFFIX,breadfinancial.com
 
   # ==========================================
   # 4. 信用社体系 (Credit Unions)
@@ -208,6 +216,12 @@ payload:
 - DOMAIN-SUFFIX,hsbc.co.uk
 - DOMAIN-SUFFIX,hsbcnet.com
 - DOMAIN-SUFFIX,vv1865.com
+- DOMAIN-SUFFIX,chime.com
+- DOMAIN-SUFFIX,chimebank.com
+- DOMAIN-SUFFIX,mercury.com
+- DOMAIN-SUFFIX,current.com
+- DOMAIN-SUFFIX,upgrade.com
+- DOMAIN-SUFFIX,lendingclub.com
 - DOMAIN-SUFFIX,sofi.com
 - DOMAIN-SUFFIX,sofi.org
 - DOMAIN-SUFFIX,sofi.net
@@ -217,9 +231,6 @@ payload:
 - DOMAIN-SUFFIX,revolut.me
 - DOMAIN-SUFFIX,revolut.codes
 - DOMAIN-SUFFIX,revolutlabs.com
-- DOMAIN-SUFFIX,aqueduct.revolutlabs.com
-- DOMAIN-SUFFIX,assets.revolut.com
-- DOMAIN-SUFFIX,sso.revolut.com
 - DOMAIN-SUFFIX,licelus.com
 - DOMAIN-SUFFIX,revolut.link
 - DOMAIN-SUFFIX,kikoff.com
@@ -303,7 +314,6 @@ payload:
 - DOMAIN-SUFFIX,tastyworks.com
 - DOMAIN-SUFFIX,tastycrypto.com
 - DOMAIN-SUFFIX,tastytrade.io
-- DOMAIN-SUFFIX,developer.tastytrade.com
 - DOMAIN-SUFFIX,betterment.com
 - DOMAIN-SUFFIX,vanguard.com
 - DOMAIN-SUFFIX,vanguardinvestments.com
@@ -317,7 +327,7 @@ payload:
 - DOMAIN-SUFFIX,experian.com
 - DOMAIN-SUFFIX,experian.co.uk
 - DOMAIN-SUFFIX,experian.in
-- DOMAIN-SUFFIX,experianconsumeringservices.com
+- DOMAIN-SUFFIX,experianconsumerservices.com
 - DOMAIN-SUFFIX,expn.com
 - DOMAIN-SUFFIX,freecreditreport.com
 - DOMAIN-SUFFIX,freecreditscore.com
@@ -401,7 +411,7 @@ payload:
 - DOMAIN-SUFFIX,appattest.apple.com
 - DOMAIN-SUFFIX,devicecheck.apple.com
 
-  # 反欺诈与设备指纹 (US Bank / Chase / Amex 核心风控依赖)
+  # 反欺诈与设备指纹 (US Bank / Chase / Amex / C1 核心风控依赖)
 - DOMAIN-SUFFIX,threatmetrix.com
 - DOMAIN-SUFFIX,online-metrix.net
 - DOMAIN-SUFFIX,lexisnexis.com
@@ -412,27 +422,46 @@ payload:
 - DOMAIN-SUFFIX,sift.com
 - DOMAIN-SUFFIX,forter.com
 - DOMAIN-SUFFIX,kount.com
+- DOMAIN-SUFFIX,kaptcha.com
 - DOMAIN-SUFFIX,biocatch.com
 - DOMAIN-SUFFIX,behaviosec.com
+- DOMAIN-SUFFIX,nudatasecurity.com
 - DOMAIN-SUFFIX,sardine.ai
+- DOMAIN-SUFFIX,seon.io
+- DOMAIN-SUFFIX,trustev.com
+- DOMAIN-SUFFIX,fingerprint.com
+- DOMAIN-SUFFIX,fpjs.io
 - DOMAIN-SUFFIX,prodregistryv2.org
 - DOMAIN-SUFFIX,featureassets.org
 - DOMAIN-SUFFIX,socure.io
+- DOMAIN-SUFFIX,socure.com
+- DOMAIN-SUFFIX,berbix.com
 
-  # 身份核验 (KYC / SSO / 电信2FA验证)
+  # 身份核验 (KYC / 证件支票扫描 / SSO / 电信2FA验证)
 - DOMAIN-SUFFIX,id.me
 - DOMAIN-SUFFIX,withpersona.com
 - DOMAIN-SUFFIX,veriff.com
 - DOMAIN-SUFFIX,jumio.com
 - DOMAIN-SUFFIX,onfido.com
 - DOMAIN-SUFFIX,trulioo.com
-- DOMAIN-SUFFIX,socure.com
+- DOMAIN-SUFFIX,alloy.co
+- DOMAIN-SUFFIX,incode.com
+- DOMAIN-SUFFIX,au10tix.com
+- DOMAIN-SUFFIX,mitek.com
+- DOMAIN-SUFFIX,miteksystems.com
+- DOMAIN-SUFFIX,clearme.com
+- DOMAIN-SUFFIX,prove.com
+- DOMAIN-SUFFIX,payfone.com
 - DOMAIN-SUFFIX,entrust.net
 - DOMAIN-SUFFIX,duosecurity.com
 - DOMAIN-SUFFIX,symantec.com
 - DOMAIN-SUFFIX,okta.com
 - DOMAIN-SUFFIX,oktacdn.com
 - DOMAIN-SUFFIX,onelogin.com
+- DOMAIN-SUFFIX,pingidentity.com
+- DOMAIN-SUFFIX,pingone.com
+- DOMAIN-SUFFIX,auth0.com
+- DOMAIN-SUFFIX,b2clogin.com
 - DOMAIN-SUFFIX,twilio.com
 - DOMAIN-SUFFIX,telesign.com
 - DOMAIN-SUFFIX,sinch.com
@@ -455,11 +484,12 @@ payload:
 - DOMAIN-SUFFIX,glance.net
 - DOMAIN-SUFFIX,akstat.io
 - DOMAIN-SUFFIX,go-mpulse.net
-- DOMAIN-SUFFIX,ws-eu.pusher.com
+- DOMAIN-SUFFIX,pusher.com
 - DOMAIN-SUFFIX,appsflyersdk.com
 - DOMAIN-SUFFIX,apptentive.com
 - DOMAIN-SUFFIX,securetheorem.com
 - DOMAIN-SUFFIX,transmitsecurity.io
+- DOMAIN-SUFFIX,transmitsecurity.com
 - DOMAIN-SUFFIX,glassboxdigital.io
 - DOMAIN-SUFFIX,mparticle.com
 - DOMAIN-SUFFIX,braze.com
@@ -467,23 +497,14 @@ payload:
 - DOMAIN-SUFFIX,sprig.com
 - DOMAIN-SUFFIX,qualtrics.com
 - DOMAIN-SUFFIX,ipify.org
-- DOMAIN-SUFFIX,ingest.us.sentry.io
-- DOMAIN-SUFFIX,ingest.sentry.io
-- DOMAIN-SUFFIX,o0.ingest.sentry.io
-- DOMAIN,us.sentry.io
-- DOMAIN,sentry.io
-- DOMAIN,auth.sentry.io
+- DOMAIN-SUFFIX,sentry.io
 - DOMAIN-SUFFIX,sentry-cdn.com
 - DOMAIN-SUFFIX,bugsnag.com
-- DOMAIN-SUFFIX,notify.bugsnag.com
-- DOMAIN-SUFFIX,sessions.bugsnag.com
 - DOMAIN-SUFFIX,datadoghq.com
 - DOMAIN-SUFFIX,browser-intake-datadoghq.com
-- DOMAIN-SUFFIX,rum.browser-intake-datadoghq.com
 - DOMAIN-SUFFIX,logrocket.com
 - DOMAIN-SUFFIX,logrocket.io
 - DOMAIN-SUFFIX,fullstory.com
-- DOMAIN-SUFFIX,rs.fullstory.com
 - DOMAIN-SUFFIX,rollbar.com
 - DOMAIN-SUFFIX,raygun.com
 - DOMAIN-SUFFIX,crashlytics.com
@@ -502,3 +523,6 @@ payload:
 - DOMAIN-SUFFIX,uspspostalone.com
 - DOMAIN-SUFFIX,irs.gov
 - DOMAIN-SUFFIX,ssa.gov
+- DOMAIN-SUFFIX,login.gov
+- DOMAIN-SUFFIX,treasurydirect.gov
+- DOMAIN-SUFFIX,consumerfinance.gov
