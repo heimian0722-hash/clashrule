@@ -38,6 +38,8 @@ payload:
   - DOMAIN,init.itunes.apple.com
   - DOMAIN,bag.itunes.apple.com
   - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
+  - DOMAIN,speedysub.itunes.apple.com
+  - DOMAIN,mask-api.icloud.com
 
   # ==========================================
   # 2. AT&T / Red Pocket App 专项强化 (含激活、网关、配置与App组件)
