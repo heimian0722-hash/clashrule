@@ -25,7 +25,10 @@
         "accounts-tax.intuit.com",
         "eventbus.intuit.com",
         "ck-content.imgix.net",
-        "ck-assets.imgix.net"
+        "ck-assets.imgix.net",
+        "analytics.appdome.com",
+        "api.segment.io",
+        "cdn-settings.segment.com"
       ],
       "domain_suffix": [
         "plaid.com",

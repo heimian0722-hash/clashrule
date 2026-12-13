@@ -523,6 +523,9 @@ payload:
 - DOMAIN,eventbus.intuit.com
 - DOMAIN,ck-content.imgix.net
 - DOMAIN,ck-assets.imgix.net
+- DOMAIN,analytics.appdome.com
+- DOMAIN,api.segment.io
+- DOMAIN,cdn-settings.segment.com
 
   # ==========================================
   # 9. 美国政务与公用服务
