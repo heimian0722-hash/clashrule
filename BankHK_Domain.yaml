@@ -6,6 +6,8 @@ payload:
   - DOMAIN-SUFFIX,hsbc.com.hk
   - DOMAIN-SUFFIX,hsbc.com
   - DOMAIN,hsbc.edge.sdk.awswaf.com
+  - DOMAIN,cdn.zimperium.com
+  - DOMAIN,c-hsbc.lytics.io
   - DOMAIN,collect-ap-east-1.tealiumiq.com
   - DOMAIN,visitor-service-ap-east-1.tealiumiq.com
   - DOMAIN-SUFFIX,hangseng.com

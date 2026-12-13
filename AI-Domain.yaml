@@ -92,6 +92,7 @@ payload:
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,gemini.gstatic.com
+  - DOMAIN-SUFFIX,gemini-api-docs-mcp.dev
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,notebooklm.google
@@ -154,6 +155,7 @@ payload:
   - DOMAIN-SUFFIX,coderabbit.ai
   - DOMAIN-SUFFIX,commandcode.ai
   - DOMAIN-SUFFIX,continue.dev
+  - DOMAIN-SUFFIX,cua.ai
   - DOMAIN-SUFFIX,devin.ai
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,grazie.aws.intellij.net

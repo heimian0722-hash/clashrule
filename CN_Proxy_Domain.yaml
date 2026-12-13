@@ -34,6 +34,8 @@ payload:
   - DOMAIN-SUFFIX,7777699.xyz
   - DOMAIN-SUFFIX,cox.llfxian.com
   - DOMAIN-SUFFIX,mmwx.tty.mom
+  - DOMAIN-SUFFIX,hkpro.tty.mom
+  - DOMAIN-SUFFIX,mmwx.aurorapipe.com
 
   # IP质量检测
   - DOMAIN-SUFFIX,iptrait.com

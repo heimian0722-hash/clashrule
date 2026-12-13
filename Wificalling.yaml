@@ -20,6 +20,7 @@ payload:
   - DOMAIN-SUFFIX,apple-pay-gateway.apple.com
   - DOMAIN-SUFFIX,apple-pay-gateway-cert.apple.com
   - DOMAIN,amp-api-payments.apps.apple.com
+  - DOMAIN-SUFFIX,ampaeservices.com
   - DOMAIN,gsa.apple.com
   - DOMAIN,gsas.apple.com
   - DOMAIN,idmsa.apple.com
