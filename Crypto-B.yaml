@@ -1,24 +1,26 @@
-# B 组：国际离岸 (建议走台湾/新加坡节点)
-# 包含：币安、OKX、Bybit、Bitget、Gate及所有核心API与静态资源
+# B 组：国际离岸交易所 (建议走台湾/新加坡节点)
+# 包含：Binance、OKX、Bybit、Bitget、Gate、MEXC、Krak
 payload:
-  # --- Binance (币安) 深度补全 ---
+  # ==========================================
+  # 1. Binance (币安)
+  # ==========================================
   - DOMAIN-SUFFIX,binance.com
   - DOMAIN-SUFFIX,binance.me
   - DOMAIN-SUFFIX,binance.info
   - DOMAIN-SUFFIX,binance.net
   - DOMAIN-SUFFIX,binance.org
-  # App 企业云服务与行情交易接口
+  - DOMAIN-SUFFIX,binance.co
   - DOMAIN-SUFFIX,binance.cloud
+  - DOMAIN-SUFFIX,binance.charity
   - DOMAIN-SUFFIX,binanceapi.com
   - DOMAIN-SUFFIX,binancecnt.com
   - DOMAIN-SUFFIX,binancefuture.com
-  - DOMAIN-SUFFIX,binancezh.com
-  - DOMAIN-SUFFIX,binancezh.pro
-  # App 静态资源与头像
   - DOMAIN-SUFFIX,bnbstatic.com
   - DOMAIN-SUFFIX,bntrace.com
-  - DOMAIN-SUFFIX,binance.charity
-  - DOMAIN-SUFFIX,binance.co
+  - DOMAIN-SUFFIX,saasexch.com
+  - DOMAIN-SUFFIX,saasexch.cc
+  - DOMAIN-SUFFIX,binancezh.com
+  - DOMAIN-SUFFIX,binancezh.pro
   - DOMAIN-SUFFIX,binancezh.be
   - DOMAIN-SUFFIX,binancezh.biz
   - DOMAIN-SUFFIX,binancezh.cc
@@ -35,55 +37,90 @@ payload:
   - DOMAIN-SUFFIX,bnappzh.co
   - DOMAIN-SUFFIX,bnbzh.ac
 
-  # --- OKX (欧易) 全球与多区域名网罗 ---
+  # ==========================================
+  # 2. OKX (欧易 - 新加坡/全球)
+  # ==========================================
   - DOMAIN-SUFFIX,okx.com
-  # 新加坡/合规专线与全球统一主域
-  - DOMAIN-SUFFIX,my.okx.com
+  - DOMAIN-SUFFIX,okx-cdn.com
   - DOMAIN-SUFFIX,okg.com
   - DOMAIN-SUFFIX,okex.com
+  - DOMAIN-SUFFIX,okex.me
+  - DOMAIN-SUFFIX,okex.pro
   - DOMAIN-SUFFIX,oklink.com
-  # 解析优化
+  - DOMAIN-SUFFIX,okcoin.com
   - DOMAIN-SUFFIX,okx-dns.com
   - DOMAIN-SUFFIX,okx-dns1.com
   - DOMAIN-SUFFIX,okx-dns2.com
   - DOMAIN-SUFFIX,okx.cn
-  - DOMAIN-SUFFIX,okex.me
-  - DOMAIN-SUFFIX,okex.pro
 
-  # --- Bybit 全球与多区域名网罗 ---
+  # ==========================================
+  # 3. Bybit (台湾/全球)
+  # ==========================================
   - DOMAIN-SUFFIX,bybit.com
-  # 核心 App API
   - DOMAIN-SUFFIX,bytick.com
+  - DOMAIN-SUFFIX,bycsi.com
+  - DOMAIN-SUFFIX,byd3c3.com
   - DOMAIN-SUFFIX,bybit.io
   - DOMAIN-SUFFIX,bybit.biz
   - DOMAIN-SUFFIX,bybit.cc
+  - DOMAIN-SUFFIX,bybit.nl
+  - DOMAIN-SUFFIX,bybit.hk
   - DOMAIN-SUFFIX,bybit-asia.com
   - DOMAIN-SUFFIX,bybitcn.com
   - DOMAIN-SUFFIX,bybitglobal.com
   - DOMAIN-SUFFIX,bybit-exchange.com
   - DOMAIN-SUFFIX,bybitproxy.com
-  # 台湾专线与 App 节点
   - DOMAIN-SUFFIX,bybit-tw.com
   - DOMAIN-SUFFIX,bybitapp-tw.com
-  - DOMAIN-SUFFIX,bybit.nl
-  - DOMAIN-SUFFIX,bybit.hk
 
-  # --- Bitget 全球与多区域名网罗 ---
-  - DOMAIN-SUFFIX,bgstatic.com
-  - DOMAIN-SUFFIX,bgwallet.com
+  # ==========================================
+  # 4. Bitget (新加坡/全球)
+  # ==========================================
   - DOMAIN-SUFFIX,bitget.com
   - DOMAIN-SUFFIX,bitget.tv
+  - DOMAIN-SUFFIX,bitget.site
+  - DOMAIN-SUFFIX,bitget.global
   - DOMAIN-SUFFIX,bitgetapi.com
   - DOMAIN-SUFFIX,bitgetapp.com
   - DOMAIN-SUFFIX,bitgetapps.com
-  # 新加坡节点
+  - DOMAIN-SUFFIX,bitgetimg.com
+  - DOMAIN-SUFFIX,bitgetwallet.com
   - DOMAIN-SUFFIX,bitget-sg.com
-  - DOMAIN-SUFFIX,bitget.global
+  - DOMAIN-SUFFIX,bgstatic.com
+  - DOMAIN-SUFFIX,bgwallet.com
   - DOMAIN-SUFFIX,kbitget.com
   - DOMAIN-SUFFIX,krbitget.com
 
-  # --- Gate.io 全球与多区域名网罗 ---
+  # ==========================================
+  # 5. Gate.io (台湾/全球)
+  # ==========================================
+  - DOMAIN-SUFFIX,gate.com
   - DOMAIN-SUFFIX,gate.io
+  - DOMAIN-SUFFIX,gate.ac
+  - DOMAIN-SUFFIX,gate.tv
+  - DOMAIN-SUFFIX,gateio.ws
+  - DOMAIN-SUFFIX,gateio.ch
   - DOMAIN-SUFFIX,gateio.live
   - DOMAIN-SUFFIX,gateio.pro
-  - DOMAIN-SUFFIX,gateio.
+  - DOMAIN-SUFFIX,gateio.services
+  - DOMAIN-SUFFIX,gateimg.com
+  - DOMAIN-SUFFIX,gatedata.org
+
+  # ==========================================
+  # 6. MEXC (抹茶 - 台湾/全球)
+  # ==========================================
+  - DOMAIN-SUFFIX,mexc.com
+  - DOMAIN-SUFFIX,mexc.co
+  - DOMAIN-SUFFIX,mexc.io
+  - DOMAIN-SUFFIX,mexcsupport.com
+  - DOMAIN-SUFFIX,mocortech.com
+
+  # ==========================================
+  # 7. Kraken & Krak (荷兰/欧洲区)
+  # ==========================================
+  - DOMAIN-SUFFIX,kraken.com
+  - DOMAIN-SUFFIX,kraken.io
+  - DOMAIN-SUFFIX,kraken-assets.com
+  - DOMAIN-SUFFIX,cryptowat.ch
+  - DOMAIN-SUFFIX,krak.app
+  - DOMAIN-SUFFIX,krak.com
