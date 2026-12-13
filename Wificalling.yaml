@@ -44,6 +44,7 @@ payload:
   - DOMAIN,speedysub.itunes.apple.com
   - DOMAIN,mask-api.icloud.com
   - DOMAIN,mask.icloud.com
+  - DOMAIN,apple-relay.fastly-edge.com
 
   # ==========================================
   # 2. AT&T / Red Pocket App 专项强化 (含激活、网关、配置与App组件)

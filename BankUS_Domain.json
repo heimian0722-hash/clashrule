@@ -17,7 +17,15 @@
         "ajax.googleapis.com",
         "www.googletagmanager.com",
         "androidcheck.googleapis.com",
-        "mobile.eum-appdynamics.com"
+        "mobile.eum-appdynamics.com",
+        "intuitidentity.config-cdn.a.intuit.com",
+        "pf.intuit.com",
+        "oauth-tax.platform.intuit.com",
+        "uxorchestration.api.intuit.com",
+        "accounts-tax.intuit.com",
+        "eventbus.intuit.com",
+        "ck-content.imgix.net",
+        "ck-assets.imgix.net"
       ],
       "domain_suffix": [
         "plaid.com",
@@ -199,7 +207,6 @@
         "hsbc.com.us",
         "hsbc.co.uk",
         "hsbcnet.com",
-        "vv1865.com",
         "chime.com",
         "chimebank.com",
         "mercury.com",

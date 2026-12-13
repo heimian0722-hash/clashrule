@@ -81,3 +81,15 @@ payload:
   - DOMAIN-SUFFIX,95516.com
   - DOMAIN-SUFFIX,95516.net
   - DOMAIN-SUFFIX,cup.com.cn
+  # ==========================================
+  # 补充：证书 OCSP / CA 与港系推送 (直连)
+  # ==========================================
+  - DOMAIN,ocsp.digicert.com
+  - DOMAIN,cacerts.digicert.com
+  - DOMAIN,cacerts.digicert.eu
+  - DOMAIN,x1.c.lencr.org
+  - DOMAIN,x2.c.lencr.org
+  - DOMAIN,ye.c.lencr.org
+  - DOMAIN,yr.c.lencr.org
+  - DOMAIN,pushstat-hk.engagelab.com
+  - DOMAIN,sis-hk.push.engageforce.net

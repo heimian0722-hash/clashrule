@@ -6,6 +6,7 @@ payload:
   - DOMAIN-SUFFIX,wise.com
   - DOMAIN-SUFFIX,wise.net
   - DOMAIN-SUFFIX,transferwise.com
+  - DOMAIN,tw-avatar.s3.eu-central-1.amazonaws.com
 
   # ==========================================
   # 2. iFAST Global Bank (英国持牌数字银行)

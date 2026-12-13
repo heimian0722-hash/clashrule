@@ -216,7 +216,6 @@ payload:
 - DOMAIN-SUFFIX,hsbc.com.us
 - DOMAIN-SUFFIX,hsbc.co.uk
 - DOMAIN-SUFFIX,hsbcnet.com
-- DOMAIN-SUFFIX,vv1865.com
 - DOMAIN-SUFFIX,chime.com
 - DOMAIN-SUFFIX,chimebank.com
 - DOMAIN-SUFFIX,mercury.com
@@ -516,6 +515,14 @@ payload:
 - DOMAIN-SUFFIX,fastpeoplesearch.com
 - DOMAIN-SUFFIX,whitepages.com
 - DOMAIN,mobile.eum-appdynamics.com
+- DOMAIN,intuitidentity.config-cdn.a.intuit.com
+- DOMAIN,pf.intuit.com
+- DOMAIN,oauth-tax.platform.intuit.com
+- DOMAIN,uxorchestration.api.intuit.com
+- DOMAIN,accounts-tax.intuit.com
+- DOMAIN,eventbus.intuit.com
+- DOMAIN,ck-content.imgix.net
+- DOMAIN,ck-assets.imgix.net
 
   # ==========================================
   # 9. 美国政务与公用服务

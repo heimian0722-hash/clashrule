@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "tw-avatar.s3.eu-central-1.amazonaws.com"
+      ],
       "domain_suffix": [
         "wise.com",
         "wise.net",

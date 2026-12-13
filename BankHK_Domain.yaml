@@ -10,6 +10,9 @@ payload:
   - DOMAIN,c-hsbc.lytics.io
   - DOMAIN,collect-ap-east-1.tealiumiq.com
   - DOMAIN,visitor-service-ap-east-1.tealiumiq.com
+  - DOMAIN-SUFFIX,vam-hk.cloud1.vv1865.com
+  - DOMAIN,bochk01.etdsinfo.com
+  - DOMAIN,bochk02.etdsinfo.com
   - DOMAIN-SUFFIX,hangseng.com
   - DOMAIN-SUFFIX,standardchartered.com.hk
   - DOMAIN-SUFFIX,sc.com
@@ -49,6 +52,19 @@ payload:
   - DOMAIN-SUFFIX,welab.bank
   - DOMAIN-SUFFIX,fusionbank.com
   - DOMAIN-SUFFIX,paob.com.hk
+  - DOMAIN,api-gw.pingandb.com
+  - DOMAIN,www.pingandb.com
+  - DOMAIN,logcat.pingandb.com
+  - DOMAIN,padb-static.pingandb.com
+  - DOMAIN,bff-mobile-paob.itigertech.com
+  - DOMAIN,trade-paob.itigertech.com
+  - DOMAIN,ams-auth-paob.itigertech.com
+  - DOMAIN,ams-customer-paob.itigertech.com
+  - DOMAIN,quote-live-paob.itigertech.com
+  - DOMAIN,baas-auth-paob.itigertech.com
+  - DOMAIN,hq-paob.itigertech.com
+  - DOMAIN,hq-perm-paob.itigertech.com
+  - DOMAIN,ams-account-paob.itigertech.com
   - DOMAIN-SUFFIX,antbank.hk
   - DOMAIN-SUFFIX,airstarbank.com
   - DOMAIN-SUFFIX,elebank.com
@@ -116,3 +132,4 @@ payload:
   - DOMAIN-SUFFIX,onfido.com
   - DOMAIN-SUFFIX,ap18.zimperium.com
   - DOMAIN-SUFFIX,ap18-cdn.zimperium.com
+  - DOMAIN,partnerauth.transunion.hk
