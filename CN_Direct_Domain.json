@@ -4,7 +4,8 @@
     {
       "domain": [
         "qqwry.api.skk.moe",
-        "ohttp-relay1.fastly-edge.com"
+        "ohttp-relay1.fastly-edge.com",
+        "imap.mail.me.com.akadns.net"
       ],
       "domain_suffix": [
         "hbbz.top",
@@ -71,7 +72,14 @@
         "chinaums.com",
         "yeepay.com",
         "allinpay.com",
-        "railway-cc.click"
+        "railway-cc.click",
+        "unionpayintl.com",
+        "unionpay.com",
+        "unionpaysecure.com",
+        "chinaunionpay.com",
+        "95516.com",
+        "95516.net",
+        "cup.com.cn"
       ]
     }
   ]

@@ -16,6 +16,9 @@ payload:
   - DOMAIN-SUFFIX,passkit.apple.com
   - DOMAIN-SUFFIX,smp-device-content.apple.com
   - DOMAIN-SUFFIX,smp-device.apple.com
+  - DOMAIN-KEYWORD,smp-device.apple.com
+  - DOMAIN-KEYWORD,wpc-device.apple.com
+  - DOMAIN-SUFFIX,idv.cdn-apple.com
   - DOMAIN-SUFFIX,applepay.apple.com
   - DOMAIN-SUFFIX,apple-pay-gateway.apple.com
   - DOMAIN-SUFFIX,apple-pay-gateway-cert.apple.com

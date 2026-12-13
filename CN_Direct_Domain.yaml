@@ -70,3 +70,14 @@ payload:
   - DOMAIN-SUFFIX,yeepay.com
   - DOMAIN-SUFFIX,allinpay.com
   - DOMAIN-SUFFIX,railway-cc.click
+  - DOMAIN,imap.mail.me.com.akadns.net
+  # ==========================================
+  # 补充：你好中国 (Nihao China) / 中国银联与银联国际 (直连)
+  # ==========================================
+  - DOMAIN-SUFFIX,unionpayintl.com
+  - DOMAIN-SUFFIX,unionpay.com
+  - DOMAIN-SUFFIX,unionpaysecure.com
+  - DOMAIN-SUFFIX,chinaunionpay.com
+  - DOMAIN-SUFFIX,95516.com
+  - DOMAIN-SUFFIX,95516.net
+  - DOMAIN-SUFFIX,cup.com.cn

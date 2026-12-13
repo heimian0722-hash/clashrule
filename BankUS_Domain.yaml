@@ -502,6 +502,8 @@ payload:
 - DOMAIN-SUFFIX,bugsnag.com
 - DOMAIN-SUFFIX,datadoghq.com
 - DOMAIN-SUFFIX,browser-intake-datadoghq.com
+- DOMAIN-SUFFIX,browser-intake-us3-datadoghq.com
+- DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 - DOMAIN-SUFFIX,logrocket.com
 - DOMAIN-SUFFIX,logrocket.io
 - DOMAIN-SUFFIX,fullstory.com

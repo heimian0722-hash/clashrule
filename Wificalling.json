@@ -74,6 +74,7 @@
         "passkit.apple.com",
         "smp-device-content.apple.com",
         "smp-device.apple.com",
+        "idv.cdn-apple.com",
         "applepay.apple.com",
         "apple-pay-gateway.apple.com",
         "apple-pay-gateway-cert.apple.com",
@@ -148,7 +149,9 @@
       "domain_keyword": [
         "fpinit",
         "-buy.itunes-apple.com",
-        "-buy.itunes.apple.com"
+        "-buy.itunes.apple.com",
+        "smp-device.apple.com",
+        "wpc-device.apple.com"
       ]
     },
     {
