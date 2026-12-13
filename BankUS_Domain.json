@@ -19,6 +19,7 @@
         "androidcheck.googleapis.com",
         "us.sentry.io",
         "sentry.io",
+        "mobile.eum-appdynamics.com",
         "auth.sentry.io"
       ],
       "domain_suffix": [
