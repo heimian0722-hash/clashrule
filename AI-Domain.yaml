@@ -1,6 +1,6 @@
 payload:
   # ==========================================
-  # 1. OpenAI / ChatGPT / Sora (严格对齐 JSON 核心)
+  # 1. OpenAI / ChatGPT / Sora
   # ==========================================
   - DOMAIN,browser-intake-datadoghq.com
   - DOMAIN,chat.openai.com.cdn.cloudflare.net
@@ -15,7 +15,6 @@ payload:
   - DOMAIN,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN,api-iam.intercom.io
-  - DOMAIN,api.statsig.com
   - DOMAIN-SUFFIX,ai.com
   - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,chatgpt.com
@@ -34,15 +33,13 @@ payload:
   - DOMAIN-SUFFIX,webpubsub.azure.com
   - DOMAIN-KEYWORD,chatgpt
   - DOMAIN-KEYWORD,openai
-  - DOMAIN-KEYWORD,openaiapi
-  - DOMAIN-KEYWORD,openaicom
   - IP-CIDR,199.47.142.0/23,no-resolve
   - IP-CIDR,24.199.123.28/32,no-resolve
   - IP-CIDR,64.23.132.171/32,no-resolve
   - IP-CIDR6,2604:f20::/32,no-resolve
 
   # ==========================================
-  # 2. Anthropic / Claude / MCP (严格对齐 JSON 核心)
+  # 2. Anthropic / Claude / MCP
   # ==========================================
   - DOMAIN,anthropic-com.ghost.io
   - DOMAIN,anthropic.auth0.com
@@ -74,16 +71,16 @@ payload:
   - IP-CIDR6,2607:6bc0::/32,no-resolve
 
   # ==========================================
-  # 3. Google AI / Gemini / AI Studio / NotebookLM (零冲突精准版)
+  # 3. Google AI / Gemini / AI Studio / NotebookLM / Antigravity
   # ==========================================
   - DOMAIN,ai.google.dev
+  - DOMAIN,aicode.googleapis.com
   - DOMAIN,alkalicore-pa.clients6.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity-unleash.goog
   - DOMAIN,antigravity.google
   - DOMAIN,bard.google.com
-  - DOMAIN,cloudcode-pa.googleapis.com
   - DOMAIN,jules.google.com
   - DOMAIN,makersuite.google.com
   - DOMAIN,notebooklm-pa.googleapis.com
@@ -97,14 +94,11 @@ payload:
   - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
-  - DOMAIN-SUFFIX,growth-pa.googleapis.com
   - DOMAIN-SUFFIX,notebooklm.google
-  - DOMAIN-SUFFIX,notifications-pa.googleapis.com
-  - DOMAIN-SUFFIX,oauthaccountmanager.googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
-  - DOMAIN-SUFFIX,signaler-pa.googleapis.com
   - DOMAIN-KEYWORD,antigravity
+  - DOMAIN-KEYWORD,cloudcode-pa
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
   - DOMAIN-KEYWORD,generativelanguage
@@ -180,12 +174,8 @@ payload:
   - DOMAIN-KEYWORD,copilot
 
   # ==========================================
-  # 6. 多模态生成、开源推理 API 与 AI App 校验
+  # 6. 多模态生成、开源推理 API 与 AI 灰度校验
   # ==========================================
-  - DOMAIN,static.cloudflareinsights.com
-  - DOMAIN,firebaseinstallations.googleapis.com
-  - DOMAIN,identitytoolkit.googleapis.com
-  - DOMAIN,securetoken.googleapis.com
   - DOMAIN-SUFFIX,bfl.ai
   - DOMAIN-SUFFIX,civitai.com
   - DOMAIN-SUFFIX,clipdrop.co
@@ -193,8 +183,6 @@ payload:
   - DOMAIN-SUFFIX,descript.com
   - DOMAIN-SUFFIX,elevenlabs.com
   - DOMAIN-SUFFIX,elevenlabs.io
-  - DOMAIN-SUFFIX,firefly.adobe.com
-  - DOMAIN-SUFFIX,firefly.adobe.io
   - DOMAIN-SUFFIX,gamma.app
   - DOMAIN-SUFFIX,heygen.com
   - DOMAIN-SUFFIX,ideogram.ai
@@ -231,7 +219,6 @@ payload:
   - DOMAIN-SUFFIX,replicate.delivery
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,together.xyz
-  - DOMAIN-SUFFIX,events.statsigapi.net
   - DOMAIN-SUFFIX,featuregates.org
   - DOMAIN-SUFFIX,statsig.com
   - DOMAIN-SUFFIX,statsigapi.net
