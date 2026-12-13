@@ -490,6 +490,7 @@ payload:
 - DOMAIN-SUFFIX,trackjs.com
 - DOMAIN-SUFFIX,fastpeoplesearch.com
 - DOMAIN-SUFFIX,whitepages.com
+- DOMAIN,mobile.eum-appdynamics.com
 
   # ==========================================
   # 9. 美国政务与公用服务
