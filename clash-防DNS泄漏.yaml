@@ -1,85 +1,114 @@
-# 文件不含节点信息
+# 文件不含节点信息（适用于 Clash Verge Rev / Mihomo 内核防 DNS 泄露模板）
 
 port: 7890
 socks-port: 7891
 allow-lan: true
-mode: Rule
-log-level: error
-external-controller: :9090
+mode: rule
+log-level: warning
+ipv6: false
+unified-delay: true
+external-controller: 127.0.0.1:9090
+
+# ==========================================================
+# 域名嗅探（还原真实域名，防止 IP 直连绕过分流规则）
+# ==========================================================
+sniffer:
+  enable: true
+  parse-pure-ip: true
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+  skip-domain:
+    - "Mijia Cloud"
+    - "+.push.apple.com"
+
+# ==========================================================
+# 防 DNS 泄露核心模块（对齐 Mihomo 最佳实践）
+# ==========================================================
 dns:
   enable: true
-  prefer-h3: true
+  ipv6: false
+  respect-rules: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
   default-nameserver:
-    - 114.114.114.114
+    - 223.5.5.5
     - 119.29.29.29
+  proxy-server-nameserver:
+    - https://223.5.5.5/dns-query
+    - https://223.6.6.6/dns-query
+  direct-nameserver:
+    - https://223.5.5.5/dns-query
+    - https://223.6.6.6/dns-query
   nameserver:
-    - 114.114.114.114
-    - 119.29.29.29
-  fallback:
-    - https://dns.google/dns-query
-    - https://dns.cloudflare.com/dns-query
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
+  nameserver-policy:
+    "geosite:private,cn,apple@cn":
+      - https://223.5.5.5/dns-query
+      - https://223.6.6.6/dns-query
+    "geosite:geolocation-!cn":
+      - https://1.1.1.1/dns-query
+      - https://8.8.8.8/dns-query
   fake-ip-filter:
-    [
-      "*.n.n.srv.nintendo.net",
-      +.stun.playstation.net,
-      xbox.*.*.microsoft.com,
-      "*.msftncsi.com",
-      "*.msftconnecttest.com",
-      WORKGROUP,
-      "*.lan",
-      stun.*.*,
-      stun.*.*.*,
-      +.stun.*.*,
-      +.stun.*.*.*,
-      +.stun.*.*.*.*,
-      +.stun.*.*.*.*.*,
-      time.windows.com,
-      time.nist.gov,
-      time.apple.com,
-      time.asia.apple.com,
-      "*.ntp.org.cn",
-      "*.openwrt.pool.ntp.org",
-      time1.cloud.tencent.com,
-      time.ustc.edu.cn,
-      pool.ntp.org,
-      ntp.ubuntu.com,
-      "*.*.xboxlive.com",
-      speedtest.cros.wr.pvp.net,
-    ]
-# 节点信息要添加完毕
+    - "geosite:private"
+    - "geosite:cn"
+    - "geosite:apple@cn"
+    - "geosite:microsoft@cn"
+    - "WORKGROUP"
+    - "+.msftncsi.com"
+    - "+.msftconnecttest.com"
+    - "time.windows.com"
+    - "time.nist.gov"
+    - "ntp.ubuntu.com"
+    - "+.pool.ntp.org"
+    - "+.3gppnetwork.org"
+    - "+.vzwwo.com"
+    - "+.att.net"
+    - "+.telephony.goog"
+    - "+.voice.google.com"
+    - "stun.*.*"
+    - "stun.*.*.*"
+    - "*.n.n.srv.nintendo.net"
+    - "*.*.xboxlive.com"
+    - "xbox.*.*.microsoft.com"
+
+# 节点信息请自行添加
 proxies: ~
-
-
-
 
 proxy-groups:
   - name: 节点选择
-    输入: select
+    type: select
     proxies:
       - DIRECT
       - 自动选择
 
   - name: 自动选择
-    输入: url-test
-    url: http://www.gstatic.com/generate_204
+    type: url-test
+    url: https://www.gstatic.com/generate_204
     interval: 300
 
   - name: 全球直连
-    输入: select
+    type: select
     proxies:
       - DIRECT
       - 节点选择
       - 自动选择
 
   - name: 一堵高墙
-    输入: select
+    type: select
     proxies:
       - 节点选择
       - 自动选择
       - 全球直连
 
   - name: 谷歌
-    输入: select
+    type: select
     proxies:
       - 节点选择
       - 自动选择
@@ -98,7 +127,7 @@ proxy-groups:
       - 节点选择
       - 自动选择
       - 全球直连
-  
+
   - name: 苹果
     type: select
     proxies:
@@ -140,7 +169,7 @@ proxy-groups:
       - 节点选择
       - 自动选择
       - 全球直连
-      
+
 rule-providers:
   icloud:
     type: http
@@ -236,11 +265,11 @@ rules:
   - RULE-SET,apple,苹果
   - RULE-SET,google,谷歌
   - RULE-SET,proxy,境外
-  # IP 地址规则
-  - RULE-SET,telegramcidr,电报
-  - RULE-SET,lancidr,私有
-  - RULE-SET,cncidr,境内
-  - GEOIP,LAN,私有
-  - GEOIP,CN,境内
+  # IP 地址规则（no-resolve 避免不必要的本地 DNS 解析）
+  - RULE-SET,telegramcidr,电报,no-resolve
+  - RULE-SET,lancidr,私有,no-resolve
+  - RULE-SET,cncidr,境内,no-resolve
+  - GEOIP,LAN,私有,no-resolve
+  - GEOIP,CN,境内,no-resolve
   # 兜底规则
   - MATCH,漏网之鱼
