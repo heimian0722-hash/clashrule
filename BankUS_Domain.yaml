@@ -417,6 +417,7 @@ payload:
 - DOMAIN-SUFFIX,sardine.ai
 - DOMAIN-SUFFIX,prodregistryv2.org
 - DOMAIN-SUFFIX,featureassets.org
+- DOMAIN-SUFFIX,socure.io
 
   # 身份核验 (KYC / SSO / 电信2FA验证)
 - DOMAIN-SUFFIX,id.me
