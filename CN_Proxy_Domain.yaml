@@ -31,6 +31,9 @@ payload:
   - DOMAIN-SUFFIX,qianlink.link
   - DOMAIN-SUFFIX,wcloud.me
   - DOMAIN-SUFFIX,pqjc.site
+  - DOMAIN-SUFFIX,7777699.xyz
+  - DOMAIN-SUFFIX,cox.llfxian.com
+  - DOMAIN-SUFFIX,mmwx.tty.mom
 
   # IP质量检测
   - DOMAIN-SUFFIX,iptrait.com
