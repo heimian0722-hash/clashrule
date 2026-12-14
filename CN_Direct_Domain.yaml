@@ -110,3 +110,9 @@ payload:
   - DOMAIN-SUFFIX,dockerproxy.net
   - DOMAIN-SUFFIX,xuanyuan.me
   - DOMAIN-SUFFIX,hlmirror.com
+  # ==========================================
+  # 补充：AdsPower 指纹浏览器客户端与账号同步 (直连)
+  # ==========================================
+  - DOMAIN-SUFFIX,adspower.net
+  - DOMAIN-SUFFIX,adspower.com
+  - DOMAIN-SUFFIX,adspower.io
