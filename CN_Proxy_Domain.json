@@ -8,7 +8,12 @@
         "zza.de5.net",
         "pypi.org",
         "files.pythonhosted.org",
-        "cable.auth.com"
+        "cable.auth.com",
+        "tailscale.com",
+        "login.tailscale.com",
+        "console.tailscale.com",
+        "pkgs.tailscale.com",
+        "log.tailscale.com"
       ],
       "domain_suffix": [
         "25mao.com",
@@ -65,7 +70,10 @@
         "xn--m7r52rosihxm.com",
         "xn--mes358aby2apfg.com",
         "xn--ngstr-lra8j.com",
-        "yfjc.xyz"
+        "yfjc.xyz",
+        "italkbb.com",
+        "zoom.us",
+        "getcodegraph.com"
       ]
     }
   ]

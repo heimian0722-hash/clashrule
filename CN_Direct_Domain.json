@@ -19,7 +19,11 @@
         "sis-hk.push.theengagelab.com",
         "ocsp.r2m04.amazontrust.com",
         "skan.singular.net",
-        "www.clubsim.com.hk"
+        "www.clubsim.com.hk",
+        "s.symcd.com",
+        "s.symcb.com",
+        "subca.ocsp-certum.com",
+        "docker.jiaxin.site"
       ],
       "domain_suffix": [
         "hbbz.top",
@@ -93,7 +97,12 @@
         "chinaunionpay.com",
         "95516.com",
         "95516.net",
-        "cup.com.cn"
+        "cup.com.cn",
+        "lencr.org",
+        "amazontrust.com",
+        "dockerproxy.net",
+        "xuanyuan.me",
+        "hlmirror.com"
       ]
     }
   ]

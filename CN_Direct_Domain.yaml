@@ -92,9 +92,21 @@ payload:
   - DOMAIN,x2.c.lencr.org
   - DOMAIN,ye.c.lencr.org
   - DOMAIN,yr.c.lencr.org
+  - DOMAIN-SUFFIX,lencr.org
+  - DOMAIN,s.symcd.com
+  - DOMAIN,s.symcb.com
+  - DOMAIN,subca.ocsp-certum.com
+  - DOMAIN-SUFFIX,amazontrust.com
   - DOMAIN,pushstat-hk.engagelab.com
   - DOMAIN,sis-hk.push.engageforce.net
   - DOMAIN,sis-hk.push.theengagelab.com
   - DOMAIN,ocsp.r2m04.amazontrust.com
   - DOMAIN,skan.singular.net
   - DOMAIN,www.clubsim.com.hk
+  # ==========================================
+  # 补充：国内 Docker 镜像加速站 (直连)
+  # ==========================================
+  - DOMAIN,docker.jiaxin.site
+  - DOMAIN-SUFFIX,dockerproxy.net
+  - DOMAIN-SUFFIX,xuanyuan.me
+  - DOMAIN-SUFFIX,hlmirror.com
