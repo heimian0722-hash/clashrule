@@ -135,3 +135,5 @@ payload:
   - DOMAIN-SUFFIX,ap18.zimperium.com
   - DOMAIN-SUFFIX,ap18-cdn.zimperium.com
   - DOMAIN,partnerauth.transunion.hk
+  - DOMAIN,bf13700mlu.bf.dynatrace.com
+  - DOMAIN-SUFFIX,seciron.com

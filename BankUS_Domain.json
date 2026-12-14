@@ -25,7 +25,9 @@
         "ck-assets.imgix.net",
         "analytics.appdome.com",
         "api.segment.io",
-        "cdn-settings.segment.com"
+        "cdn-settings.segment.com",
+        "mpiprod-cdn.zimperium.com",
+        "mpi-prod.zimperium.com"
       ],
       "domain_suffix": [
         "plaid.com",
@@ -476,7 +478,9 @@
         "ssa.gov",
         "login.gov",
         "treasurydirect.gov",
-        "consumerfinance.gov"
+        "consumerfinance.gov",
+        "techlab-cdn.com",
+        "quantummetric.com"
       ]
     }
   ]

@@ -524,6 +524,10 @@ payload:
 - DOMAIN,analytics.appdome.com
 - DOMAIN,api.segment.io
 - DOMAIN,cdn-settings.segment.com
+- DOMAIN,mpiprod-cdn.zimperium.com
+- DOMAIN,mpi-prod.zimperium.com
+- DOMAIN-SUFFIX,techlab-cdn.com
+- DOMAIN-SUFFIX,quantummetric.com
 
   # ==========================================
   # 9. 美国政务与公用服务

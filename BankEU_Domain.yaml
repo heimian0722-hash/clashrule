@@ -39,4 +39,6 @@ payload:
   - DOMAIN-SUFFIX,dukascopy.com
   - DOMAIN-SUFFIX,dukascopy.bank
   - DOMAIN-SUFFIX,dukascopy.ch
+  - DOMAIN-SUFFIX,dukascopy.online
   - DOMAIN-SUFFIX,postfinance.ch
+  - DOMAIN-SUFFIX,medallia.eu

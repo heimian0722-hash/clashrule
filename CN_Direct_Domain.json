@@ -7,6 +7,7 @@
         "ohttp-relay1.fastly-edge.com",
         "imap.mail.me.com.akadns.net",
         "ocsp.digicert.com",
+        "ocsp.sectigo.com",
         "cacerts.digicert.com",
         "cacerts.digicert.eu",
         "x1.c.lencr.org",
@@ -15,6 +16,7 @@
         "yr.c.lencr.org",
         "pushstat-hk.engagelab.com",
         "sis-hk.push.engageforce.net",
+        "sis-hk.push.theengagelab.com",
         "ocsp.r2m04.amazontrust.com",
         "skan.singular.net",
         "www.clubsim.com.hk"

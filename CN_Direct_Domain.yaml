@@ -85,6 +85,7 @@ payload:
   # 补充：证书 OCSP / CA 与港系推送 (直连)
   # ==========================================
   - DOMAIN,ocsp.digicert.com
+  - DOMAIN,ocsp.sectigo.com
   - DOMAIN,cacerts.digicert.com
   - DOMAIN,cacerts.digicert.eu
   - DOMAIN,x1.c.lencr.org
@@ -93,6 +94,7 @@ payload:
   - DOMAIN,yr.c.lencr.org
   - DOMAIN,pushstat-hk.engagelab.com
   - DOMAIN,sis-hk.push.engageforce.net
+  - DOMAIN,sis-hk.push.theengagelab.com
   - DOMAIN,ocsp.r2m04.amazontrust.com
   - DOMAIN,skan.singular.net
   - DOMAIN,www.clubsim.com.hk
