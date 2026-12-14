@@ -41,6 +41,7 @@ payload:
   - DOMAIN,init.itunes.apple.com
   - DOMAIN,bag.itunes.apple.com
   - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
+  - DOMAIN,mzstorekit.lb-apple.com.akadns.net
   - DOMAIN,speedysub.itunes.apple.com
   - DOMAIN,mask-api.icloud.com
   - DOMAIN,mask.icloud.com

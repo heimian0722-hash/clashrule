@@ -14,7 +14,6 @@
         "geolocation.googleapis.com",
         "www.googletagmanager.com",
         "androidcheck.googleapis.com",
-        "mobile.eum-appdynamics.com",
         "intuitidentity.config-cdn.a.intuit.com",
         "pf.intuit.com",
         "oauth-tax.platform.intuit.com",
@@ -27,7 +26,14 @@
         "api.segment.io",
         "cdn-settings.segment.com",
         "mpiprod-cdn.zimperium.com",
-        "mpi-prod.zimperium.com"
+        "mpi-prod.zimperium.com",
+        "risk.checkout.com",
+        "cdn.contentful.com",
+        "js-cdn.dynatrace.com",
+        "bf40608wsv.bf.dynatrace.com",
+        "bf07779yqi.bf.dynatrace.com",
+        "penfed.lightning.force.com",
+        "production-useast-1-mobile-events.s3.amazonaws.com"
       ],
       "domain_suffix": [
         "plaid.com",
@@ -480,7 +486,14 @@
         "treasurydirect.gov",
         "consumerfinance.gov",
         "techlab-cdn.com",
-        "quantummetric.com"
+        "quantummetric.com",
+        "eum-appdynamics.com",
+        "onepay.com",
+        "gl-tech.io",
+        "verygood.systems",
+        "verygoodvault.com",
+        "trusteer.com",
+        "ingest-lr.com"
       ]
     }
   ]
