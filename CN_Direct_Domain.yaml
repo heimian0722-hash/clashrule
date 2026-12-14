@@ -36,6 +36,7 @@ payload:
   - DOMAIN-SUFFIX,dynv6.com
   - DOMAIN-SUFFIX,hbbx.top
   - DOMAIN-SUFFIX,lcsignx.com
+  - DOMAIN-SUFFIX,sign.lc
   - DOMAIN-SUFFIX,xquic.com
   - DOMAIN-SUFFIX,chinapostcar.com
   - DOMAIN-SUFFIX,pushplus.plus

@@ -10,8 +10,6 @@ payload:
   - DOMAIN-SUFFIX,270666.xyz
   - DOMAIN-SUFFIX,25mao.com
   - DOMAIN-SUFFIX,wenziwanka.com
-  - DOMAIN-SUFFIX,sign.lc
-  - DOMAIN-SUFFIX,lcsignx.com
 
   # 代理VPN站点
   - DOMAIN-SUFFIX,xn--mes358aby2apfg.com
