@@ -73,7 +73,6 @@ dns:
 
 proxies:    #添加静态节点信息,ip端口用户用户名密码等
   - name: "🇺🇸 美国家宽COX"
-  - name: "🇺🇸 美国家宽COX-直连"
 
 clean: &clean
   filter: "(?i)^(?!.*(流量|套餐|到期|剩余|重置|官网|网站|域名|地址|机场|入口|注意|维护|失联|公告|通知|电报|群|频道|说明|最新|客服|工单|订阅|时间|更新|失败|超时|请使用|expire|traffic|reset|remaining|official|website|telegram|tg|qq)).*$"
@@ -186,7 +185,6 @@ proxy-groups:
     type: select
     proxies:
       - 🇺🇸 美国家宽COX
-      - 🇺🇸 美国家宽COX-直连
     use:
       - 家宽订阅
       - 家宽订阅-中转
@@ -336,7 +334,6 @@ proxy-groups:
     type: select
     proxies:
       - 🇺🇸 美国家宽COX
-      - 🇺🇸 美国家宽COX-直连
     filter: "(?i)(🇺🇸|美国|\\bUS\\b|united states|los angeles|san jose|seattle|new york|中转)"
     use:
       - 机场1
