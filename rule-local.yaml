@@ -181,14 +181,6 @@ proxy-groups:
       - 🇸🇬 SG
     <<: *use-all
 
-  - name: 🏠 家宽状态
-    type: select
-    proxies:
-      - 🇺🇸 美国家宽COX
-    use:
-      - 家宽订阅
-      - 家宽订阅-中转
-
   - name: 📞 Wi-Fi Calling
     type: select
     proxies:
