@@ -1,4 +1,4 @@
-# 下载编辑，自行添加机场订阅链接，支持链式代理，预留静态节点，走“指定代理”组
+﻿# 下载编辑，自行添加机场订阅链接，支持链式代理，预留静态节点，走“指定代理”组
 # 本项目 链式工具.html 下载，直接浏览器打开，写的很清楚
 # 注意点：一定要先添加订阅，成功运行启动代理，再编辑yaml，添加静态住宅信息
 # 下载编辑，自行添加机场订阅链接，支持链式代理，预留静态节点，走“指定代理”组
@@ -101,11 +101,6 @@ proxy-providers:
     <<: [*provider_base, *clean]
     url: "https://家宽订阅"
     path: ./proxies/residential.yaml
-
-  家宽订阅-中转:
-    <<: [*provider_base, *clean]
-    url: "https://家宽订阅"
-    path: ./proxies/residential_relay.yaml
     override:
       additional-prefix: "[中转] "
       dialer-proxy: "🛫 静态中转"
@@ -331,7 +326,6 @@ proxy-groups:
       - 机场1
       - 机场2
       - 家宽订阅
-      - 家宽订阅-中转
 
   - name: 🇭🇰 HK
     type: url-test
