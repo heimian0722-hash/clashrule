@@ -70,3 +70,4 @@ payload:
   - DOMAIN,zza.de5.net
   - DOMAIN,pypi.org
   - DOMAIN,files.pythonhosted.org
+  - DOMAIN,cable.auth.com
