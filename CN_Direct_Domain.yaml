@@ -93,3 +93,6 @@ payload:
   - DOMAIN,yr.c.lencr.org
   - DOMAIN,pushstat-hk.engagelab.com
   - DOMAIN,sis-hk.push.engageforce.net
+  - DOMAIN,ocsp.r2m04.amazontrust.com
+  - DOMAIN,skan.singular.net
+  - DOMAIN,www.clubsim.com.hk

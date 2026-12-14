@@ -68,3 +68,5 @@ payload:
   - DOMAIN,api.ttt.sh
   - DOMAIN,d.skk.moe
   - DOMAIN,zza.de5.net
+  - DOMAIN,pypi.org
+  - DOMAIN,files.pythonhosted.org

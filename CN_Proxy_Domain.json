@@ -5,7 +5,9 @@
       "domain": [
         "api.ttt.sh",
         "d.skk.moe",
-        "zza.de5.net"
+        "zza.de5.net",
+        "pypi.org",
+        "files.pythonhosted.org"
       ],
       "domain_suffix": [
         "25mao.com",

@@ -72,7 +72,6 @@ payload:
   - DOMAIN-SUFFIX,goredpocket.com
   - DOMAIN-SUFFIX,fpconfig.net
   - DOMAIN-SUFFIX,posthog.com
-  - DOMAIN-SUFFIX,app-analytics-services.com
   - DOMAIN,hot-updater.edgecraft.workers.dev
   - IP-CIDR,107.122.31.0/24,no-resolve
 
@@ -136,8 +135,6 @@ payload:
   - DOMAIN,voice-pa.clients6.google.com
   - DOMAIN,hangouts.clients6.google.com
   - DOMAIN,chat-pa.clients6.google.com
-  - DOMAIN,people-pa.clients6.google.com
-  - DOMAIN,peoplestack-pa.clients6.google.com
   - DOMAIN,turn.google.com
   - DOMAIN,relay.l.google.com
   - DOMAIN,stun.l.google.com
