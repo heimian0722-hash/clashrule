@@ -477,6 +477,7 @@ payload:
 - DOMAIN-SUFFIX,branch.io
 - DOMAIN-SUFFIX,customer.io
 - DOMAIN-SUFFIX,intercom.io
+- DOMAIN-SUFFIX,intercom.com
 - DOMAIN-SUFFIX,intercomcdn.com
 - DOMAIN-SUFFIX,helpshift.com
 - DOMAIN-SUFFIX,glia.com
