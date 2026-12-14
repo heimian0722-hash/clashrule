@@ -117,3 +117,12 @@ payload:
   - DOMAIN-SUFFIX,adspower.net
   - DOMAIN-SUFFIX,adspower.com
   - DOMAIN-SUFFIX,adspower.io
+  # ==========================================
+  # 补充：第三方 GitHub 加速 CDN（直连实测可达）
+  # ==========================================
+  - DOMAIN,github.chenc.dev
+  - DOMAIN,xsadwsd.kdns.fr
+  - DOMAIN,githubproxy.gohj99.site
+  - DOMAIN,gh.acmsz.top
+  - DOMAIN,ghm.078465.xyz
+  - DOMAIN-SUFFIX,gh-proxy.com

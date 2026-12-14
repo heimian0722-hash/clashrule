@@ -23,7 +23,12 @@
         "s.symcd.com",
         "s.symcb.com",
         "subca.ocsp-certum.com",
-        "docker.jiaxin.site"
+        "docker.jiaxin.site",
+        "github.chenc.dev",
+        "xsadwsd.kdns.fr",
+        "githubproxy.gohj99.site",
+        "gh.acmsz.top",
+        "ghm.078465.xyz"
       ],
       "domain_suffix": [
         "hbbz.top",
@@ -106,7 +111,8 @@
         "hlmirror.com",
         "adspower.net",
         "adspower.com",
-        "adspower.io"
+        "adspower.io",
+        "gh-proxy.com"
       ]
     }
   ]
