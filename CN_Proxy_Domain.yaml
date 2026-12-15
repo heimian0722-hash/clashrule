@@ -87,3 +87,4 @@ payload:
   - DOMAIN-SUFFIX,gvt3.com
   - DOMAIN,dl.google.com
   - DOMAIN,dl-ssl.google.com
+  - DOMAIN,blacklist.tampermonkey.net

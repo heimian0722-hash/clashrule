@@ -16,7 +16,8 @@
         "log.tailscale.com",
         "easylist-downloads.adblockplus.org",
         "dl.google.com",
-        "dl-ssl.google.com"
+        "dl-ssl.google.com",
+        "blacklist.tampermonkey.net"
       ],
       "domain_suffix": [
         "25mao.com",
