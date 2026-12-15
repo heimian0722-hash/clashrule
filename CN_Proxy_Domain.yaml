@@ -88,9 +88,8 @@ payload:
   - DOMAIN-SUFFIX,xunfs.com
   - DOMAIN-SUFFIX,lefu.men
   - DOMAIN-SUFFIX,snapkit.com
-  - DOMAIN-SUFFIX,gvt1.com
-  - DOMAIN-SUFFIX,gvt2.com
-  - DOMAIN-SUFFIX,gvt3.com
-  - DOMAIN,dl.google.com
-  - DOMAIN,dl-ssl.google.com
   - DOMAIN,blacklist.tampermonkey.net
+  - DOMAIN,play.googleapis.com
+  - DOMAIN,play-fe.googleapis.com
+  - DOMAIN,android.clients.google.com
+  - DOMAIN,dl.ccswitch.io

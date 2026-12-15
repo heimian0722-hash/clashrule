@@ -72,7 +72,6 @@ payload:
   - DOMAIN-SUFFIX,redpocketmobile.com
   - DOMAIN-SUFFIX,goredpocket.com
   - DOMAIN-SUFFIX,fpconfig.net
-  - DOMAIN-SUFFIX,posthog.com
   - DOMAIN,hot-updater.edgecraft.workers.dev
   - IP-CIDR,107.122.31.0/24,no-resolve
 

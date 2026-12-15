@@ -17,9 +17,11 @@
         "easylist-downloads.adblockplus.org",
         "dl.google.com",
         "dl-ssl.google.com",
-        "dl.google.com",
-        "dl-ssl.google.com",
-        "blacklist.tampermonkey.net"
+        "blacklist.tampermonkey.net",
+        "play.googleapis.com",
+        "play-fe.googleapis.com",
+        "android.clients.google.com",
+        "dl.ccswitch.io"
       ],
       "domain_suffix": [
         "25mao.com",
@@ -82,9 +84,6 @@
         "cherpake.com",
         "xunfs.com",
         "lefu.men",
-        "gvt1.com",
-        "gvt2.com",
-        "gvt3.com",
         "snapkit.com",
         "gvt1.com",
         "gvt2.com",
