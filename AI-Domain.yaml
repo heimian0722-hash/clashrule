@@ -84,6 +84,7 @@ payload:
   - DOMAIN,jules.google.com
   - DOMAIN,makersuite.google.com
   - DOMAIN,notebooklm-pa.googleapis.com
+  - DOMAIN,jetski-webchannel.googleapis.com
   - DOMAIN-SUFFIX,ai.google
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
@@ -95,6 +96,7 @@ payload:
   - DOMAIN-SUFFIX,gemini-api-docs-mcp.dev
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
+  - DOMAIN-SUFFIX,usercontent.goog
   - DOMAIN-SUFFIX,notebooklm.google
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
