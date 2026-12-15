@@ -13,7 +13,8 @@
         "login.tailscale.com",
         "console.tailscale.com",
         "pkgs.tailscale.com",
-        "log.tailscale.com"
+        "log.tailscale.com",
+        "easylist-downloads.adblockplus.org"
       ],
       "domain_suffix": [
         "25mao.com",
@@ -71,7 +72,11 @@
         "yfjc.xyz",
         "italkbb.com",
         "zoom.us",
-        "getcodegraph.com"
+        "getcodegraph.com",
+        "revenuecat.com",
+        "cherpake.com",
+        "xunfs.com",
+        "lefu.men"
       ]
     }
   ]

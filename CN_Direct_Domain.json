@@ -8,6 +8,7 @@
         "imap.mail.me.com.akadns.net",
         "ocsp.digicert.com",
         "ocsp.sectigo.com",
+        "crt.usertrust.com",
         "cacerts.digicert.com",
         "cacerts.digicert.eu",
         "x1.c.lencr.org",

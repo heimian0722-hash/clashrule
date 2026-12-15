@@ -87,6 +87,7 @@ payload:
   # ==========================================
   - DOMAIN,ocsp.digicert.com
   - DOMAIN,ocsp.sectigo.com
+  - DOMAIN,crt.usertrust.com
   - DOMAIN,cacerts.digicert.com
   - DOMAIN,cacerts.digicert.eu
   - DOMAIN,x1.c.lencr.org

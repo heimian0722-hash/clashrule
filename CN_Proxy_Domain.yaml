@@ -77,3 +77,8 @@ payload:
   - DOMAIN-SUFFIX,italkbb.com
   - DOMAIN-SUFFIX,zoom.us
   - DOMAIN-SUFFIX,getcodegraph.com
+  - DOMAIN,easylist-downloads.adblockplus.org
+  - DOMAIN-SUFFIX,revenuecat.com
+  - DOMAIN-SUFFIX,cherpake.com
+  - DOMAIN-SUFFIX,xunfs.com
+  - DOMAIN-SUFFIX,lefu.men
