@@ -137,7 +137,7 @@ rules:
 
   # 5. 媒体、Google、Apple 与下载分流
   - GEOSITE,youtube,🎬 YouTube
-  - GEOSITE,google@cn,DIRECT
+  - DOMAIN-SUFFIX,googleapis.cn,DIRECT
   - RULE-SET,proxy-cn-dom,🌐 代理补充
   - GEOSITE,google,🔎 Google
   - GEOIP,google,🔎 Google,no-resolve

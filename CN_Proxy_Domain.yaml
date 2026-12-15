@@ -63,6 +63,11 @@ payload:
   - DOMAIN-SUFFIX,platformio.org
   - DOMAIN-SUFFIX,stun.playstation.net
   - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,gvt3.com
+  - DOMAIN,dl.google.com
+  - DOMAIN,dl-ssl.google.com
   - DOMAIN,api.ttt.sh
   - DOMAIN,d.skk.moe
   - DOMAIN,zza.de5.net
@@ -82,6 +87,7 @@ payload:
   - DOMAIN-SUFFIX,cherpake.com
   - DOMAIN-SUFFIX,xunfs.com
   - DOMAIN-SUFFIX,lefu.men
+  - DOMAIN-SUFFIX,snapkit.com
   - DOMAIN-SUFFIX,gvt1.com
   - DOMAIN-SUFFIX,gvt2.com
   - DOMAIN-SUFFIX,gvt3.com

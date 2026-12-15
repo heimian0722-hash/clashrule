@@ -107,6 +107,8 @@ payload:
   - DOMAIN-SUFFIX,ebayimg.com
   - DOMAIN-SUFFIX,ebayrtm.com
   - DOMAIN-SUFFIX,ebaystatic.com
+  - DOMAIN-SUFFIX,ebay-us.com
+  - DOMAIN-SUFFIX,shoplive.cloud
   - DOMAIN-SUFFIX,etsy.com
   - DOMAIN-SUFFIX,homedepot.com
   - DOMAIN-SUFFIX,lowes.com
