@@ -538,6 +538,7 @@ payload:
 - DOMAIN,mpi-prod.zimperium.com
 - DOMAIN-SUFFIX,techlab-cdn.com
 - DOMAIN-SUFFIX,quantummetric.com
+- DOMAIN-SUFFIX,intuit.com
 
   # ==========================================
   # 9. 美国政务与公用服务
