@@ -14,7 +14,9 @@
         "console.tailscale.com",
         "pkgs.tailscale.com",
         "log.tailscale.com",
-        "easylist-downloads.adblockplus.org"
+        "easylist-downloads.adblockplus.org",
+        "dl.google.com",
+        "dl-ssl.google.com"
       ],
       "domain_suffix": [
         "25mao.com",
@@ -76,7 +78,10 @@
         "revenuecat.com",
         "cherpake.com",
         "xunfs.com",
-        "lefu.men"
+        "lefu.men",
+        "gvt1.com",
+        "gvt2.com",
+        "gvt3.com"
       ]
     }
   ]

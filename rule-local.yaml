@@ -115,35 +115,40 @@ proxy-providers-config:
 
 
 rules:
+  # 1. 本地与内网直连
   - GEOSITE,private,DIRECT
   - GEOIP,private,DIRECT,no-resolve
+
+  # 2. 美区核心风控（固定美国家宽 COX）
   - DST-PORT,500,📞 Wi-Fi Calling
   - DST-PORT,4500,📞 Wi-Fi Calling
   - RULE-SET,wificalling,📞 Wi-Fi Calling
   - RULE-SET,bank-us,🇺🇸 BankUS
   - RULE-SET,shop-us,🇺🇸 BankUS
+  - RULE-SET,crypto-a,💰 币圈A
+
+  # 3. AI 独立层（防家宽送中时单切）
   - RULE-SET,ai-domain,🧠 AI
   - GEOSITE,category-ai-!cn,🧠 AI
+
+  # 4. 广告与追踪拦截
   - RULE-SET,reject,🛑 净化拦截
   - RULE-SET,reject-cn,🛑 净化拦截
-  - GEOSITE,adobe,🟥 Adobe
+
+  # 5. 媒体、Google、Apple 与下载分流
   - GEOSITE,youtube,🎬 YouTube
-  - DOMAIN-SUFFIX,gvt1.com,🌐 代理补充
-  - DOMAIN-SUFFIX,gvt2.com,🌐 代理补充
-  - DOMAIN-SUFFIX,gvt3.com,🌐 代理补充
-  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com,🌐 代理补充
-  - DOMAIN,dl.google.com,🌐 代理补充
-  - DOMAIN,dl-ssl.google.com,🌐 代理补充
-  - DOMAIN,play.googleapis.com,🌐 代理补充
-  - DOMAIN,play-fe.googleapis.com,🌐 代理补充
-  - DOMAIN,android.clients.google.com,🌐 代理补充
+  - GEOSITE,google@cn,DIRECT
+  - RULE-SET,proxy-cn-dom,🌐 代理补充
   - GEOSITE,google,🔎 Google
   - GEOIP,google,🔎 Google,no-resolve
   - GEOSITE,apple,🍎 Apple
+
+  # 6. 港欧银行与离岸交易所
   - RULE-SET,bank-hk,🇭🇰 BankHK
   - RULE-SET,bank-eu,🇪🇺 BankEU
-  - RULE-SET,crypto-a,💰 币圈A
   - RULE-SET,crypto-b,💰 币圈B
+
+  # 7. 社交、流媒体与常用工具
   - GEOSITE,twitter,🐦 X
   - GEOSITE,instagram,💬 社交媒体
   - RULE-SET,proxy-cn-img,📨 Telegram
@@ -152,6 +157,7 @@ rules:
   - GEOIP,telegram,📨 Telegram,no-resolve
   - GEOSITE,netflix,🎥 Netflix
   - GEOSITE,tiktok,🎵 TikTok
+  - GEOSITE,adobe,🟥 Adobe
   - GEOSITE,notion,📦 Notion
   - GEOSITE,github,🧑‍💻 GitHub
   - GEOSITE,bing,🖥️ Bing
@@ -160,7 +166,8 @@ rules:
   - GEOSITE,steam,🎮 Steam
   - GEOSITE,cloudflare,☁️ cloudflare
   - GEOSITE,category-speedtest,🚝 测速工具
-  - RULE-SET,proxy-cn-dom,🌐 代理补充
+
+  # 8. 代理兜底、国内直连与漏网之鱼
   - GEOSITE,gfw,🌐 代理补充
   - RULE-SET,cn-direct-domain,DIRECT
   - RULE-SET,direct-custom-ip,DIRECT

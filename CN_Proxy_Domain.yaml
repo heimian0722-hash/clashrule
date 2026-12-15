@@ -82,3 +82,8 @@ payload:
   - DOMAIN-SUFFIX,cherpake.com
   - DOMAIN-SUFFIX,xunfs.com
   - DOMAIN-SUFFIX,lefu.men
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,gvt3.com
+  - DOMAIN,dl.google.com
+  - DOMAIN,dl-ssl.google.com
