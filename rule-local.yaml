@@ -134,6 +134,9 @@ rules:
   - DOMAIN-SUFFIX,xn--ngstr-lra8j.com,🌐 代理补充
   - DOMAIN,dl.google.com,🌐 代理补充
   - DOMAIN,dl-ssl.google.com,🌐 代理补充
+  - DOMAIN,play.googleapis.com,🌐 代理补充
+  - DOMAIN,play-fe.googleapis.com,🌐 代理补充
+  - DOMAIN,android.clients.google.com,🌐 代理补充
   - GEOSITE,google,🔎 Google
   - GEOIP,google,🔎 Google,no-resolve
   - GEOSITE,apple,🍎 Apple
