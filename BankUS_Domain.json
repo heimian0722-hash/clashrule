@@ -33,6 +33,7 @@
         "production-useast-1-mobile-events.s3.amazonaws.com"
       ],
       "domain_suffix": [
+        "intuit.com",
         "plaid.com",
         "plaid.io",
         "yodlee.com",
