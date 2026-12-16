@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "models.dev",
         "browser-intake-datadoghq.com",
         "chat.openai.com.cdn.cloudflare.net",
         "o33249.ingest.sentry.io",

@@ -89,7 +89,5 @@ payload:
   - DOMAIN-SUFFIX,lefu.men
   - DOMAIN-SUFFIX,snapkit.com
   - DOMAIN,blacklist.tampermonkey.net
-  - DOMAIN,play.googleapis.com
-  - DOMAIN,play-fe.googleapis.com
-  - DOMAIN,android.clients.google.com
   - DOMAIN,dl.ccswitch.io
+  - DOMAIN-SUFFIX,browsermcp.io

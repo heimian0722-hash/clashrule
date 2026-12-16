@@ -226,3 +226,4 @@ payload:
   - DOMAIN-SUFFIX,featuregates.org
   - DOMAIN-SUFFIX,statsig.com
   - DOMAIN-SUFFIX,statsigapi.net
+  - DOMAIN,models.dev

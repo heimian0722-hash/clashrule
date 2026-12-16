@@ -4,6 +4,9 @@ payload:
   # ==========================================
 - DOMAIN-SUFFIX,plaid.com
 - DOMAIN-SUFFIX,plaid.io
+- DOMAIN-SUFFIX,a.e2.usefoil.com
+- DOMAIN,js.v-plaid.com
+- DOMAIN,cf-enrich.prod.verisoul.ai
 - DOMAIN-SUFFIX,yodlee.com
 - DOMAIN-SUFFIX,envestnet.com
 - DOMAIN-SUFFIX,finicity.com

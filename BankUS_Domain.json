@@ -3,6 +3,8 @@
   "rules": [
     {
       "domain": [
+        "js.v-plaid.com",
+        "cf-enrich.prod.verisoul.ai",
         "recaptcha.google.com",
         "recaptchaenterprise.googleapis.com",
         "maps.gstatic.com",
@@ -36,6 +38,7 @@
         "intuit.com",
         "plaid.com",
         "plaid.io",
+        "a.e2.usefoil.com",
         "yodlee.com",
         "envestnet.com",
         "finicity.com",
