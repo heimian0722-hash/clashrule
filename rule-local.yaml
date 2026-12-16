@@ -139,10 +139,11 @@ rules:
   - RULE-SET,reject,🛑 净化拦截
   - RULE-SET,reject-cn,🛑 净化拦截
 
-  # 5. 媒体、Google、Apple 与下载分流
+# 5. 媒体、Google、Apple 与下载分流
   - GEOSITE,youtube,🎬 YouTube
   - DOMAIN-SUFFIX,googleapis.cn,DIRECT
   - RULE-SET,proxy-cn-dom,🌐 代理补充
+  - DOMAIN,clientservices.googleapis.com,🔎 Google
   - GEOSITE,google,🔎 Google
   - GEOIP,google,🔎 Google,no-resolve
   - GEOSITE,apple,🍎 Apple
