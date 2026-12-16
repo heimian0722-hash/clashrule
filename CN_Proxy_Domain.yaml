@@ -78,7 +78,6 @@ payload:
   - DOMAIN,login.tailscale.com
   - DOMAIN,console.tailscale.com
   - DOMAIN,pkgs.tailscale.com
-  - DOMAIN,log.tailscale.com
   - DOMAIN-SUFFIX,italkbb.com
   - DOMAIN-SUFFIX,zoom.us
   - DOMAIN-SUFFIX,getcodegraph.com
