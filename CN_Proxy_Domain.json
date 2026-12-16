@@ -12,6 +12,7 @@
         "login.tailscale.com",
         "console.tailscale.com",
         "pkgs.tailscale.com",
+        "log.tailscale.com",
         "easylist-downloads.adblockplus.org",
         "dl.google.com",
         "dl-ssl.google.com",
