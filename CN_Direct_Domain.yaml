@@ -127,3 +127,4 @@ payload:
   - DOMAIN,gh.acmsz.top
   - DOMAIN,ghm.078465.xyz
   - DOMAIN-SUFFIX,gh-proxy.com
+  - DOMAIN,log.tailscale.com
