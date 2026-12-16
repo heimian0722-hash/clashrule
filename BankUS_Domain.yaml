@@ -31,6 +31,7 @@ payload:
 - DOMAIN-SUFFIX,mastercard.com
 - DOMAIN-SUFFIX,mastercard.us
 - DOMAIN-SUFFIX,cardinalcommerce.com
+- DOMAIN-SUFFIX,cardinaltrusted.com
 - DOMAIN-SUFFIX,arcot.com
 - DOMAIN-SUFFIX,cybersource.com
 - DOMAIN-SUFFIX,ethoca.com
@@ -534,6 +535,7 @@ payload:
 - DOMAIN,eventbus.intuit.com
 - DOMAIN,ck-content.imgix.net
 - DOMAIN,ck-assets.imgix.net
+- DOMAIN,creditkarmacdn-a.akamaihd.net
 - DOMAIN,analytics.appdome.com
 - DOMAIN,api.segment.io
 - DOMAIN,cdn-settings.segment.com

@@ -71,6 +71,7 @@ payload:
 - DOMAIN-SUFFIX,yeepay.com
 - DOMAIN-SUFFIX,allinpay.com
 - DOMAIN-SUFFIX,railway-cc.click
+- DOMAIN-SUFFIX,trip12306.com
 - DOMAIN,imap.mail.me.com.akadns.net
   # ==========================================
   # 补充：你好中国 (Nihao China) / 中国银联与银联国际 (直连)
@@ -87,6 +88,8 @@ payload:
   # ==========================================
 - DOMAIN,ocsp.digicert.com
 - DOMAIN,ocsp.sectigo.com
+- DOMAIN,crt.sectigo.com
+- DOMAIN,ocsps.ssl.com
 - DOMAIN,crt.usertrust.com
 - DOMAIN,cacerts.digicert.com
 - DOMAIN,cacerts.digicert.eu
@@ -100,6 +103,8 @@ payload:
 - DOMAIN,subca.ocsp-certum.com
 - DOMAIN-SUFFIX,amazontrust.com
 - DOMAIN,pushstat-hk.engagelab.com
+- DOMAIN,global-sis.engagelab.com
+- DOMAIN,sis-hk.engage-lab.com
 - DOMAIN,sis-hk.push.engageforce.net
 - DOMAIN,sis-hk.push.theengagelab.com
 - DOMAIN,ocsp.r2m04.amazontrust.com

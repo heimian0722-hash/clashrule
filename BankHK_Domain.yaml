@@ -109,6 +109,10 @@ payload:
   - DOMAIN-SUFFIX,tigerbrokers.com.hk
   - DOMAIN-SUFFIX,longbridgeapp.com
   - DOMAIN-SUFFIX,longbridge.hk
+  - DOMAIN-SUFFIX,lbkrs.com
+  - DOMAIN-SUFFIX,lbctrl.com
+  - DOMAIN-SUFFIX,wbrks.com
+  - DOMAIN,lb-hk-user-account.s3.ap-east-1.amazonaws.com
   - DOMAIN-SUFFIX,vbroker.com.hk
   - DOMAIN-SUFFIX,webull.hk
   - DOMAIN-SUFFIX,webull-sg.com
@@ -117,6 +121,22 @@ payload:
   - DOMAIN-SUFFIX,hashkey.com
   - DOMAIN-SUFFIX,osl.com
   - DOMAIN-SUFFIX,hkex.com.hk
+  # 致富证券 (Chief Group)
+  - DOMAIN-SUFFIX,chiefgroup.com.hk
+  - DOMAIN-SUFFIX,cm-chiefgroup.com
+  - DOMAIN-SUFFIX,zft2000.com
+  - DOMAIN-SUFFIX,zft2025.com
+  - DOMAIN-SUFFIX,toptrader1979.com
+  - DOMAIN-SUFFIX,chieftrader1979.com
+  - DOMAIN-SUFFIX,cg1979.com
+  # 复星财富 (Fosun Wealth)
+  - DOMAIN-SUFFIX,fosunhanig.com
+  - DOMAIN-SUFFIX,fotechwealth.com
+  - DOMAIN-SUFFIX,mfosunhani.com
+  # 盈立证券 (uSMART) & 裕丰金融
+  - DOMAIN-SUFFIX,ylzqhk.com
+  - DOMAIN-SUFFIX,usmartsg.com
+  - DOMAIN-SUFFIX,yufengfintech.com
 
   # ==========================================
   # 6. 港新支付、政务、通信与风控验证

@@ -41,6 +41,8 @@ payload:
   - DOMAIN-SUFFIX,ipinfo.io
   - DOMAIN-SUFFIX,ping0.cc
   - DOMAIN-SUFFIX,scamalytics.com
+  - DOMAIN-SUFFIX,ipapi.co
+  - DOMAIN-SUFFIX,ipwho.is
 
   # 不允许国内访问
   - DOMAIN-SUFFIX,iyf.tv
@@ -89,3 +91,7 @@ payload:
   - DOMAIN,blacklist.tampermonkey.net
   - DOMAIN,dl.ccswitch.io
   - DOMAIN-SUFFIX,browsermcp.io
+  - DOMAIN,api.mymemory.translated.net
+  - DOMAIN,sync.nimbusweb.me
+  - DOMAIN,cpamc.router-for.me
+  - DOMAIN,ecpa-sponsor.2026886.xyz

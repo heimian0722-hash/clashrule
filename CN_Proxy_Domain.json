@@ -17,7 +17,11 @@
         "dl.google.com",
         "dl-ssl.google.com",
         "blacklist.tampermonkey.net",
-        "dl.ccswitch.io"
+        "dl.ccswitch.io",
+        "api.mymemory.translated.net",
+        "sync.nimbusweb.me",
+        "cpamc.router-for.me",
+        "ecpa-sponsor.2026886.xyz"
       ],
       "domain_suffix": [
         "25mao.com",
@@ -83,7 +87,9 @@
         "gvt1.com",
         "gvt2.com",
         "gvt3.com",
-        "browsermcp.io"
+        "browsermcp.io",
+        "ipapi.co",
+        "ipwho.is"
       ]
     }
   ]
