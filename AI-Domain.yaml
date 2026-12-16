@@ -85,6 +85,7 @@ payload:
   - DOMAIN,makersuite.google.com
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,jetski-webchannel.googleapis.com
+  - DOMAIN,"clientservices.googleapis.com
   - DOMAIN-SUFFIX,ai.google
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
