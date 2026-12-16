@@ -1,130 +1,413 @@
 # 直连库，遇到就补，个人使用
 payload:
-  - DOMAIN-SUFFIX,hbbz.top
-  - DOMAIN-SUFFIX,cc.cd
-  - DOMAIN-SUFFIX,api.wcc.best
-  - DOMAIN-SUFFIX,wsysaas.com
-  - DOMAIN-SUFFIX,shtcloud.com
-  - DOMAIN-SUFFIX,lakala.com
-  - DOMAIN-SUFFIX,api.asailor.org
-  - DOMAIN-SUFFIX,linux.do
-  - DOMAIN,qqwry.api.skk.moe
-  - DOMAIN,ohttp-relay1.fastly-edge.com
-  - DOMAIN-SUFFIX,yifile.com
-  - DOMAIN-SUFFIX,ylimg.com
-  - DOMAIN-SUFFIX,redircdn.com
-  - DOMAIN-SUFFIX,bbrcloud.com
-  - DOMAIN-SUFFIX,kyzsapp.com
-  - DOMAIN-SUFFIX,91bun.com
-  - DOMAIN-SUFFIX,xhacgn.com
-  - DOMAIN-SUFFIX,fanchmwrt.com
-  - DOMAIN-SUFFIX,imtintl.com
-  - DOMAIN-SUFFIX,immersivetranslate.com
-  - DOMAIN-SUFFIX,seagm.com
-  - DOMAIN-SUFFIX,flyert.com
-  - DOMAIN-SUFFIX,fflyert.com.cn
-  - DOMAIN-SUFFIX,yan.life
-  - DOMAIN-SUFFIX,olii.cc
-  - DOMAIN-SUFFIX,xn--cp3a08l.com
-  - DOMAIN-SUFFIX,2api.net
-  - DOMAIN-SUFFIX,newapi.pro
-  - DOMAIN-SUFFIX,expo.dev
-  - DOMAIN-SUFFIX,cherryai.com
-  - DOMAIN-SUFFIX,cherryai.com.cn
-  - DOMAIN-SUFFIX,cherry-ai.com
-  - DOMAIN-SUFFIX,dynv6.net
-  - DOMAIN-SUFFIX,dynv6.com
-  - DOMAIN-SUFFIX,hbbx.top
-  - DOMAIN-SUFFIX,lcsignx.com
-  - DOMAIN-SUFFIX,sign.lc
-  - DOMAIN-SUFFIX,xquic.com
-  - DOMAIN-SUFFIX,chinapostcar.com
-  - DOMAIN-SUFFIX,pushplus.plus
+- DOMAIN-SUFFIX,hbbz.top
+- DOMAIN-SUFFIX,cc.cd
+- DOMAIN-SUFFIX,api.wcc.best
+- DOMAIN-SUFFIX,wsysaas.com
+- DOMAIN-SUFFIX,shtcloud.com
+- DOMAIN-SUFFIX,lakala.com
+- DOMAIN-SUFFIX,api.asailor.org
+- DOMAIN-SUFFIX,linux.do
+- DOMAIN,qqwry.api.skk.moe
+- DOMAIN,ohttp-relay1.fastly-edge.com
+- DOMAIN-SUFFIX,yifile.com
+- DOMAIN-SUFFIX,ylimg.com
+- DOMAIN-SUFFIX,redircdn.com
+- DOMAIN-SUFFIX,bbrcloud.com
+- DOMAIN-SUFFIX,kyzsapp.com
+- DOMAIN-SUFFIX,91bun.com
+- DOMAIN-SUFFIX,xhacgn.com
+- DOMAIN-SUFFIX,fanchmwrt.com
+- DOMAIN-SUFFIX,imtintl.com
+- DOMAIN-SUFFIX,immersivetranslate.com
+- DOMAIN-SUFFIX,seagm.com
+- DOMAIN-SUFFIX,flyert.com
+- DOMAIN-SUFFIX,fflyert.com.cn
+- DOMAIN-SUFFIX,yan.life
+- DOMAIN-SUFFIX,olii.cc
+- DOMAIN-SUFFIX,xn--cp3a08l.com
+- DOMAIN-SUFFIX,2api.net
+- DOMAIN-SUFFIX,newapi.pro
+- DOMAIN-SUFFIX,expo.dev
+- DOMAIN-SUFFIX,cherryai.com
+- DOMAIN-SUFFIX,cherryai.com.cn
+- DOMAIN-SUFFIX,cherry-ai.com
+- DOMAIN-SUFFIX,dynv6.net
+- DOMAIN-SUFFIX,dynv6.com
+- DOMAIN-SUFFIX,hbbx.top
+- DOMAIN-SUFFIX,lcsignx.com
+- DOMAIN-SUFFIX,sign.lc
+- DOMAIN-SUFFIX,xquic.com
+- DOMAIN-SUFFIX,chinapostcar.com
+- DOMAIN-SUFFIX,pushplus.plus
   # ==========================================
   # 补充：微信防封跳转、国内高频短链与通知推送 (直连)
   # ==========================================
-  - DOMAIN-SUFFIX,url.cn
-  - DOMAIN-SUFFIX,sourl.cn
-  - DOMAIN-SUFFIX,suo.im
-  - DOMAIN-SUFFIX,mrw.so
-  - DOMAIN-SUFFIX,m6z.cn
-  - DOMAIN-SUFFIX,u6v.cn
-  - DOMAIN-SUFFIX,cli.im
-  - DOMAIN-SUFFIX,clewm.net
-  - DOMAIN-SUFFIX,ttwl.vip
-  - DOMAIN-SUFFIX,tiantianwailian.com
-  - DOMAIN-SUFFIX,xiaguo.co
-  - DOMAIN-SUFFIX,moredo.cn
-  - DOMAIN-SUFFIX,moreurl.cn
-  - DOMAIN-SUFFIX,wxurl.cn
-  - DOMAIN-SUFFIX,tb.cn
-  - DOMAIN-SUFFIX,3.cn
-  - DOMAIN-SUFFIX,xhslink.com
-  - DOMAIN-SUFFIX,b23.tv
-  - DOMAIN-SUFFIX,dpurl.cn
-  - DOMAIN-SUFFIX,fcbox.com
-  - DOMAIN-SUFFIX,11183.com.cn
-  - DOMAIN-SUFFIX,ftqq.com
-  - DOMAIN-SUFFIX,zjiecode.com
-  - DOMAIN-SUFFIX,iyuu.cn
-  - DOMAIN-SUFFIX,chinaums.com
-  - DOMAIN-SUFFIX,yeepay.com
-  - DOMAIN-SUFFIX,allinpay.com
-  - DOMAIN-SUFFIX,railway-cc.click
-  - DOMAIN,imap.mail.me.com.akadns.net
+- DOMAIN-SUFFIX,url.cn
+- DOMAIN-SUFFIX,sourl.cn
+- DOMAIN-SUFFIX,suo.im
+- DOMAIN-SUFFIX,mrw.so
+- DOMAIN-SUFFIX,m6z.cn
+- DOMAIN-SUFFIX,u6v.cn
+- DOMAIN-SUFFIX,cli.im
+- DOMAIN-SUFFIX,clewm.net
+- DOMAIN-SUFFIX,ttwl.vip
+- DOMAIN-SUFFIX,tiantianwailian.com
+- DOMAIN-SUFFIX,xiaguo.co
+- DOMAIN-SUFFIX,moredo.cn
+- DOMAIN-SUFFIX,moreurl.cn
+- DOMAIN-SUFFIX,wxurl.cn
+- DOMAIN-SUFFIX,tb.cn
+- DOMAIN-SUFFIX,3.cn
+- DOMAIN-SUFFIX,xhslink.com
+- DOMAIN-SUFFIX,b23.tv
+- DOMAIN-SUFFIX,dpurl.cn
+- DOMAIN-SUFFIX,fcbox.com
+- DOMAIN-SUFFIX,11183.com.cn
+- DOMAIN-SUFFIX,ftqq.com
+- DOMAIN-SUFFIX,zjiecode.com
+- DOMAIN-SUFFIX,iyuu.cn
+- DOMAIN-SUFFIX,chinaums.com
+- DOMAIN-SUFFIX,yeepay.com
+- DOMAIN-SUFFIX,allinpay.com
+- DOMAIN-SUFFIX,railway-cc.click
+- DOMAIN,imap.mail.me.com.akadns.net
   # ==========================================
   # 补充：你好中国 (Nihao China) / 中国银联与银联国际 (直连)
   # ==========================================
-  - DOMAIN-SUFFIX,unionpayintl.com
-  - DOMAIN-SUFFIX,unionpay.com
-  - DOMAIN-SUFFIX,unionpaysecure.com
-  - DOMAIN-SUFFIX,chinaunionpay.com
-  - DOMAIN-SUFFIX,95516.com
-  - DOMAIN-SUFFIX,95516.net
-  - DOMAIN-SUFFIX,cup.com.cn
+- DOMAIN-SUFFIX,unionpayintl.com
+- DOMAIN-SUFFIX,unionpay.com
+- DOMAIN-SUFFIX,unionpaysecure.com
+- DOMAIN-SUFFIX,chinaunionpay.com
+- DOMAIN-SUFFIX,95516.com
+- DOMAIN-SUFFIX,95516.net
+- DOMAIN-SUFFIX,cup.com.cn
   # ==========================================
   # 补充：证书 OCSP / CA 与港系推送 (直连)
   # ==========================================
-  - DOMAIN,ocsp.digicert.com
-  - DOMAIN,ocsp.sectigo.com
-  - DOMAIN,crt.usertrust.com
-  - DOMAIN,cacerts.digicert.com
-  - DOMAIN,cacerts.digicert.eu
-  - DOMAIN,x1.c.lencr.org
-  - DOMAIN,x2.c.lencr.org
-  - DOMAIN,ye.c.lencr.org
-  - DOMAIN,yr.c.lencr.org
-  - DOMAIN-SUFFIX,lencr.org
-  - DOMAIN,s.symcd.com
-  - DOMAIN,s.symcb.com
-  - DOMAIN,subca.ocsp-certum.com
-  - DOMAIN-SUFFIX,amazontrust.com
-  - DOMAIN,pushstat-hk.engagelab.com
-  - DOMAIN,sis-hk.push.engageforce.net
-  - DOMAIN,sis-hk.push.theengagelab.com
-  - DOMAIN,ocsp.r2m04.amazontrust.com
-  - DOMAIN,skan.singular.net
-  - DOMAIN,www.clubsim.com.hk
+- DOMAIN,ocsp.digicert.com
+- DOMAIN,ocsp.sectigo.com
+- DOMAIN,crt.usertrust.com
+- DOMAIN,cacerts.digicert.com
+- DOMAIN,cacerts.digicert.eu
+- DOMAIN,x1.c.lencr.org
+- DOMAIN,x2.c.lencr.org
+- DOMAIN,ye.c.lencr.org
+- DOMAIN,yr.c.lencr.org
+- DOMAIN-SUFFIX,lencr.org
+- DOMAIN,s.symcd.com
+- DOMAIN,s.symcb.com
+- DOMAIN,subca.ocsp-certum.com
+- DOMAIN-SUFFIX,amazontrust.com
+- DOMAIN,pushstat-hk.engagelab.com
+- DOMAIN,sis-hk.push.engageforce.net
+- DOMAIN,sis-hk.push.theengagelab.com
+- DOMAIN,ocsp.r2m04.amazontrust.com
+- DOMAIN,skan.singular.net
+- DOMAIN,www.clubsim.com.hk
   # ==========================================
   # 补充：国内 Docker 镜像加速站 (直连)
   # ==========================================
-  - DOMAIN,docker.jiaxin.site
-  - DOMAIN-SUFFIX,dockerproxy.net
-  - DOMAIN-SUFFIX,xuanyuan.me
-  - DOMAIN-SUFFIX,hlmirror.com
+- DOMAIN,docker.jiaxin.site
+- DOMAIN-SUFFIX,dockerproxy.net
+- DOMAIN-SUFFIX,xuanyuan.me
+- DOMAIN-SUFFIX,hlmirror.com
   # ==========================================
   # 补充：AdsPower 指纹浏览器客户端与账号同步 (直连)
   # ==========================================
-  - DOMAIN-SUFFIX,adspower.net
-  - DOMAIN-SUFFIX,adspower.com
-  - DOMAIN-SUFFIX,adspower.io
+- DOMAIN-SUFFIX,adspower.net
+- DOMAIN-SUFFIX,adspower.com
+- DOMAIN-SUFFIX,adspower.io
   # ==========================================
   # 补充：第三方 GitHub 加速 CDN（直连实测可达）
   # ==========================================
-  - DOMAIN,github.chenc.dev
-  - DOMAIN,xsadwsd.kdns.fr
-  - DOMAIN,githubproxy.gohj99.site
-  - DOMAIN,gh.acmsz.top
-  - DOMAIN,ghm.078465.xyz
-  - DOMAIN-SUFFIX,gh-proxy.com
-  - DOMAIN,log.tailscale.com
+- DOMAIN,github.chenc.dev
+- DOMAIN,xsadwsd.kdns.fr
+- DOMAIN,githubproxy.gohj99.site
+- DOMAIN,gh.acmsz.top
+- DOMAIN,ghm.078465.xyz
+- DOMAIN-SUFFIX,gh-proxy.com
+- DOMAIN,log.tailscale.com
+  # ==========================================
+  # 补充：Tailscale DERP / STUN 打洞节点 (直连)
+  # ==========================================
+- DOMAIN,derp1.tailscale.com
+- DOMAIN,derp1-all.tailscale.com
+- DOMAIN,derp1a.tailscale.com
+- DOMAIN,derp1b.tailscale.com
+- DOMAIN,derp1c.tailscale.com
+- DOMAIN,derp1d.tailscale.com
+- DOMAIN,derp1e.tailscale.com
+- DOMAIN,derp1f.tailscale.com
+- DOMAIN,derp1g.tailscale.com
+- DOMAIN,derp1h.tailscale.com
+- DOMAIN,derp2.tailscale.com
+- DOMAIN,derp2-all.tailscale.com
+- DOMAIN,derp2a.tailscale.com
+- DOMAIN,derp2b.tailscale.com
+- DOMAIN,derp2c.tailscale.com
+- DOMAIN,derp2d.tailscale.com
+- DOMAIN,derp2e.tailscale.com
+- DOMAIN,derp2f.tailscale.com
+- DOMAIN,derp2g.tailscale.com
+- DOMAIN,derp2h.tailscale.com
+- DOMAIN,derp3.tailscale.com
+- DOMAIN,derp3-all.tailscale.com
+- DOMAIN,derp3a.tailscale.com
+- DOMAIN,derp3b.tailscale.com
+- DOMAIN,derp3c.tailscale.com
+- DOMAIN,derp3d.tailscale.com
+- DOMAIN,derp3e.tailscale.com
+- DOMAIN,derp3f.tailscale.com
+- DOMAIN,derp3g.tailscale.com
+- DOMAIN,derp3h.tailscale.com
+- DOMAIN,derp4.tailscale.com
+- DOMAIN,derp4-all.tailscale.com
+- DOMAIN,derp4a.tailscale.com
+- DOMAIN,derp4b.tailscale.com
+- DOMAIN,derp4c.tailscale.com
+- DOMAIN,derp4d.tailscale.com
+- DOMAIN,derp4e.tailscale.com
+- DOMAIN,derp4f.tailscale.com
+- DOMAIN,derp4g.tailscale.com
+- DOMAIN,derp4h.tailscale.com
+- DOMAIN,derp5.tailscale.com
+- DOMAIN,derp5-all.tailscale.com
+- DOMAIN,derp5a.tailscale.com
+- DOMAIN,derp5b.tailscale.com
+- DOMAIN,derp5c.tailscale.com
+- DOMAIN,derp5d.tailscale.com
+- DOMAIN,derp5e.tailscale.com
+- DOMAIN,derp5f.tailscale.com
+- DOMAIN,derp5g.tailscale.com
+- DOMAIN,derp5h.tailscale.com
+- DOMAIN,derp6.tailscale.com
+- DOMAIN,derp6-all.tailscale.com
+- DOMAIN,derp6a.tailscale.com
+- DOMAIN,derp6b.tailscale.com
+- DOMAIN,derp6c.tailscale.com
+- DOMAIN,derp6d.tailscale.com
+- DOMAIN,derp6e.tailscale.com
+- DOMAIN,derp6f.tailscale.com
+- DOMAIN,derp6g.tailscale.com
+- DOMAIN,derp6h.tailscale.com
+- DOMAIN,derp7.tailscale.com
+- DOMAIN,derp7-all.tailscale.com
+- DOMAIN,derp7a.tailscale.com
+- DOMAIN,derp7b.tailscale.com
+- DOMAIN,derp7c.tailscale.com
+- DOMAIN,derp7d.tailscale.com
+- DOMAIN,derp7e.tailscale.com
+- DOMAIN,derp7f.tailscale.com
+- DOMAIN,derp7g.tailscale.com
+- DOMAIN,derp7h.tailscale.com
+- DOMAIN,derp8.tailscale.com
+- DOMAIN,derp8-all.tailscale.com
+- DOMAIN,derp8a.tailscale.com
+- DOMAIN,derp8b.tailscale.com
+- DOMAIN,derp8c.tailscale.com
+- DOMAIN,derp8d.tailscale.com
+- DOMAIN,derp8e.tailscale.com
+- DOMAIN,derp8f.tailscale.com
+- DOMAIN,derp8g.tailscale.com
+- DOMAIN,derp8h.tailscale.com
+- DOMAIN,derp9.tailscale.com
+- DOMAIN,derp9-all.tailscale.com
+- DOMAIN,derp9a.tailscale.com
+- DOMAIN,derp9b.tailscale.com
+- DOMAIN,derp9c.tailscale.com
+- DOMAIN,derp9d.tailscale.com
+- DOMAIN,derp9e.tailscale.com
+- DOMAIN,derp9f.tailscale.com
+- DOMAIN,derp9g.tailscale.com
+- DOMAIN,derp9h.tailscale.com
+- DOMAIN,derp10.tailscale.com
+- DOMAIN,derp10-all.tailscale.com
+- DOMAIN,derp10a.tailscale.com
+- DOMAIN,derp10b.tailscale.com
+- DOMAIN,derp10c.tailscale.com
+- DOMAIN,derp10d.tailscale.com
+- DOMAIN,derp10e.tailscale.com
+- DOMAIN,derp10f.tailscale.com
+- DOMAIN,derp10g.tailscale.com
+- DOMAIN,derp10h.tailscale.com
+- DOMAIN,derp11.tailscale.com
+- DOMAIN,derp11-all.tailscale.com
+- DOMAIN,derp11a.tailscale.com
+- DOMAIN,derp11b.tailscale.com
+- DOMAIN,derp11c.tailscale.com
+- DOMAIN,derp11d.tailscale.com
+- DOMAIN,derp11e.tailscale.com
+- DOMAIN,derp11f.tailscale.com
+- DOMAIN,derp11g.tailscale.com
+- DOMAIN,derp11h.tailscale.com
+- DOMAIN,derp12.tailscale.com
+- DOMAIN,derp12-all.tailscale.com
+- DOMAIN,derp12a.tailscale.com
+- DOMAIN,derp12b.tailscale.com
+- DOMAIN,derp12c.tailscale.com
+- DOMAIN,derp12d.tailscale.com
+- DOMAIN,derp12e.tailscale.com
+- DOMAIN,derp12f.tailscale.com
+- DOMAIN,derp12g.tailscale.com
+- DOMAIN,derp12h.tailscale.com
+- DOMAIN,derp13.tailscale.com
+- DOMAIN,derp13-all.tailscale.com
+- DOMAIN,derp13a.tailscale.com
+- DOMAIN,derp13b.tailscale.com
+- DOMAIN,derp13c.tailscale.com
+- DOMAIN,derp13d.tailscale.com
+- DOMAIN,derp13e.tailscale.com
+- DOMAIN,derp13f.tailscale.com
+- DOMAIN,derp13g.tailscale.com
+- DOMAIN,derp13h.tailscale.com
+- DOMAIN,derp14.tailscale.com
+- DOMAIN,derp14-all.tailscale.com
+- DOMAIN,derp14a.tailscale.com
+- DOMAIN,derp14b.tailscale.com
+- DOMAIN,derp14c.tailscale.com
+- DOMAIN,derp14d.tailscale.com
+- DOMAIN,derp14e.tailscale.com
+- DOMAIN,derp14f.tailscale.com
+- DOMAIN,derp14g.tailscale.com
+- DOMAIN,derp14h.tailscale.com
+- DOMAIN,derp15.tailscale.com
+- DOMAIN,derp15-all.tailscale.com
+- DOMAIN,derp15a.tailscale.com
+- DOMAIN,derp15b.tailscale.com
+- DOMAIN,derp15c.tailscale.com
+- DOMAIN,derp15d.tailscale.com
+- DOMAIN,derp15e.tailscale.com
+- DOMAIN,derp15f.tailscale.com
+- DOMAIN,derp15g.tailscale.com
+- DOMAIN,derp15h.tailscale.com
+- DOMAIN,derp16.tailscale.com
+- DOMAIN,derp16-all.tailscale.com
+- DOMAIN,derp16a.tailscale.com
+- DOMAIN,derp16b.tailscale.com
+- DOMAIN,derp16c.tailscale.com
+- DOMAIN,derp16d.tailscale.com
+- DOMAIN,derp16e.tailscale.com
+- DOMAIN,derp16f.tailscale.com
+- DOMAIN,derp16g.tailscale.com
+- DOMAIN,derp16h.tailscale.com
+- DOMAIN,derp17.tailscale.com
+- DOMAIN,derp17-all.tailscale.com
+- DOMAIN,derp17a.tailscale.com
+- DOMAIN,derp17b.tailscale.com
+- DOMAIN,derp17c.tailscale.com
+- DOMAIN,derp17d.tailscale.com
+- DOMAIN,derp17e.tailscale.com
+- DOMAIN,derp17f.tailscale.com
+- DOMAIN,derp17g.tailscale.com
+- DOMAIN,derp17h.tailscale.com
+- DOMAIN,derp18.tailscale.com
+- DOMAIN,derp18-all.tailscale.com
+- DOMAIN,derp18a.tailscale.com
+- DOMAIN,derp18b.tailscale.com
+- DOMAIN,derp18c.tailscale.com
+- DOMAIN,derp18d.tailscale.com
+- DOMAIN,derp18e.tailscale.com
+- DOMAIN,derp18f.tailscale.com
+- DOMAIN,derp18g.tailscale.com
+- DOMAIN,derp18h.tailscale.com
+- DOMAIN,derp19.tailscale.com
+- DOMAIN,derp19-all.tailscale.com
+- DOMAIN,derp19a.tailscale.com
+- DOMAIN,derp19b.tailscale.com
+- DOMAIN,derp19c.tailscale.com
+- DOMAIN,derp19d.tailscale.com
+- DOMAIN,derp19e.tailscale.com
+- DOMAIN,derp19f.tailscale.com
+- DOMAIN,derp19g.tailscale.com
+- DOMAIN,derp19h.tailscale.com
+- DOMAIN,derp20.tailscale.com
+- DOMAIN,derp20-all.tailscale.com
+- DOMAIN,derp20a.tailscale.com
+- DOMAIN,derp20b.tailscale.com
+- DOMAIN,derp20c.tailscale.com
+- DOMAIN,derp20d.tailscale.com
+- DOMAIN,derp20e.tailscale.com
+- DOMAIN,derp20f.tailscale.com
+- DOMAIN,derp20g.tailscale.com
+- DOMAIN,derp20h.tailscale.com
+- DOMAIN,derp21.tailscale.com
+- DOMAIN,derp21-all.tailscale.com
+- DOMAIN,derp21a.tailscale.com
+- DOMAIN,derp21b.tailscale.com
+- DOMAIN,derp21c.tailscale.com
+- DOMAIN,derp21d.tailscale.com
+- DOMAIN,derp21e.tailscale.com
+- DOMAIN,derp21f.tailscale.com
+- DOMAIN,derp21g.tailscale.com
+- DOMAIN,derp21h.tailscale.com
+- DOMAIN,derp22.tailscale.com
+- DOMAIN,derp22-all.tailscale.com
+- DOMAIN,derp22a.tailscale.com
+- DOMAIN,derp22b.tailscale.com
+- DOMAIN,derp22c.tailscale.com
+- DOMAIN,derp22d.tailscale.com
+- DOMAIN,derp22e.tailscale.com
+- DOMAIN,derp22f.tailscale.com
+- DOMAIN,derp22g.tailscale.com
+- DOMAIN,derp22h.tailscale.com
+- DOMAIN,derp23.tailscale.com
+- DOMAIN,derp23-all.tailscale.com
+- DOMAIN,derp23a.tailscale.com
+- DOMAIN,derp23b.tailscale.com
+- DOMAIN,derp23c.tailscale.com
+- DOMAIN,derp23d.tailscale.com
+- DOMAIN,derp23e.tailscale.com
+- DOMAIN,derp23f.tailscale.com
+- DOMAIN,derp23g.tailscale.com
+- DOMAIN,derp23h.tailscale.com
+- DOMAIN,derp24.tailscale.com
+- DOMAIN,derp24-all.tailscale.com
+- DOMAIN,derp24a.tailscale.com
+- DOMAIN,derp24b.tailscale.com
+- DOMAIN,derp24c.tailscale.com
+- DOMAIN,derp24d.tailscale.com
+- DOMAIN,derp24e.tailscale.com
+- DOMAIN,derp24f.tailscale.com
+- DOMAIN,derp24g.tailscale.com
+- DOMAIN,derp24h.tailscale.com
+- DOMAIN,derp25.tailscale.com
+- DOMAIN,derp25-all.tailscale.com
+- DOMAIN,derp25a.tailscale.com
+- DOMAIN,derp25b.tailscale.com
+- DOMAIN,derp25c.tailscale.com
+- DOMAIN,derp25d.tailscale.com
+- DOMAIN,derp25e.tailscale.com
+- DOMAIN,derp25f.tailscale.com
+- DOMAIN,derp25g.tailscale.com
+- DOMAIN,derp25h.tailscale.com
+- DOMAIN,derp26.tailscale.com
+- DOMAIN,derp26-all.tailscale.com
+- DOMAIN,derp26a.tailscale.com
+- DOMAIN,derp26b.tailscale.com
+- DOMAIN,derp26c.tailscale.com
+- DOMAIN,derp26d.tailscale.com
+- DOMAIN,derp26e.tailscale.com
+- DOMAIN,derp26f.tailscale.com
+- DOMAIN,derp26g.tailscale.com
+- DOMAIN,derp26h.tailscale.com
+- DOMAIN,derp27.tailscale.com
+- DOMAIN,derp27-all.tailscale.com
+- DOMAIN,derp27a.tailscale.com
+- DOMAIN,derp27b.tailscale.com
+- DOMAIN,derp27c.tailscale.com
+- DOMAIN,derp27d.tailscale.com
+- DOMAIN,derp27e.tailscale.com
+- DOMAIN,derp27f.tailscale.com
+- DOMAIN,derp27g.tailscale.com
+- DOMAIN,derp27h.tailscale.com
+- DOMAIN,derp28.tailscale.com
+- DOMAIN,derp28-all.tailscale.com
+- DOMAIN,derp28a.tailscale.com
+- DOMAIN,derp28b.tailscale.com
+- DOMAIN,derp28c.tailscale.com
+- DOMAIN,derp28d.tailscale.com
+- DOMAIN,derp28e.tailscale.com
+- DOMAIN,derp28f.tailscale.com
+- DOMAIN,derp28g.tailscale.com
+- DOMAIN,derp28h.tailscale.com
