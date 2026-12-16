@@ -74,7 +74,6 @@ payload:
   - DOMAIN,pypi.org
   - DOMAIN,files.pythonhosted.org
   - DOMAIN,cable.auth.com
-  - DOMAIN,tailscale.com
   - DOMAIN,login.tailscale.com
   - DOMAIN,console.tailscale.com
   - DOMAIN,pkgs.tailscale.com
