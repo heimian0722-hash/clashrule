@@ -69,6 +69,7 @@ dns:
     - "*.n.n.srv.nintendo.net"
     - "*.*.xboxlive.com"
     - "xbox.*.*.microsoft.com"
+    - "+.tailscale.com"
 
 
 proxies:    #添加静态节点信息,ip端口用户用户名密码等
@@ -118,6 +119,9 @@ rules:
   # 1. 本地与内网直连
   - GEOSITE,private,DIRECT
   - GEOIP,private,DIRECT,no-resolve
+  - RULE-SET,cn-direct-domain,DIRECT
+  - RULE-SET,direct-custom-ip,DIRECT
+  - RULE-SET,direct-custom-dom,DIRECT
 
   # 2. 美区核心风控（固定美国家宽 COX）
   - DST-PORT,500,📞 Wi-Fi Calling
@@ -169,9 +173,6 @@ rules:
 
   # 8. 代理兜底、国内直连与漏网之鱼
   - GEOSITE,gfw,🌐 代理补充
-  - RULE-SET,cn-direct-domain,DIRECT
-  - RULE-SET,direct-custom-ip,DIRECT
-  - RULE-SET,direct-custom-dom,DIRECT
   - RULE-SET,direct,DIRECT
   - RULE-SET,cncidr,DIRECT,no-resolve
   - MATCH,🐟 漏网之鱼
