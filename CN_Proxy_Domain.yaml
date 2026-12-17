@@ -79,6 +79,7 @@ payload:
   - DOMAIN,console.tailscale.com
   - DOMAIN,pkgs.tailscale.com
   - DOMAIN-SUFFIX,italkbb.com
+  - DOMAIN-SUFFIX,italkdd.com
   - DOMAIN-SUFFIX,zoom.us
   - DOMAIN-SUFFIX,getcodegraph.com
   - DOMAIN,easylist-downloads.adblockplus.org
@@ -94,3 +95,4 @@ payload:
   - DOMAIN,sync.nimbusweb.me
   - DOMAIN,cpamc.router-for.me
   - DOMAIN,ecpa-sponsor.2026886.xyz
+  - DOMAIN,checkip.amazonaws.com

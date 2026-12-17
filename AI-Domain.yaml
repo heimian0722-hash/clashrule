@@ -228,3 +228,4 @@ payload:
   - DOMAIN-SUFFIX,statsig.com
   - DOMAIN-SUFFIX,statsigapi.net
   - DOMAIN,models.dev
+  - DOMAIN-SUFFIX,router-for.ai
