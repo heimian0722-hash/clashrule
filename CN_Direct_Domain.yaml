@@ -132,6 +132,7 @@ payload:
 - DOMAIN,gh.acmsz.top
 - DOMAIN,ghm.078465.xyz
 - DOMAIN-SUFFIX,gh-proxy.com
+- DOMAIN,controlplane.tailscale.com
 - DOMAIN,log.tailscale.com
   # ==========================================
   # 补充：Tailscale DERP / STUN 打洞节点 (直连)
