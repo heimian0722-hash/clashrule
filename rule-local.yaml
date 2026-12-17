@@ -69,9 +69,7 @@ dns:
     - "*.n.n.srv.nintendo.net"
     - "*.*.xboxlive.com"
     - "xbox.*.*.microsoft.com"
-    - "controlplane.tailscale.com"
-    - "log.tailscale.com"
-    - "derp*.tailscale.com"
+    - "+.tailscale.com"
 
 
 proxies:    #添加静态节点信息,ip端口用户用户名密码等
