@@ -21,7 +21,16 @@
         "sync.nimbusweb.me",
         "cpamc.router-for.me",
         "ecpa-sponsor.2026886.xyz",
-        "checkip.amazonaws.com"
+        "checkip.amazonaws.com",
+        "tailscale.com",
+        "wwwv2.tailscale.com",
+        "www.iana.org",
+        "api.internetdata.io",
+        "nw-dlcdnet.asus.com",
+        "icon.horse",
+        "favicon.im",
+        "favicon.splitbee.io",
+        "sdk-api-v1.singular.net"
       ],
       "domain_suffix": [
         "25mao.com",
@@ -91,7 +100,13 @@
         "gvt3.com",
         "browsermcp.io",
         "ipapi.co",
-        "ipwho.is"
+        "ipwho.is",
+        "posthog.com",
+        "sanity.io",
+        "iperf.fr",
+        "launchpad.net",
+        "yastatic.net",
+        "mixpanel.com"
       ]
     }
   ]

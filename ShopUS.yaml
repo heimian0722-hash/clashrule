@@ -123,6 +123,7 @@ payload:
   - DOMAIN-SUFFIX,shopify.com
   - DOMAIN-SUFFIX,myshopify.com
   - DOMAIN-SUFFIX,shopifycdn.com
+  - DOMAIN-SUFFIX,shopifysvc.com
   - DOMAIN-SUFFIX,card.io
   - DOMAIN-SUFFIX,datadome.co
   - DOMAIN-SUFFIX,scene7.com

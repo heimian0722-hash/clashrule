@@ -97,3 +97,18 @@ payload:
   - DOMAIN,cpamc.router-for.me
   - DOMAIN,ecpa-sponsor.2026886.xyz
   - DOMAIN,checkip.amazonaws.com
+  - DOMAIN,tailscale.com
+  - DOMAIN,wwwv2.tailscale.com
+  - DOMAIN-SUFFIX,posthog.com
+  - DOMAIN-SUFFIX,sanity.io
+  - DOMAIN-SUFFIX,iperf.fr
+  - DOMAIN-SUFFIX,launchpad.net
+  - DOMAIN-SUFFIX,yastatic.net
+  - DOMAIN,www.iana.org
+  - DOMAIN,api.internetdata.io
+  - DOMAIN,nw-dlcdnet.asus.com
+  - DOMAIN,icon.horse
+  - DOMAIN,favicon.im
+  - DOMAIN,favicon.splitbee.io
+  - DOMAIN-SUFFIX,mixpanel.com
+  - DOMAIN,sdk-api-v1.singular.net

@@ -11,6 +11,7 @@
         "crt.sectigo.com",
         "ocsps.ssl.com",
         "crt.usertrust.com",
+        "ocsp.usertrust.com",
         "cacerts.digicert.com",
         "cacerts.digicert.eu",
         "x1.c.lencr.org",
@@ -19,7 +20,6 @@
         "yr.c.lencr.org",
         "s.symcd.com",
         "s.symcb.com",
-        "subca.ocsp-certum.com",
         "pushstat-hk.engagelab.com",
         "global-sis.engagelab.com",
         "sis-hk.engage-lab.com",
@@ -399,7 +399,11 @@
         "adspower.net",
         "adspower.com",
         "adspower.io",
-        "gh-proxy.com"
+        "gh-proxy.com",
+        "ocsp-certum.com",
+        "123panapi.com",
+        "metricslinks.com",
+        "birdgesdk.com"
       ]
     }
   ]
