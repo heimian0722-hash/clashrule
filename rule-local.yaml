@@ -119,6 +119,7 @@ rules:
   # 1. 本地与内网直连
   - GEOSITE,private,DIRECT
   - GEOIP,private,DIRECT,no-resolve
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com,DIRECT
   - RULE-SET,cn-direct-domain,DIRECT
   - RULE-SET,direct-custom-ip,DIRECT
 
