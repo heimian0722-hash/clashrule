@@ -122,6 +122,9 @@ rules:
   - RULE-SET,cn-direct-domain,DIRECT
   - RULE-SET,direct-custom-ip,DIRECT
 
+  # 1.5 屏蔽外网 QUIC (UDP 443)，强制回落 TCP 443 提升下载速度
+  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
+
   # 2. 美区核心风控（固定美国家宽 COX）
   - DST-PORT,500,📞 Wi-Fi Calling
   - DST-PORT,4500,📞 Wi-Fi Calling
@@ -223,7 +226,7 @@ proxy-groups:
 
   - name: 🌐 代理补充
     type: select
-    proxies: [🇭🇰 HK, ♻️ 自动选择, 🚀 手动选择, 📡 倍率节省, 🇺🇸 US, 🇸🇬 SG, DIRECT]
+    proxies: [♻️ 自动选择, 📡 倍率节省, 🇭🇰 HK, 🚀 手动选择, 🇺🇸 US, 🇸🇬 SG, DIRECT]
     <<: *use-all
 
   - name: 🐟 漏网之鱼
