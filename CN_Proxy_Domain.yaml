@@ -33,7 +33,7 @@ payload:
   - DOMAIN-SUFFIX,cox.llfxian.com
   - DOMAIN-SUFFIX,mmwx.tty.mom
   - DOMAIN-SUFFIX,hkpro.tty.mom
-  - DOMAIN-SUFFIX,mmwx.aurorapipe.com
+  - DOMAIN-SUFFIX,aurorapipe.com
   - DOMAIN-SUFFIX,2api.net
 
   # IP质量检测
