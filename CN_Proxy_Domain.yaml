@@ -44,6 +44,10 @@ payload:
   - DOMAIN-SUFFIX,scamalytics.com
   - DOMAIN-SUFFIX,ipapi.co
   - DOMAIN-SUFFIX,ipwho.is
+  - DOMAIN-SUFFIX,ipsuper.com
+  - DOMAIN-SUFFIX,icanhazip.com
+  - DOMAIN-SUFFIX,ipapi.is
+  - DOMAIN-SUFFIX,checkmyip.com
 
   # 不允许国内访问
   - DOMAIN-SUFFIX,iyf.tv
@@ -111,3 +115,4 @@ payload:
   - DOMAIN,favicon.splitbee.io
   - DOMAIN-SUFFIX,mixpanel.com
   - DOMAIN,sdk-api-v1.singular.net
+  - DOMAIN-SUFFIX,star-history.com

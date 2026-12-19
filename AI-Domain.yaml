@@ -175,6 +175,9 @@ payload:
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,zed.dev
+  - DOMAIN-SUFFIX,openhands.dev
+  - DOMAIN-SUFFIX,all-hands.dev
+  - DOMAIN-SUFFIX,roocode.com
   - DOMAIN-KEYWORD,copilot
 
   # ==========================================
