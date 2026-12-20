@@ -30,7 +30,10 @@
         "icon.horse",
         "favicon.im",
         "favicon.splitbee.io",
-        "sdk-api-v1.singular.net"
+        "sdk-api-v1.singular.net",
+        "api.onesignal.com",
+        "api.knock.app",
+        "assets.eascdn.net"
       ],
       "domain_suffix": [
         "25mao.com",
@@ -110,7 +113,13 @@
         "icanhazip.com",
         "ipapi.is",
         "checkmyip.com",
-        "star-history.com"
+        "star-history.com",
+        "pawwalls.com",
+        "lokalise.com",
+        "exp.host",
+        "imgly.fun",
+        "ipip.la",
+        "novixlink.com"
       ]
     }
   ]

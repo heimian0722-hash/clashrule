@@ -10,7 +10,6 @@
                                      "collect-ap-east-1.tealiumiq.com",
                                      "visitor-service-ap-east-1.tealiumiq.com",
                                      "tags.tiqcdn.com",
-                                     "log-58144bf0.we-stats.com",
                                      "cdnhsbcrhostorage.azureedge.net",
                                      "bochk01.etdsinfo.com",
                                      "bochk02.etdsinfo.com",
@@ -29,7 +28,9 @@
                                      "ams-account-paob.itigertech.com",
                                      "lb-hk-user-account.s3.ap-east-1.amazonaws.com",
                                      "partnerauth.transunion.hk",
-                                     "bf13700mlu.bf.dynatrace.com"
+                                     "bf13700mlu.bf.dynatrace.com",
+                                     "secure.fundsupermart.com",
+                                     "sis-hk.push.engage7.com"
                                  ],
                       "domain_suffix":  [
                                             "bochk.com",
@@ -139,7 +140,9 @@
                                             "onfido.com",
                                             "ap18.zimperium.com",
                                             "ap18-cdn.zimperium.com",
-                                            "seciron.com"
+                                            "seciron.com",
+                                            "we-stats.com",
+                                            "fsm.global"
                                         ]
                   }
               ]

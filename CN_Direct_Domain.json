@@ -12,6 +12,7 @@
         "ocsps.ssl.com",
         "crt.usertrust.com",
         "ocsp.usertrust.com",
+        "ocsp.comodoca.com",
         "cacerts.digicert.com",
         "cacerts.digicert.eu",
         "x1.c.lencr.org",

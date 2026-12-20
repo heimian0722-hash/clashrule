@@ -91,6 +91,7 @@ payload:
 - DOMAIN,ocsps.ssl.com
 - DOMAIN,crt.usertrust.com
 - DOMAIN,ocsp.usertrust.com
+- DOMAIN,ocsp.comodoca.com
 - DOMAIN,cacerts.digicert.com
 - DOMAIN,cacerts.digicert.eu
 - DOMAIN,x1.c.lencr.org

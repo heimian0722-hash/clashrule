@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "production-cash-promo-assets.s3.eu-west-1.amazonaws.com"
+      ],
       "domain_suffix": [
         "coinbase.com",
         "coinbase.dev",
@@ -21,6 +24,7 @@
         "kast.finance",
         "kastfinance.app",
         "kast.xyz",
+        "kastapi.com",
         "meawallet.app",
         "rain.xyz",
         "raincards.xyz",
@@ -42,7 +46,8 @@
         "usdc.com",
         "trustly.com",
         "moonpay.com",
-        "transak.com"
+        "transak.com",
+        "tenderly.co"
       ]
     }
   ]

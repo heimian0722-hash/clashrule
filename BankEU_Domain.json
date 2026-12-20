@@ -5,7 +5,8 @@
       "domain": [
         "tw-avatar.s3.eu-central-1.amazonaws.com",
         "sdk.fra-01.braze.eu",
-        "dust.fra-01.braze.eu"
+        "dust.fra-01.braze.eu",
+        "eu01.zimperium.com"
       ],
       "domain_suffix": [
         "wise.com",

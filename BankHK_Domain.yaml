@@ -12,7 +12,7 @@ payload:
   - DOMAIN,collect-ap-east-1.tealiumiq.com
   - DOMAIN,visitor-service-ap-east-1.tealiumiq.com
   - DOMAIN,tags.tiqcdn.com
-  - DOMAIN,log-58144bf0.we-stats.com
+  - DOMAIN-SUFFIX,we-stats.com
   - DOMAIN,cdnhsbcrhostorage.azureedge.net
   - DOMAIN-SUFFIX,vv1865.com
   - DOMAIN-SUFFIX,vam-hk.cloud1.vv1865.com
@@ -37,6 +37,8 @@ payload:
   - DOMAIN-SUFFIX,publicbank.com.hk
   - DOMAIN-SUFFIX,cncbinternational.com
   - DOMAIN-SUFFIX,citicbank.com.hk
+  - DOMAIN,secure.fundsupermart.com
+  - DOMAIN-SUFFIX,fsm.global
 
   # ==========================================
   # 2. 新加坡核心银行 (SG Core Banks)
@@ -57,6 +59,7 @@ payload:
   - DOMAIN-SUFFIX,welab.bank
   - DOMAIN-SUFFIX,fusionbank.com
   - DOMAIN-SUFFIX,paob.com.hk
+  - DOMAIN,sis-hk.push.engage7.com
   - DOMAIN,api-gw.pingandb.com
   - DOMAIN,www.pingandb.com
   - DOMAIN,logcat.pingandb.com

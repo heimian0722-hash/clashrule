@@ -15,6 +15,7 @@ payload:
   # ==========================================
   - DOMAIN-SUFFIX,ifastgb.com
   - DOMAIN-SUFFIX,ifastgb.co.uk
+  - DOMAIN,eu01.zimperium.com
 
   # ==========================================
   # 3. MyFin (保加利亚数字银行)

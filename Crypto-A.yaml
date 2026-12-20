@@ -22,12 +22,14 @@ payload:
   # ==========================================
   - DOMAIN-SUFFIX,ether.fi
   - DOMAIN-SUFFIX,etherfi.com
+  - DOMAIN,production-cash-promo-assets.s3.eu-west-1.amazonaws.com
   - DOMAIN-SUFFIX,plasma.to
   - DOMAIN-SUFFIX,plasmascan.org
   - DOMAIN-SUFFIX,plasma-one.tech
   - DOMAIN-SUFFIX,kast.finance
   - DOMAIN-SUFFIX,kastfinance.app
   - DOMAIN-SUFFIX,kast.xyz
+  - DOMAIN-SUFFIX,kastapi.com
   - DOMAIN-SUFFIX,meawallet.app
   - DOMAIN-SUFFIX,rain.xyz
   - DOMAIN-SUFFIX,raincards.xyz
@@ -55,3 +57,4 @@ payload:
   - DOMAIN-SUFFIX,trustly.com
   - DOMAIN-SUFFIX,moonpay.com
   - DOMAIN-SUFFIX,transak.com
+  - DOMAIN-SUFFIX,tenderly.co

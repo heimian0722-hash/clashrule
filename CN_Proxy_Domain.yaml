@@ -116,3 +116,12 @@ payload:
   - DOMAIN-SUFFIX,mixpanel.com
   - DOMAIN,sdk-api-v1.singular.net
   - DOMAIN-SUFFIX,star-history.com
+  - DOMAIN-SUFFIX,pawwalls.com
+  - DOMAIN-SUFFIX,lokalise.com
+  - DOMAIN,api.onesignal.com
+  - DOMAIN,api.knock.app
+  - DOMAIN,assets.eascdn.net
+  - DOMAIN-SUFFIX,exp.host
+  - DOMAIN-SUFFIX,imgly.fun
+  - DOMAIN-SUFFIX,ipip.la
+  - DOMAIN-SUFFIX,novixlink.com
