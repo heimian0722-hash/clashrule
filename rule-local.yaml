@@ -1,10 +1,6 @@
-﻿# 下载编辑，自行添加机场订阅链接，支持链式代理，预留静态节点，走“指定代理”组
-# 本项目 链式工具.html 下载，直接浏览器打开，写的很清楚
-# 注意点：一定要先添加订阅，成功运行启动代理，再编辑yaml，添加静态住宅信息
 # 下载编辑，自行添加机场订阅链接，支持链式代理，预留静态节点，走“指定代理”组
 # 本项目 链式工具.html 下载，直接浏览器打开，写的很清楚
 # 注意点：一定要先添加订阅，成功运行启动代理，再编辑yaml，添加静态住宅信息
-
 port: 7890
 socks-port: 7891
 allow-lan: true
@@ -14,6 +10,13 @@ ipv6: false
 keep-alive-interval: 15
 unified-delay: true
 external-controller: 0.0.0.0:9090
+
+listeners:
+  - name: cox-test-in
+    type: http
+    listen: 127.0.0.1
+    port: 7899
+    proxy: "🇺🇸 美国家宽COX"
 
 ntp:
   enable: true
@@ -72,7 +75,7 @@ dns:
     - "+.tailscale.com"
 
 
-proxies:    #添加静态节点信息,ip端口用户用户名密码等
+proxies:    #添加静态节点信息,ip端口用户名密码等
   - name: "🇺🇸 美国家宽COX"
 
 clean: &clean
@@ -91,12 +94,12 @@ proxy-providers:
   机场1:
     <<: [*provider_base, *clean]
     url: "https://订阅1"
-    path: ./proxies/yifen.yaml
+    path: ./proxies/sub1.yaml
 
   机场2:
     <<: [*provider_base, *clean]
     url: "https://订阅2"
-    path: ./proxies/peiqian.yaml
+    path: ./proxies/sub2.yaml
 
   家宽订阅:
     <<: [*provider_base, *clean]
@@ -106,14 +109,12 @@ proxy-providers:
       additional-prefix: "[中转] "
       dialer-proxy: "🛫 静态中转"
 
-
 proxy-providers-config:
   use-all: &use-all
     use:
       - 机场1
       - 机场2
       - 家宽订阅
-
 
 rules:
   # 1. 本地与内网直连
@@ -142,7 +143,7 @@ rules:
   - RULE-SET,reject,🛑 净化拦截
   - RULE-SET,reject-cn,🛑 净化拦截
 
-# 5. 媒体、Google、Apple 与下载分流
+  # 5. 媒体、Google、Apple 与下载分流
   - GEOSITE,youtube,🎬 YouTube
   - DOMAIN-SUFFIX,googleapis.cn,DIRECT
   - RULE-SET,proxy-cn-dom,🌐 代理补充
@@ -182,7 +183,6 @@ rules:
   - RULE-SET,cncidr,DIRECT,no-resolve
   - MATCH,🐟 漏网之鱼
 
-
 proxy-groups:
   - name: 🚀 手动选择
     type: select
@@ -192,11 +192,14 @@ proxy-groups:
 
   - name: 🛫 静态中转
     type: select
+    exclude-filter: "(?i)(NovixLink|\\[中转\\]|家庭|家宽|轮换|WiFicall|(?:^|[^0-9.])(?:1\\.5|[2-9]|[1-9][0-9]+)(?:\\.[0-9]+)?\\s*(?:x|×|倍)|(?:x|×)\\s*(?:1\\.5|[2-9]|[1-9][0-9]+)(?:\\.[0-9]+)?(?:$|[^0-9.]))"
     proxies:
       - 🇭🇰 HK
       - 🇯🇵 JP
       - 🇸🇬 SG
-    <<: *use-all
+    use:
+      - 机场1
+      - 机场2
 
   - name: 📞 Wi-Fi Calling
     type: select
@@ -343,7 +346,7 @@ proxy-groups:
     type: select
     proxies:
       - 🇺🇸 美国家宽COX
-    filter: "(?i)(🇺🇸|美国|\\bUS\\b|united states|los angeles|san jose|seattle|new york|中转)"
+    filter: "(?i)(🇺🇸|美国|\\bUS\\b|united states|los angeles|san jose|seattle|new york|NovixLink|中转)"
     use:
       - 机场1
       - 机场2
@@ -388,98 +391,84 @@ proxy-groups:
 
 rule-providers:
   wificalling:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Wificalling.yaml"
     path: ./rules/wificalling.yaml
     interval: 86400
   reject:
-    <<: *github_header
     type: http
     behavior: domain
     url: "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomolite.yaml"
     path: ./rules/reject.yaml
     interval: 86400
   reject-cn:
-    <<: *github_header
     type: http
     behavior: domain
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Reject_Domain.yaml"
     path: ./rules/reject_cn.yaml
     interval: 86400
   proxy-cn-img:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Proxy_Domain_img.yaml"
     path: ./rules/p_cn_img.yaml
     interval: 86400
   proxy-cn-dom:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Proxy_Domain.yaml"
     path: ./rules/p_cn.yaml
     interval: 86400
   bank-us:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/BankUS_Domain.yaml"
     path: ./rules/bus.yaml
     interval: 86400
   shop-us:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/ShopUS.yaml"
     path: ./rules/shopus.yaml
     interval: 86400
   bank-hk:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/BankHK_Domain.yaml"
     path: ./rules/bhk.yaml
     interval: 86400
   bank-eu:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/BankEU_Domain.yaml"
     path: ./rules/beu.yaml
     interval: 86400
   crypto-a:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Crypto-A.yaml"
     path: ./rules/ca.yaml
     interval: 86400
   crypto-b:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Crypto-B.yaml"
     path: ./rules/cb.yaml
     interval: 86400
   ai-domain:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/AI-Domain.yaml"
     path: ./rules/ai.yaml
     interval: 86400
   telegram:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Telegram.yaml"
     path: ./rules/tg.yaml
     interval: 86400
   cn-direct-domain:
-    <<: *github_header
     type: http
     behavior: classical
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Direct_Domain.yaml"
