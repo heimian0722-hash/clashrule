@@ -164,3 +164,5 @@ payload:
   - DOMAIN-SUFFIX,browserleaks.com
   - DOMAIN-SUFFIX,pixelscan.net
   - DOMAIN-SUFFIX,scamalytics.com
+  - DOMAIN-SUFFIX,spokeo.com
+  - DOMAIN-SUFFIX,411more.com

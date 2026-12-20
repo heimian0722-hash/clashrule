@@ -100,3 +100,6 @@ payload:
   - DOMAIN-SUFFIX,nsaimg.com
   - DOMAIN-SUFFIX,postimg.org
   - DOMAIN-SUFFIX,frpic.xyz
+  - DOMAIN-SUFFIX,nextacdn.xyz
+  - DOMAIN-SUFFIX,nextacdn.net
+  - DOMAIN-SUFFIX,thatcdn.com

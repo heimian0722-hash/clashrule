@@ -178,6 +178,7 @@ rules:
 
   # 8. 代理兜底、国内直连与漏网之鱼
   - GEOSITE,gfw,🌐 代理补充
+  - GEOSITE,category-public-tracker,DIRECT
   - RULE-SET,direct-custom-dom,DIRECT
   - RULE-SET,direct,DIRECT
   - RULE-SET,cncidr,DIRECT,no-resolve
