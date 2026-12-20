@@ -73,6 +73,8 @@ dns:
     - "*.*.xboxlive.com"
     - "xbox.*.*.microsoft.com"
     - "+.tailscale.com"
+    - "+.dynv6.net"
+    - "+.dynv6.com"
 
 
 proxies:    #添加静态节点信息,ip端口用户名密码等
