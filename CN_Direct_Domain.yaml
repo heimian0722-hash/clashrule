@@ -428,3 +428,32 @@ payload:
 - DOMAIN-SUFFIX,asuscomm.com
 - DOMAIN-SUFFIX,easebar.com
 - DOMAIN-SUFFIX,gearupportal.com
+- DOMAIN-SUFFIX,kwai.com
+  # ==========================================
+  # 补充：geosite 未收录的公共 BT Tracker (直连)
+  # ==========================================
+- DOMAIN-SUFFIX,filetracker.xyz
+- DOMAIN-SUFFIX,cili001.com
+- DOMAIN-SUFFIX,torrentsmd.com
+- DOMAIN-SUFFIX,trackerfix.com
+- DOMAIN-SUFFIX,tace.ru
+- DOMAIN-SUFFIX,moeking.me
+- DOMAIN-SUFFIX,tfile.co
+- DOMAIN-SUFFIX,bt4g.com
+- DOMAIN-SUFFIX,darmowy-torrent.pl
+- DOMAIN-SUFFIX,publictracker.xyz
+- DOMAIN-SUFFIX,coalition.space
+- DOMAIN-SUFFIX,tracker.wf
+- DOMAIN-SUFFIX,ipv6tracker.ru
+- DOMAIN-SUFFIX,iriseden.eu
+- DOMAIN-SUFFIX,iriseden.fr
+- DOMAIN-SUFFIX,lilithraws.cf
+- DOMAIN-SUFFIX,nitrix.me
+- DOMAIN-SUFFIX,tamersunion.org
+- DOMAIN,tracker.files.fm
+- DOMAIN,vps02.net.orel.ru
+- DOMAIN,bt.nfshost.com
+- DOMAIN,tracker.hama3.net
+- DOMAIN,tracker.imgoingto.icu
+- DOMAIN,tracker.nanoha.org
+- DOMAIN,w.wwwww.wtf
