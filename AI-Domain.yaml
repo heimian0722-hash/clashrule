@@ -178,6 +178,7 @@ payload:
   - DOMAIN-SUFFIX,openhands.dev
   - DOMAIN-SUFFIX,all-hands.dev
   - DOMAIN-SUFFIX,roocode.com
+  - DOMAIN-SUFFIX,t3.codes
   - DOMAIN-KEYWORD,copilot
 
   # ==========================================
