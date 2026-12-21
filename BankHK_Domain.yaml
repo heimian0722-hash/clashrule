@@ -163,3 +163,6 @@ payload:
   - DOMAIN,partnerauth.transunion.hk
   - DOMAIN,bf13700mlu.bf.dynatrace.com
   - DOMAIN-SUFFIX,seciron.com
+  - DOMAIN-SUFFIX,zainvest.group
+  - DOMAIN-SUFFIX,zajourney.com
+  - DOMAIN-SUFFIX,eunoia.asia

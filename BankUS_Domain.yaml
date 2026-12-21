@@ -557,3 +557,5 @@ payload:
 - DOMAIN-SUFFIX,login.gov
 - DOMAIN-SUFFIX,treasurydirect.gov
 - DOMAIN-SUFFIX,consumerfinance.gov
+- DOMAIN-SUFFIX,moengage.com
+- DOMAIN-SUFFIX,benzinga.com
