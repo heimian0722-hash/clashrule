@@ -151,3 +151,9 @@ payload:
   - DOMAIN-SUFFIX,clym-sdk.net
   - DOMAIN-SUFFIX,clym.io
   - DOMAIN-SUFFIX,captcha-delivery.com
+  - DOMAIN-SUFFIX,backblazeb2.com
+  - DOMAIN-SUFFIX,crisp.chat
+  - DOMAIN-SUFFIX,iconify.design
+  - DOMAIN-SUFFIX,winscp.net
+  - DOMAIN-SUFFIX,maomomo.com
+  - DOMAIN-SUFFIX,visibilitykit.ai

@@ -428,6 +428,7 @@ payload:
 - DOMAIN-SUFFIX,asuscomm.com
 - DOMAIN-SUFFIX,easebar.com
 - DOMAIN-SUFFIX,gearupportal.com
+- DOMAIN-SUFFIX,rapidssl.com
 - DOMAIN-SUFFIX,kwai.com
   # ==========================================
   # 补充：geosite 未收录的公共 BT Tracker (直连)
