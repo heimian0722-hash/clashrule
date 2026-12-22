@@ -75,7 +75,7 @@ rule-local.yaml也通用mihomo内核，极致轻量，存储空间小的可以�
 
 **4、shadowrocket 小火箭（闭源内核）**
 
-相当强大，支持所有协议，全兼容，也能前置代理，tailsacle
+**收费2.99刀**，仅支持ios ipad mac，相当强大，支持所有协议，全兼容，也能前置代理，tailsacle
 
 lazy-0.conf配置文件，懒人配置，补充修改了自身需求部分，可以模仿着改，自己放github自己用
 
