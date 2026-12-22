@@ -26,7 +26,7 @@ shellcrash  命令行shh，吃存储更小；
 
 **0、Nikki（mihomo）简单好用.最满意（2026.12.12）**
 
-支持直连流量不过内核，界面更简洁，要求OpenWrt >= 24.10  Linux Kernel >= 5.13   firewall4
+openwrt，支持直连流量不过内核，界面更简洁，要求OpenWrt >= 24.10  Linux Kernel >= 5.13   firewall4
 
 访问控制  配置文件混入  配置文件编辑器  定时重启，rule-local.yaml也通用，支持前置，后置，链式代理
 
@@ -38,7 +38,7 @@ shellcrash  命令行shh，吃存储更小；
 
 **1、openclash（mihomo），功能丰富**
 
-openclash代理软件，开源免费，软路由安装 **小白入门首选，但是也得学**，至少报错日志写的明明白白，其他passwall homeproxy 都好反人类，那么复杂
+openwrt，openclash代理软件，开源免费，软路由安装 **小白入门首选，但是也得学**，至少报错日志写的明明白白，其他passwall homeproxy 都好反人类，那么复杂
 
 有图形界面，入门较为简单，mihomo内核手搓分流规则简单，支持前置，后置，链式代理
 
@@ -51,7 +51,7 @@ meta-rule.ini openclash在线订阅自定义模板，转换机场订阅文件，
 
 **2、shellcrash（mihomo/singboxR/singbox）极致轻量**
 
-直连流量不过核心，不会卡死响应，整体文件小，占用资源、存储、内存低，支持xudp UoT；
+openwrt，直连流量不过核心，不会卡死响应，整体文件小，占用资源、存储、内存低，支持xudp UoT；
 
 SHH界面，安装升级都是命令行，没有图形界面，只有面板可以选择分组节点，只能上传导入运行； 直接让ai给你转换
 
