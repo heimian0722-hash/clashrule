@@ -207,8 +207,8 @@ proxy-groups:
   - name: 📞 Wi-Fi Calling
     type: select
     proxies:
-      - 🇺🇸 美国家宽COX
       - 🇺🇸 US
+      - 🇺🇸 美国家宽COX
       - 🚀 手动选择
     <<: *use-all
 
@@ -233,12 +233,12 @@ proxy-groups:
 
   - name: 🌐 代理补充
     type: select
-    proxies: [♻️ 自动选择, 📡 倍率节省, 🇭🇰 HK, 🚀 手动选择, 🇺🇸 US, 🇸🇬 SG, DIRECT]
+    proxies: [🇺🇸 US, 🚀 手动选择, ♻️ 自动选择, 📡 倍率节省, 🇭🇰 HK, 🇸🇬 SG, DIRECT]
     <<: *use-all
 
   - name: 🐟 漏网之鱼
     type: select
-    proxies: [♻️ 自动选择, 🚀 手动选择, 📡 倍率节省, 🇺🇸 US, 🇭🇰 HK, 🇸🇬 SG, DIRECT]
+    proxies: [🇺🇸 US, 🚀 手动选择, ♻️ 自动选择, 📡 倍率节省, 🇭🇰 HK, 🇸🇬 SG, DIRECT]
     <<: *use-all
 
   - name: 🧠 AI
@@ -283,7 +283,7 @@ proxy-groups:
 
   - name: 🧑‍💻 GitHub
     type: select
-    proxies: [🇺🇸 US, 🚀 手动选择, ♻️ 自动选择, 📡 倍率节省, 🇭🇰 HK, 🇸🇬 SG]
+    proxies: [🚀 手动选择, ♻️ 自动选择, 📡 倍率节省, 🇺🇸 US, 🇭🇰 HK, 🇸🇬 SG]
     <<: *use-all
 
   - name: ☁️ cloudflare
@@ -297,7 +297,7 @@ proxy-groups:
 
   - name: 🐦 X
     type: select
-    proxies: [🚀 手动选择, ♻️ 自动选择, 📡 倍率节省, 🇺🇸 US, 🇭🇰 HK, 🇸🇬 SG]
+    proxies: [🇺🇸 US, 🚀 手动选择, ♻️ 自动选择, 📡 倍率节省, 🇭🇰 HK, 🇸🇬 SG]
     <<: *use-all
 
   - name: 💬 社交媒体
