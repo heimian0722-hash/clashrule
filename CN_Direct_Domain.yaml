@@ -439,6 +439,7 @@ payload:
 - DOMAIN-SUFFIX,kwai.com
 - DOMAIN-SUFFIX,hanwenblog.com
 - DOMAIN-SUFFIX,cellularz.fun
+- DOMAIN-SUFFIX,googleapis.cn
   # ==========================================
   # 补充：geosite 未收录的公共 BT Tracker (直连)
   # ==========================================
