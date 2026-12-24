@@ -472,6 +472,7 @@ payload:
 - DOMAIN,tracker.nanoha.org
 - DOMAIN,w.wwwww.wtf
 - DOMAIN,musicstatus-apac-cn.edge-itunes-apple.com.akadns.net
-- DOMAIN,hotspot4.oenet.fr
+- DOMAIN-SUFFIX,oenet.fr
+- DOMAIN-SUFFIX,ruckus.cloud
 - DOMAIN,publicwifi.harbourcity.com.hk
 - DOMAIN-SUFFIX,jfbym.com

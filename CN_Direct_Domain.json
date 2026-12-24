@@ -325,7 +325,6 @@
         "derp28g.tailscale.com",
         "derp28h.tailscale.com",
         "musicstatus-apac-cn.edge-itunes-apple.com.akadns.net",
-        "hotspot4.oenet.fr",
         "publicwifi.harbourcity.com.hk"
       ],
       "domain_suffix": [
@@ -455,7 +454,9 @@
         "googleapis.cn",
         "iproyal.com",
         "wcloud.me",
-        "smallstrawberry.com"
+        "smallstrawberry.com",
+        "oenet.fr",
+        "ruckus.cloud"
       ]
     }
   ]
