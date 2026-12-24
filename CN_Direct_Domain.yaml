@@ -440,6 +440,9 @@ payload:
 - DOMAIN-SUFFIX,hanwenblog.com
 - DOMAIN-SUFFIX,cellularz.fun
 - DOMAIN-SUFFIX,googleapis.cn
+- DOMAIN-SUFFIX,iproyal.com
+- DOMAIN-SUFFIX,wcloud.me
+- DOMAIN-SUFFIX,smallstrawberry.com
   # ==========================================
   # 补充：geosite 未收录的公共 BT Tracker (直连)
   # ==========================================
