@@ -323,7 +323,10 @@
         "derp28e.tailscale.com",
         "derp28f.tailscale.com",
         "derp28g.tailscale.com",
-        "derp28h.tailscale.com"
+        "derp28h.tailscale.com",
+        "musicstatus-apac-cn.edge-itunes-apple.com.akadns.net",
+        "hotspot4.oenet.fr",
+        "publicwifi.harbourcity.com.hk"
       ],
       "domain_suffix": [
         "hbbz.top",
@@ -440,7 +443,8 @@
         "nitrix.me",
         "tamersunion.org",
         "hanwenblog.com",
-        "cellularz.fun"
+        "cellularz.fun",
+        "jfbym.com"
       ]
     }
   ]

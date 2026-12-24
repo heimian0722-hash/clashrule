@@ -33,7 +33,10 @@
         "sdk-api-v1.singular.net",
         "api.onesignal.com",
         "api.knock.app",
-        "assets.eascdn.net"
+        "assets.eascdn.net",
+        "img.clerk.com",
+        "support.altwebgroup.com",
+        "ohttp-relay-safebrowsing-android.google.fastly-edge.com"
       ],
       "domain_suffix": [
         "25mao.com",
@@ -169,7 +172,13 @@
         "misterdownloadmanager.com",
         "tailremote.com",
         "buymeacoffee.com",
-        "axiom.co"
+        "axiom.co",
+        "openwrt.org",
+        "plausible.io",
+        "2captcha.com",
+        "wcaptcha.com",
+        "respond.io",
+        "chatapi.net"
       ]
     }
   ]

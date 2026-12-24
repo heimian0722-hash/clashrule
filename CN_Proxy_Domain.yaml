@@ -175,3 +175,12 @@ payload:
   - DOMAIN-SUFFIX,tailremote.com
   - DOMAIN-SUFFIX,buymeacoffee.com
   - DOMAIN-SUFFIX,axiom.co
+  - DOMAIN,img.clerk.com
+  - DOMAIN,support.altwebgroup.com
+  - DOMAIN,ohttp-relay-safebrowsing-android.google.fastly-edge.com
+  - DOMAIN-SUFFIX,openwrt.org
+  - DOMAIN-SUFFIX,plausible.io
+  - DOMAIN-SUFFIX,2captcha.com
+  - DOMAIN-SUFFIX,wcaptcha.com
+  - DOMAIN-SUFFIX,respond.io
+  - DOMAIN-SUFFIX,chatapi.net
