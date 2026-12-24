@@ -153,4 +153,28 @@ payload:
   - DOMAIN-SUFFIX,ssense.com
   - DOMAIN-SUFFIX,sephora.com
   - DOMAIN-SUFFIX,ulta.com
-  - DOMAIN-SUFFIX,esteela
+  - DOMAIN-SUFFIX,esteelauder.com
+  - DOMAIN-SUFFIX,clinique.com
+  - DOMAIN-SUFFIX,marriott.com
+  - DOMAIN-SUFFIX,hilton.com
+  - DOMAIN-SUFFIX,hiltonhonors.com
+  - DOMAIN-SUFFIX,hyatt.com
+  - DOMAIN-SUFFIX,ihg.com
+  - DOMAIN-SUFFIX,ihgagent.com
+  - DOMAIN-SUFFIX,accor.com
+  - DOMAIN-SUFFIX,all.accor.com
+  - DOMAIN-SUFFIX,fourseasons.com
+  - DOMAIN-SUFFIX,wyndhamhotels.com
+  - DOMAIN-SUFFIX,wyndhamrewards.com
+  - DOMAIN-SUFFIX,choicehotels.com
+  - DOMAIN-SUFFIX,bestwestern.com
+  - DOMAIN-SUFFIX,aa.com
+  - DOMAIN-SUFFIX,delta.com
+  - DOMAIN-SUFFIX,united.com
+  - DOMAIN-SUFFIX,unitedairlines.com
+  - DOMAIN-SUFFIX,southwest.com
+  - DOMAIN-SUFFIX,jetblue.com
+  - DOMAIN-SUFFIX,alaskaair.com
+  - DOMAIN-SUFFIX,hawaiianairlines.com
+  - DOMAIN-SUFFIX,spirit.com
+  - DOMAIN-SUFFIX,flyfrontier.com
