@@ -73,6 +73,12 @@ dns:
     - "*.*.xboxlive.com"
     - "xbox.*.*.microsoft.com"
     - "+.tailscale.com"
+    - "+.ts.net"
+    - "+.argotunnel.com"
+    - "+.cfargotunnel.com"
+    - "+.cftunnel.com"
+    - "+.trycloudflare.com"
+    - "+.t3coderelay.com"
     - "+.dynv6.net"
     - "+.dynv6.com"
 

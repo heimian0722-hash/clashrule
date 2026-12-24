@@ -424,6 +424,8 @@ payload:
 - DOMAIN-SUFFIX,argotunnel.com
 - DOMAIN-SUFFIX,cfargotunnel.com
 - DOMAIN-SUFFIX,cftunnel.com
+- DOMAIN-SUFFIX,trycloudflare.com
+- DOMAIN-SUFFIX,t3coderelay.com
 - DOMAIN-SUFFIX,tailscale.com
 - DOMAIN-SUFFIX,ts.net
 - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
