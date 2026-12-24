@@ -135,6 +135,8 @@ rules:
   - RULE-SET,wificalling,📞 Wi-Fi Calling
   - DOMAIN,o33249.ingest.sentry.io,🧠 AI
   - DOMAIN,o33249.ingest.us.sentry.io,🧠 AI
+  - DOMAIN,o30969.ingest.sentry.io,🧠 AI
+  - DOMAIN,o30969.ingest.us.sentry.io,🧠 AI
   - RULE-SET,bank-us,🇺🇸 BankUS
   - RULE-SET,shop-us,🇺🇸 BankUS
   - RULE-SET,crypto-a,💰 币圈A
