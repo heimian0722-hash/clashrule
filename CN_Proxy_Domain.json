@@ -36,7 +36,9 @@
         "assets.eascdn.net",
         "img.clerk.com",
         "support.altwebgroup.com",
-        "ohttp-relay-safebrowsing-android.google.fastly-edge.com"
+        "ohttp-relay-safebrowsing-android.google.fastly-edge.com",
+        "d2xrbzn1zw92la.cloudfront.net",
+        "images.483939992.com"
       ],
       "domain_suffix": [
         "25mao.com",
@@ -179,7 +181,18 @@
         "t3coderelay.com",
         "producthunt.com",
         "trendshift.io",
-        "psycheas.top"
+        "psycheas.top",
+        "ipleak.net",
+        "skills.sh",
+        "nodejs.org",
+        "chocolatey.org",
+        "ego.app",
+        "soku.ai",
+        "citrolabs.ai",
+        "adjust.com",
+        "asuswrt-merlin.net",
+        "meilin.games",
+        "wellytalk.com"
       ]
     }
   ]
