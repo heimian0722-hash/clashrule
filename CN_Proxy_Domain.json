@@ -15,7 +15,6 @@
         "easylist-downloads.adblockplus.org",
         "dl.google.com",
         "dl-ssl.google.com",
-        "blacklist.tampermonkey.net",
         "dl.ccswitch.io",
         "api.mymemory.translated.net",
         "sync.nimbusweb.me",
@@ -192,7 +191,10 @@
         "adjust.com",
         "asuswrt-merlin.net",
         "meilin.games",
-        "wellytalk.com"
+        "wellytalk.com",
+        "tampermonkey.net",
+        "simplesvg.com",
+        "unisvg.com"
       ]
     }
   ]

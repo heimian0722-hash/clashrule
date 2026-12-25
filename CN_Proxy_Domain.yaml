@@ -89,7 +89,7 @@ payload:
   - DOMAIN-SUFFIX,xunfs.com
   - DOMAIN-SUFFIX,lefu.men
   - DOMAIN-SUFFIX,snapkit.com
-  - DOMAIN,blacklist.tampermonkey.net
+  - DOMAIN-SUFFIX,tampermonkey.net
   - DOMAIN,dl.ccswitch.io
   - DOMAIN-SUFFIX,browsermcp.io
   - DOMAIN,api.mymemory.translated.net
@@ -198,3 +198,5 @@ payload:
   - DOMAIN-SUFFIX,wellytalk.com
   - DOMAIN,d2xrbzn1zw92la.cloudfront.net
   - DOMAIN,images.483939992.com
+  - DOMAIN-SUFFIX,simplesvg.com
+  - DOMAIN-SUFFIX,unisvg.com
