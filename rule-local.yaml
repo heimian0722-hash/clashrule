@@ -149,6 +149,8 @@ rules:
   # 4. 广告与追踪拦截
   - RULE-SET,reject,🛑 净化拦截
   - RULE-SET,reject-cn,🛑 净化拦截
+  - RULE-SET,reject-awavenue,🛑 净化拦截
+  - RULE-SET,reject-ads-all,🛑 净化拦截
 
   # 5. 媒体、Google、Apple 与下载分流
   - GEOSITE,youtube,🎬 YouTube
@@ -405,8 +407,23 @@ rule-providers:
   reject:
     type: http
     behavior: domain
-    url: "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomolite.yaml"
-    path: ./rules/reject.yaml
+    format: mrs
+    url: "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomolite.mrs"
+    path: ./rules/reject.mrs
+    interval: 86400
+  reject-awavenue:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs"
+    path: ./rules/reject_awavenue.mrs
+    interval: 86400
+  reject-ads-all:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs"
+    path: ./rules/reject_ads_all.mrs
     interval: 86400
   reject-cn:
     type: http
