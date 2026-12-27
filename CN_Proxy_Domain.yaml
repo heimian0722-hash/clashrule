@@ -200,3 +200,24 @@ payload:
   - DOMAIN,images.483939992.com
   - DOMAIN-SUFFIX,simplesvg.com
   - DOMAIN-SUFFIX,unisvg.com
+  - DOMAIN-SUFFIX,brew.sh
+  - DOMAIN-SUFFIX,astral.sh
+  - DOMAIN-SUFFIX,rust-lang.org
+  - DOMAIN-SUFFIX,crates.io
+  - DOMAIN-SUFFIX,python.org
+  - DOMAIN-SUFFIX,playwright.dev
+  - DOMAIN-SUFFIX,sourceforge.net
+  - DOMAIN-SUFFIX,ffmpeg.org
+  - DOMAIN-SUFFIX,martin-riedl.de
+  - DOMAIN-SUFFIX,videolan.org
+  - DOMAIN-SUFFIX,sqlite.org
+  - DOMAIN-SUFFIX,libuv.org
+  - DOMAIN-SUFFIX,libssh2.org
+  - DOMAIN-SUFFIX,mpg123.de
+  - DOMAIN-SUFFIX,ariadne.space
+  - DOMAIN-SUFFIX,dortania.com
+  - DOMAIN-SUFFIX,letsencrypt.org
+  - DOMAIN-SUFFIX,gitlab.com
+  - DOMAIN-SUFFIX,deepl.com
+  - DOMAIN-SUFFIX,kali.download
+  - DOMAIN-SUFFIX,ssdnodes.com

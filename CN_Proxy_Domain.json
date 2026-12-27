@@ -194,7 +194,28 @@
         "wellytalk.com",
         "tampermonkey.net",
         "simplesvg.com",
-        "unisvg.com"
+        "unisvg.com",
+        "brew.sh",
+        "astral.sh",
+        "rust-lang.org",
+        "crates.io",
+        "python.org",
+        "playwright.dev",
+        "sourceforge.net",
+        "ffmpeg.org",
+        "martin-riedl.de",
+        "videolan.org",
+        "sqlite.org",
+        "libuv.org",
+        "libssh2.org",
+        "mpg123.de",
+        "ariadne.space",
+        "dortania.com",
+        "letsencrypt.org",
+        "gitlab.com",
+        "deepl.com",
+        "kali.download",
+        "ssdnodes.com"
       ]
     }
   ]
