@@ -200,7 +200,6 @@ proxy-groups:
 
   - name: 🛫 静态中转
     type: select
-    exclude-filter: "(?i)(NovixLink|\\[中转\\]|家庭|家宽|轮换|WiFicall)"
     proxies:
       - 🇭🇰 HK
       - 🇯🇵 JP
