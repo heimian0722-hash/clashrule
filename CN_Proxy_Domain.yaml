@@ -222,3 +222,6 @@ payload:
   - DOMAIN-SUFFIX,kali.download
   - DOMAIN-SUFFIX,ssdnodes.com
   - DOMAIN-SUFFIX,heimian0722.workers.dev
+  - DOMAIN-SUFFIX,onetrust.com
+  - DOMAIN-SUFFIX,cfapi.net
+  - DOMAIN-SUFFIX,cloudflarepreviews.com
