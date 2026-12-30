@@ -202,6 +202,7 @@ proxy-groups:
 
   - name: 🛫 静态中转
     type: select
+    exclude-filter: "(?i)(\\[中转\\]|家庭|家宽|轮换|WiFicall)"
     proxies:
       - 🇭🇰 HK
       - 🇯🇵 JP
@@ -212,6 +213,7 @@ proxy-groups:
 
   - name: 🧪 建池测速
     type: select
+    exclude-filter: "(?i)(\\[中转\\]|家庭|家宽|轮换|WiFicall)"
     proxies:
       - 🇭🇰 HK
       - 🇯🇵 JP
