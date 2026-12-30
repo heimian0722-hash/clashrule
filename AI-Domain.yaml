@@ -234,3 +234,5 @@ payload:
   - DOMAIN-SUFFIX,exa.ai
   - DOMAIN-SUFFIX,paseo.sh
   - DOMAIN-SUFFIX,chatboxai.app
+  - DOMAIN-SUFFIX,t3.chat
+  - DOMAIN-SUFFIX,workos.com

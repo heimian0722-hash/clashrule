@@ -22,6 +22,9 @@ payload:
 - DOMAIN-SUFFIX,stripe.com
 - DOMAIN-SUFFIX,stripe.network
 - DOMAIN-SUFFIX,stripecdn.com
+- DOMAIN-SUFFIX,stripeauthentications.com
+- DOMAIN-SUFFIX,neuroid.cloud
+- DOMAIN-SUFFIX,neuro-id.com
 - DOMAIN-SUFFIX,remitly.com
 - DOMAIN-SUFFIX,pandaremit.com
 - DOMAIN-SUFFIX,lemfi.com
