@@ -16,6 +16,7 @@ listeners:
     type: http
     listen: 127.0.0.1
     port: 7899
+    proxy: "🧪 COX测速通道"
     proxy: "🇺🇸 美国家宽COX"
 
 ntp:
@@ -85,6 +86,7 @@ dns:
 
 proxies:    #添加静态节点信息,ip端口用户名密码等
   - name: "🇺🇸 美国家宽COX"
+  - name: "🧪 COX测速通道"  # 复制静态节点参数，仅将 dialer-proxy 设为 "🧪 建池测速"
 
 clean: &clean
   filter: "(?i)^(?!.*(流量|套餐|到期|剩余|重置|官网|网站|域名|地址|机场|入口|注意|维护|失联|公告|通知|电报|群|频道|说明|最新|客服|工单|订阅|时间|更新|失败|超时|请使用|expire|traffic|reset|remaining|official|website|telegram|tg|qq)).*$"
@@ -199,6 +201,16 @@ proxy-groups:
     <<: *use-all
 
   - name: 🛫 静态中转
+    type: select
+    proxies:
+      - 🇭🇰 HK
+      - 🇯🇵 JP
+      - 🇸🇬 SG
+    use:
+      - 机场1
+      - 机场2
+
+  - name: 🧪 建池测速
     type: select
     proxies:
       - 🇭🇰 HK
