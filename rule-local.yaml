@@ -17,7 +17,6 @@ listeners:
     listen: 127.0.0.1
     port: 7899
     proxy: "🧪 COX测速通道"
-    proxy: "🇺🇸 美国家宽COX"
 
 ntp:
   enable: true
@@ -93,12 +92,13 @@ clean: &clean
 
 provider_base: &provider_base
   type: http
-  interval: 3600
+  interval: 21600
   health-check:
     enable: true
     url: https://www.gstatic.com/generate_204
-    interval: 600
+    interval: 1800
     timeout: 5000
+    lazy: true
 
 proxy-providers:
   机场1:
@@ -233,16 +233,18 @@ proxy-groups:
   - name: ♻️ 自动选择
     type: url-test
     url: https://www.gstatic.com/generate_204
-    interval: 600
+    interval: 1800
     tolerance: 100
+    lazy: true
     <<: *use-all
 
   - name: 📡 倍率节省
     type: url-test
     filter: "0.1|0.01|0.001|0.05"
     url: https://www.gstatic.com/generate_204
-    interval: 600
+    interval: 1800
     tolerance: 100
+    lazy: true
     <<: *use-all
 
   - name: 🛑 净化拦截
@@ -376,32 +378,36 @@ proxy-groups:
   - name: 🇭🇰 HK
     type: url-test
     url: https://www.gstatic.com/generate_204
-    interval: 600
+    interval: 1800
     tolerance: 100
+    lazy: true
     filter: "(?i)(🇭🇰|香港|\\bHK\\b|hongkong)"
     <<: *use-all
 
   - name: 🇸🇬 SG
     type: url-test
     url: https://www.gstatic.com/generate_204
-    interval: 600
+    interval: 1800
     tolerance: 100
+    lazy: true
     filter: "(?i)(🇸🇬|新加坡|\\bSG\\b|singapore)"
     <<: *use-all
 
   - name: 🇹🇼 TW
     type: url-test
     url: https://www.gstatic.com/generate_204
-    interval: 600
+    interval: 1800
     tolerance: 100
+    lazy: true
     filter: "(?i)(🇹🇼|台湾|\\bTW\\b|taiwan|taipei|hinet)"
     <<: *use-all
 
   - name: 🇯🇵 JP
     type: url-test
     url: https://www.gstatic.com/generate_204
-    interval: 600
+    interval: 1800
     tolerance: 100
+    lazy: true
     filter: "(?i)(🇯🇵|日本|\\bJP\\b|tokyo|osaka)"
     <<: *use-all
 
@@ -525,12 +531,14 @@ rule-providers:
   direct:
     type: http
     behavior: domain
-    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/direct.txt"
-    path: ./ruleset/direct.yaml
+    format: mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"
+    path: ./ruleset/direct.mrs
     interval: 86400
   cncidr:
     type: http
     behavior: ipcidr
-    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/cncidr.txt"
-    path: ./ruleset/cncidr.yaml
+    format: mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"
+    path: ./ruleset/cncidr.mrs
     interval: 86400
