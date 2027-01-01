@@ -189,8 +189,8 @@ rules:
   - GEOSITE,gfw,🌐 代理补充
   - GEOSITE,category-public-tracker,DIRECT
   - RULE-SET,direct-custom-dom,DIRECT
-  - RULE-SET,direct,DIRECT
-  - RULE-SET,cncidr,DIRECT,no-resolve
+  - RULE-SET,geosite-cn,DIRECT
+  - RULE-SET,geoip-cn,DIRECT,no-resolve
   - MATCH,🐟 漏网之鱼
 
 proxy-groups:
@@ -528,17 +528,17 @@ rule-providers:
     url: "https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml"
     path: ./rules/dir_dom.yaml
     interval: 86400
-  direct:
+  geosite-cn:
     type: http
     behavior: domain
     format: mrs
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"
-    path: ./ruleset/direct.mrs
+    path: ./ruleset/geosite-cn.mrs
     interval: 86400
-  cncidr:
+  geoip-cn:
     type: http
     behavior: ipcidr
     format: mrs
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"
-    path: ./ruleset/cncidr.mrs
+    path: ./ruleset/geoip-cn.mrs
     interval: 86400
