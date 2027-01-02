@@ -1,0 +1,91 @@
+name: Build MRS Rule Sets
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "BankEU_Domain.yaml"
+      - "BankHK_Domain.yaml"
+      - "BankUS_Domain.yaml"
+      - "CN_Direct_Domain.yaml"
+      - "CN_Proxy_Domain.yaml"
+      - "CN_Proxy_Domain_img.yaml"
+      - "CN_Reject_Domain.yaml"
+      - "Crypto-A.yaml"
+      - "Crypto-B.yaml"
+      - "ShopUS.yaml"
+      - ".github/workflows/build-mrs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-mrs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install latest mihomo
+        run: |
+          VER=$(curl -sL https://api.github.com/repos/MetaCubeX/mihomo/releases/latest | jq -r '.tag_name')
+          curl -sL "https://github.com/MetaCubeX/mihomo/releases/download/${VER}/mihomo-linux-amd64-${VER}.gz" -o /tmp/mihomo.gz
+          gunzip -f /tmp/mihomo.gz
+          chmod +x /tmp/mihomo
+          /tmp/mihomo -v
+
+      - name: Convert pure-domain YAML rules to MRS
+        run: |
+          mkdir -p /tmp/mrs_src mrs
+          python3 - <<'PY'
+          import os
+          files = [
+              "BankEU_Domain", "BankHK_Domain", "BankUS_Domain",
+              "CN_Direct_Domain", "CN_Proxy_Domain", "CN_Proxy_Domain_img",
+              "CN_Reject_Domain", "Crypto-A", "Crypto-B", "ShopUS",
+          ]
+          for name in files:
+              src = f"{name}.yaml"
+              out = f"/tmp/mrs_src/{name}.domain.yaml"
+              items, seen = [], set()
+              for line in open(src, encoding="utf-8"):
+                  s = line.strip()
+                  if not s or s.startswith("#") or s == "payload:" or not s.startswith("- "):
+                      continue
+                  val = s[2:].strip().strip("'\"")
+                  if val.startswith("DOMAIN-SUFFIX,"):
+                      d = "+." + val.split(",", 1)[1].strip()
+                  elif val.startswith("DOMAIN,"):
+                      d = val.split(",", 1)[1].strip()
+                  elif "," in val:
+                      raise SystemExit(f"Unsupported non-domain rule in {src}: {val}")
+                  else:
+                      d = val
+                  if d not in seen:
+                      seen.add(d)
+                      items.append(d)
+              with open(out, "w", encoding="utf-8") as f:
+                  f.write("payload:\n")
+                  for d in items:
+                      f.write(f"  - '{d}'\n")
+              print(f"{name}: {len(items)} domains")
+          PY
+          for f in /tmp/mrs_src/*.domain.yaml; do
+            base=$(basename "$f" .domain.yaml)
+            /tmp/mihomo convert-ruleset domain yaml "$f" "mrs/${base}.mrs"
+          done
+          ls -lh mrs/
+
+      - name: Commit and push updated MRS files
+        run: |
+          if git diff --quiet mrs/ && [ -z "$(git ls-files --others --exclude-standard mrs/)" ]; then
+            echo "No MRS changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mrs/
+          git commit -m "chore(mrs): auto-rebuild .mrs rule sets [skip ci]"
+          git push
