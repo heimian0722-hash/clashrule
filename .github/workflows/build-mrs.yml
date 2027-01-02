@@ -38,7 +38,7 @@ jobs:
 
       - name: Convert pure-domain YAML rules to MRS
         run: |
-          mkdir -p /tmp/mrs_src mrs
+          mkdir -p /tmp/mrs_src
           python3 - <<'PY'
           import os
           files = [
@@ -74,18 +74,19 @@ jobs:
           PY
           for f in /tmp/mrs_src/*.domain.yaml; do
             base=$(basename "$f" .domain.yaml)
-            /tmp/mihomo convert-ruleset domain yaml "$f" "mrs/${base}.mrs"
+            /tmp/mihomo convert-ruleset domain yaml "$f" "${base}.mrs"
           done
-          ls -lh mrs/
+          ls -lh *.mrs
 
       - name: Commit and push updated MRS files
         run: |
-          if git diff --quiet mrs/ && [ -z "$(git ls-files --others --exclude-standard mrs/)" ]; then
+          MRS_FILES="BankEU_Domain.mrs BankHK_Domain.mrs BankUS_Domain.mrs CN_Direct_Domain.mrs CN_Proxy_Domain.mrs CN_Proxy_Domain_img.mrs CN_Reject_Domain.mrs Crypto-A.mrs Crypto-B.mrs ShopUS.mrs"
+          if git diff --quiet -- $MRS_FILES && [ -z "$(git ls-files --others --exclude-standard -- $MRS_FILES)" ]; then
             echo "No MRS changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add mrs/
+          git add -- $MRS_FILES
           git commit -m "chore(mrs): auto-rebuild .mrs rule sets [skip ci]"
           git push
