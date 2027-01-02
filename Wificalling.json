@@ -6,6 +6,9 @@
       "port": [
         500,
         4500
+      ],
+      "domain": [
+        "musicstatus.edge-itunes-apple.com.akadns.net"
       ]
     },
     {

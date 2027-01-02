@@ -325,7 +325,8 @@
         "derp28g.tailscale.com",
         "derp28h.tailscale.com",
         "musicstatus-apac-cn.edge-itunes-apple.com.akadns.net",
-        "publicwifi.harbourcity.com.hk"
+        "publicwifi.harbourcity.com.hk",
+        "mzstorekit-cn.lb-apple.com.akadns.net"
       ],
       "domain_suffix": [
         "hbbz.top",
@@ -455,7 +456,9 @@
         "smallstrawberry.com",
         "ruckus.cloud",
         "lobehub.com",
-        "lobeobjects.space"
+        "lobeobjects.space",
+        "opentunnel.xyz",
+        "zhiyunka.com"
       ]
     }
   ]

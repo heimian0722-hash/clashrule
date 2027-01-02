@@ -236,3 +236,12 @@ payload:
   - DOMAIN-SUFFIX,chatboxai.app
   - DOMAIN-SUFFIX,t3.chat
   - DOMAIN-SUFFIX,workos.com
+  - DOMAIN-SUFFIX,anoma.ly
+  - DOMAIN-SUFFIX,chatmodel.ai
+  - DOMAIN-SUFFIX,tinyfish.ai
+  - DOMAIN-SUFFIX,workbuddystatic-intl.com
+  - DOMAIN-SUFFIX,workbuddy.cloudagent-app.net
+  - DOMAIN-SUFFIX,happy.engineering
+  - DOMAIN-SUFFIX,happy-clusters.com
+  - DOMAIN-SUFFIX,happy.page
+  - DOMAIN-SUFFIX,cluster-fluster.com

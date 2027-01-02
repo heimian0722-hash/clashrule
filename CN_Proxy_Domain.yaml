@@ -252,4 +252,6 @@ payload:
   - DOMAIN-SUFFIX,licdn.com
   - DOMAIN-SUFFIX,zi-scripts.com
   - DOMAIN-SUFFIX,scorecardresearch.com
-  - DOMAIN-SUFFIX,opentunnel.xyz
+  - DOMAIN-SUFFIX,ipn.dev
+  - DOMAIN-SUFFIX,tailcat.dev
+  - DOMAIN-SUFFIX,openbubbles.app
