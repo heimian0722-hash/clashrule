@@ -125,12 +125,18 @@ proxy-providers-config:
       - 机场1
       - 机场2
       - 家宽订阅
+  use-auto: &use-auto
+    use:
+      - 机场1
+      - 机场2
 
 rules:
   # 1. 本地与内网直连
   - GEOSITE,private,DIRECT
   - GEOIP,private,DIRECT,no-resolve
   - RULE-SET,cn-direct-domain,DIRECT
+  - DST-PORT,7844,DIRECT
+  - SRC-PORT,41641,DIRECT
   - RULE-SET,direct-custom-ip,DIRECT
 
   # 1.5 屏蔽外网 QUIC (UDP 443)，强制回落 TCP 443 提升下载速度
@@ -152,7 +158,6 @@ rules:
   - RULE-SET,reject,🛑 净化拦截
   - RULE-SET,reject-cn,🛑 净化拦截
   - RULE-SET,reject-awavenue,🛑 净化拦截
-  - RULE-SET,reject-ads-all,🛑 净化拦截
 
   # 5. 媒体、Google、Apple 与下载分流
   - GEOSITE,youtube,🎬 YouTube
@@ -170,9 +175,8 @@ rules:
   - GEOSITE,twitter,🐦 X
   - GEOSITE,instagram,💬 社交媒体
   - RULE-SET,proxy-cn-img,📨 Telegram
-  - RULE-SET,telegram,📨 Telegram
-  - GEOSITE,telegram,📨 Telegram
-  - GEOIP,telegram,📨 Telegram,no-resolve
+  - RULE-SET,geosite-telegram,📨 Telegram
+  - RULE-SET,geoip-telegram,📨 Telegram,no-resolve
   - GEOSITE,netflix,🎥 Netflix
   - GEOSITE,tiktok,🎵 TikTok
   - GEOSITE,adobe,🟥 Adobe
@@ -196,13 +200,14 @@ rules:
 proxy-groups:
   - name: 🚀 手动选择
     type: select
+    url: https://www.gstatic.com/generate_204
     proxies:
       - 🇺🇸 美国家宽COX
     <<: *use-all
 
   - name: 🛫 静态中转
     type: select
-    exclude-filter: "(?i)(\\[中转\\]|家庭|家宽|轮换|WiFicall)"
+    exclude-filter: "(?i)(NovixLink|\\[中转\\]|家庭|家宽|轮换|WiFicall)"
     proxies:
       - 🇭🇰 HK
       - 🇯🇵 JP
@@ -213,7 +218,7 @@ proxy-groups:
 
   - name: 🧪 建池测速
     type: select
-    exclude-filter: "(?i)(\\[中转\\]|家庭|家宽|轮换|WiFicall)"
+    exclude-filter: "(?i)(NovixLink|\\[中转\\]|家庭|家宽|轮换|WiFicall)"
     proxies:
       - 🇭🇰 HK
       - 🇯🇵 JP
@@ -236,7 +241,7 @@ proxy-groups:
     interval: 1800
     tolerance: 100
     lazy: true
-    <<: *use-all
+    <<: *use-auto
 
   - name: 📡 倍率节省
     type: url-test
@@ -245,7 +250,7 @@ proxy-groups:
     interval: 1800
     tolerance: 100
     lazy: true
-    <<: *use-all
+    <<: *use-auto
 
   - name: 🛑 净化拦截
     type: select
@@ -382,7 +387,7 @@ proxy-groups:
     tolerance: 100
     lazy: true
     filter: "(?i)(🇭🇰|香港|\\bHK\\b|hongkong)"
-    <<: *use-all
+    <<: *use-auto
 
   - name: 🇸🇬 SG
     type: url-test
@@ -391,7 +396,7 @@ proxy-groups:
     tolerance: 100
     lazy: true
     filter: "(?i)(🇸🇬|新加坡|\\bSG\\b|singapore)"
-    <<: *use-all
+    <<: *use-auto
 
   - name: 🇹🇼 TW
     type: url-test
@@ -400,7 +405,7 @@ proxy-groups:
     tolerance: 100
     lazy: true
     filter: "(?i)(🇹🇼|台湾|\\bTW\\b|taiwan|taipei|hinet)"
-    <<: *use-all
+    <<: *use-auto
 
   - name: 🇯🇵 JP
     type: url-test
@@ -409,7 +414,7 @@ proxy-groups:
     tolerance: 100
     lazy: true
     filter: "(?i)(🇯🇵|日本|\\bJP\\b|tokyo|osaka)"
-    <<: *use-all
+    <<: *use-auto
 
   - name: 🧊 冷门节点
     type: select
@@ -430,6 +435,13 @@ rule-providers:
     url: "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomolite.mrs"
     path: ./rules/reject.mrs
     interval: 86400
+  reject-cn:
+    type: http
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Reject_Domain.mrs"
+    path: ./rules/reject_cn.mrs
+    interval: 86400
   reject-awavenue:
     type: http
     behavior: domain
@@ -437,66 +449,61 @@ rule-providers:
     url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs"
     path: ./rules/reject_awavenue.mrs
     interval: 86400
-  reject-ads-all:
+  proxy-cn-img:
     type: http
     behavior: domain
     format: mrs
-    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs"
-    path: ./rules/reject_ads_all.mrs
-    interval: 86400
-  reject-cn:
-    type: http
-    behavior: domain
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Reject_Domain.yaml"
-    path: ./rules/reject_cn.yaml
-    interval: 86400
-  proxy-cn-img:
-    type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Proxy_Domain_img.yaml"
-    path: ./rules/p_cn_img.yaml
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Proxy_Domain_img.mrs"
+    path: ./rules/p_cn_img.mrs
     interval: 86400
   proxy-cn-dom:
     type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Proxy_Domain.yaml"
-    path: ./rules/p_cn.yaml
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Proxy_Domain.mrs"
+    path: ./rules/p_cn.mrs
     interval: 86400
   bank-us:
     type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/BankUS_Domain.yaml"
-    path: ./rules/bus.yaml
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/BankUS_Domain.mrs"
+    path: ./rules/bus.mrs
     interval: 86400
   shop-us:
     type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/ShopUS.yaml"
-    path: ./rules/shopus.yaml
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/ShopUS.mrs"
+    path: ./rules/shopus.mrs
     interval: 86400
   bank-hk:
     type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/BankHK_Domain.yaml"
-    path: ./rules/bhk.yaml
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/BankHK_Domain.mrs"
+    path: ./rules/bhk.mrs
     interval: 86400
   bank-eu:
     type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/BankEU_Domain.yaml"
-    path: ./rules/beu.yaml
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/BankEU_Domain.mrs"
+    path: ./rules/beu.mrs
     interval: 86400
   crypto-a:
     type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Crypto-A.yaml"
-    path: ./rules/ca.yaml
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Crypto-A.mrs"
+    path: ./rules/ca.mrs
     interval: 86400
   crypto-b:
     type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Crypto-B.yaml"
-    path: ./rules/cb.yaml
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Crypto-B.mrs"
+    path: ./rules/cb.mrs
     interval: 86400
   ai-domain:
     type: http
@@ -504,29 +511,40 @@ rule-providers:
     url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/AI-Domain.yaml"
     path: ./rules/ai.yaml
     interval: 86400
-  telegram:
+  geosite-telegram:
     type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/Telegram.yaml"
-    path: ./rules/tg.yaml
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"
+    path: ./ruleset/geosite-telegram.mrs
+    interval: 86400
+  geoip-telegram:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"
+    path: ./ruleset/geoip-telegram.mrs
     interval: 86400
   cn-direct-domain:
     type: http
-    behavior: classical
-    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Direct_Domain.yaml"
-    path: ./rules/cn_direct_domain.yaml
+    behavior: domain
+    format: mrs
+    url: "https://raw.githubusercontent.com/heimian0722-hash/clashrule/main/CN_Direct_Domain.mrs"
+    path: ./rules/cn_direct_domain.mrs
     interval: 86400
   direct-custom-ip:
     type: http
-    behavior: classical
-    url: "https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical_IP.yaml"
-    path: ./rules/dir_ip.yaml
+    behavior: ipcidr
+    format: mrs
+    url: "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct_IP.mrs"
+    path: ./rules/dir_ip.mrs
     interval: 86400
   direct-custom-dom:
     type: http
     behavior: domain
-    url: "https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml"
-    path: ./rules/dir_dom.yaml
+    format: mrs
+    url: "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct_Domain.mrs"
+    path: ./rules/dir_dom.mrs
     interval: 86400
   geosite-cn:
     type: http
